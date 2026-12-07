@@ -1,0 +1,1 @@
+Betriebszeiten maschinenlesbar, etwa im Format opening_hours von OpenStreetMap; ein Statusfeld für Störungen und Schließungen (z. B. Winterschließung) mit Datum; eine dauerhafte ID je Anlage, die auch die App „Berliner Toilette“ nutzt; Aktualisierung öfter als einmal im Jahr.

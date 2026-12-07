@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toiletten in Reichweite? Öffentliche Toiletten, Barrierefreiheit und Wickeltische in Berlin</title>
+<meta name="description" content="Offene Daten aus Berlin zeigen, wer keine barrierefreie öffentliche Toilette in der Nähe hat, wo Spielplätze und Parks ohne Toilette sind und ob Umbau oder neue Standorte mehr bewirken.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <div class="wrap">
+    <p class="dachzeile">Datenstory mit offenen Daten des Landes Berlin</p>
+    <h1>Toiletten in Reichweite?</h1>
+    <p class="unterzeile">Öffentliche Toiletten, Barrierefreiheit und Wickeltische in Berlins Kiezen: wer weit laufen muss, und ob ein Umbau oder ein neuer Standort mehr bewirkt.</p>
+    <p class="stand" id="stand">Daten werden geladen.</p>
+  </div>
+</header>
+
+<main id="inhalt" class="wrap">
+  <noscript><p class="hinweis">Diese Seite braucht JavaScript für Karte und Diagramme. Alle Zahlen gibt es auch als CSV im Abschnitt „Daten und Methode“.</p></noscript>
+
+  <section aria-labelledby="h-kern" class="abschnitt">
+    <h2 id="h-kern" class="sr-only">Die wichtigste Zahl</h2>
+    <div class="held">
+      <p class="held-wert" id="held-wert">…</p>
+      <p class="held-text" id="held-text"></p>
+    </div>
+    <div class="kacheln" id="kacheln"></div>
+    <p class="lesehilfe" id="einordnung"></p>
+  </section>
+
+  <section aria-labelledby="h-karte" class="abschnitt">
+    <h2 id="h-karte">Wo die Lücken liegen</h2>
+    <p id="karte-intro"></p>
+    <div class="steuerung" role="group" aria-label="Kennzahl, Kiezauswahl und Kartenebenen">
+      <label class="auswahl">Kennzahl auf der Karte
+        <select id="kennzahl"></select>
+      </label>
+      <label class="auswahl">Planungsraum wählen
+        <select id="plr-wahl"><option value="">Bitte wählen</option></select>
+      </label>
+      <label class="schalter"><input type="checkbox" id="ebene-toiletten" checked> <span class="sym sym-toilette" aria-hidden="true"></span> Toiletten</label>
+      <label class="schalter"><input type="checkbox" id="ebene-spiel"> <span class="sym sym-spiel" aria-hidden="true"></span> Spielplätze ohne Toilette</label>
+      <label class="schalter"><input type="checkbox" id="ebene-umbau" checked> <span class="sym sym-umbau" aria-hidden="true"></span> Umbau-Vorschläge</label>
+      <label class="schalter"><input type="checkbox" id="ebene-neu" checked> <span class="sym sym-neu" aria-hidden="true"></span> Suchräume neue Toiletten</label>
+      <button type="button" class="knopf" id="zoom" disabled>Auf Bezirk zoomen</button>
+    </div>
+    <div class="karte-raster">
+      <figure class="karte-box">
+        <div id="karte" class="karte"></div>
+        <figcaption>
+          <div class="legende" id="legende" aria-label="Legende"></div>
+          <p class="quelle" id="karte-quelle"></p>
+        </figcaption>
+      </figure>
+      <aside class="details" id="details" aria-live="polite" aria-labelledby="details-titel">
+        <h3 id="details-titel">Ihr Kiez</h3>
+        <p>Wählen Sie oben einen Planungsraum oder tippen Sie auf die Karte. Hier erscheinen dann die Zahlen für diesen Ort.</p>
+      </aside>
+    </div>
+    <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  </section>
+
+  <section aria-labelledby="h-bezirke" class="abschnitt">
+    <h2 id="h-bezirke">Bezirke im Vergleich</h2>
+    <p id="bezirke-intro"></p>
+    <figure>
+      <div id="bezirke-chart" class="chart"></div>
+      <figcaption class="quelle" id="bezirke-quelle"></figcaption>
+    </figure>
+    <details class="tabelle">
+      <summary>Als Tabelle anzeigen</summary>
+      <div class="scroll" id="bezirke-tabelle"></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-vorschlag" class="abschnitt">
+    <h2 id="h-vorschlag">Umbauen oder neu bauen?</h2>
+    <p id="vorschlag-intro"></p>
+    <figure>
+      <div id="kurve" class="chart"></div>
+      <figcaption class="quelle" id="kurve-quelle"></figcaption>
+    </figure>
+    <h3>Die zehn wirksamsten Umbauten bestehender Anlagen</h3>
+    <div class="scroll" id="umbau-tabelle"></div>
+    <h3>Die zehn wirksamsten Suchräume für neue barrierefreie Toiletten</h3>
+    <div class="scroll" id="neubau-tabelle"></div>
+    <p class="lesehilfe">Umbau-Vorschläge sind bestehende Anlagen in öffentlicher Verantwortung, die laut Datensatz nicht barrierefrei sind. Suchräume sind keine fertigen Bauorte: Ob dort Platz, Leitungen und ein geeigneter Gehweg vorhanden sind, muss vor Ort geprüft werden. Die Rangfolge zeigt nur, wo eine barrierefreie Toilette nach den offenen Daten die meisten älteren Menschen neu erreichen würde.</p>
+  </section>
+
+  <section aria-labelledby="h-spiel" class="abschnitt">
+    <h2 id="h-spiel">Spielplätze und Parks</h2>
+    <div id="spiel-text"></div>
+    <div class="scroll" id="park-tabelle"></div>
+    <p class="lesehilfe" id="park-hinweis"></p>
+  </section>
+
+  <section aria-labelledby="h-angebot" class="abschnitt">
+    <h2 id="h-angebot">Wann offen, was kostet es?</h2>
+    <div id="angebot-text"></div>
+    <div class="scroll" id="angebot-tabelle"></div>
+  </section>
+
+  <section aria-labelledby="h-methode" class="abschnitt methode">
+    <h2 id="h-methode">Daten und Methode</h2>
+    <div id="methode"></div>
+    <h3>Grenzen der Auswertung</h3>
+    <ul id="grenzen"></ul>
+    <h3>Empfindlichkeit gegenüber der Entfernungsgrenze</h3>
+    <div class="scroll" id="sensitivitaet"></div>
+    <h3>Datensätze und Lizenzen</h3>
+    <ul id="quellen"></ul>
+    <h3>Zum Weiterverwenden</h3>
+    <ul class="downloads">
+      <li><a href="data/planungsraeume.csv" download>planungsraeume.csv</a>: Kennzahlen für alle 542 Planungsräume</li>
+      <li><a href="data/bezirke.csv" download>bezirke.csv</a>: Kennzahlen je Bezirk</li>
+      <li><a href="data/vorschlaege.csv" download>vorschlaege.csv</a> und <a href="data/vorschlaege.geojson" download>vorschlaege.geojson</a>: Umbau-Vorschläge und Suchräume (WGS84)</li>
+      <li><a href="data/spielplaetze.csv" download>spielplaetze.csv</a>: alle öffentlichen Spielplätze mit Abstand zur nächsten Toilette</li>
+      <li><a href="data/gruenanlagen_ohne_toilette.csv" download>gruenanlagen_ohne_toilette.csv</a>: große Grünanlagen ohne Toilette in oder an der Anlage</li>
+      <li><a href="https://github.com/kastratidev/berlin-toiletten-in-reichweite">Quellcode auf GitHub</a>: Abruf, Auswertung, Tests und Anleitung zum Nachrechnen (MIT-Lizenz)</li>
+    </ul>
+    <h3>Einsatz von KI</h3>
+    <p>Bei diesem Beitrag wurde generative KI eingesetzt: Claude (Anthropic) für Recherche der Datensätze, Programmcode der Auswertung und dieser Webseite, Textentwürfe und Prüfungen. Alle Zahlen stammen aus dem offenen Auswertungsskript und lassen sich mit dem Quellcode nachrechnen. Verantwortlich für Inhalt und Richtigkeit ist der Autor.</p>
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <p>Ein Beitrag von Florent Kastrati zum Open-Data-Ideenwettbewerb Berlin 2026/27. Texte, Grafiken und abgeleitete Daten: <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>. Programmcode: <a href="https://github.com/kastratidev/berlin-toiletten-in-reichweite">Quellcode auf GitHub</a>, MIT-Lizenz. Datengrundlage siehe „Datensätze und Lizenzen“.</p>
+  </div>
+</footer>
+
+<script src="data/daten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

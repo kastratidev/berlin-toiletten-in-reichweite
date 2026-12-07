@@ -1,0 +1,385 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.338505,
+     52.460491
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 1,
+    "planungsraum": "Feuerbachstraße",
+    "bezirk": "Steglitz-Zehlendorf",
+    "standort": "Spielplatz am Lauenburger Platz",
+    "neu_ab65": 2430,
+    "kumuliert": 2430
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.163167,
+     52.52125
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 2,
+    "planungsraum": "Maulbeerallee",
+    "bezirk": "Spandau",
+    "standort": "Magistratsweg 8a vor Obstallee",
+    "neu_ab65": 2264,
+    "kumuliert": 4694
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.238278,
+     52.544472
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 3,
+    "planungsraum": "Gartenfelder Straße",
+    "bezirk": "Spandau",
+    "standort": "Haselhorster Damm 23 hinter Burscheider Weg",
+    "neu_ab65": 2189,
+    "kumuliert": 6883
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.314755,
+     52.473363
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 4,
+    "planungsraum": "Rüdesheimer Platz",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "standort": "Rüdesheimer Platz 6 vor Rüdesheimer Str.",
+    "neu_ab65": 1507,
+    "kumuliert": 8390
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.269889,
+     52.537847
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 5,
+    "planungsraum": "Siemensdamm",
+    "bezirk": "Spandau",
+    "standort": "Jugendplatz , Jugendweg vor Quellweg",
+    "neu_ab65": 1338,
+    "kumuliert": 9728
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.331362,
+     52.448762
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 6,
+    "planungsraum": "Stadtpark",
+    "bezirk": "Steglitz-Zehlendorf",
+    "standort": "Goebenstraße Piratenspielplatz (Stadtpark Steglitz)",
+    "neu_ab65": 1338,
+    "kumuliert": 11066
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.503957,
+     52.420983
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 7,
+    "planungsraum": "Alt-Rudow",
+    "bezirk": "Neukölln",
+    "standort": "Friedhof Rudow - Köpenicker Straße 131",
+    "neu_ab65": 993,
+    "kumuliert": 12059
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.447389,
+     52.437361
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 8,
+    "planungsraum": "Parchimer Allee Süd",
+    "bezirk": "Neukölln",
+    "standort": "U-Bhf. Britz-Süd, Parkplatz, Fritz-Reuter-Allee vor Gutschmidtstr.",
+    "neu_ab65": 740,
+    "kumuliert": 12799
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.35824,
+     52.480429
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 9,
+    "planungsraum": "Cheruskerstraße",
+    "bezirk": "Tempelhof-Schöneberg",
+    "standort": "Cheruskerpark",
+    "neu_ab65": 647,
+    "kumuliert": 13446
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.330861,
+     52.503333
+    ]
+   },
+   "properties": {
+    "art": "umbau",
+    "rang": 10,
+    "planungsraum": "Breitscheidplatz",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "standort": "WC-Center Grünfeld-Ecke, Kurfürstendamm 226 vor Joachimsthaler Str.",
+    "neu_ab65": 540,
+    "kumuliert": 13986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.561983,
+     52.555611
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 1,
+    "planungsraum": "Bürgerpark",
+    "bezirk": "Marzahn-Hellersdorf",
+    "standort": "",
+    "neu_ab65": 3929,
+    "kumuliert": 3929
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.350397,
+     52.413045
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 2,
+    "planungsraum": "Tirschenreuther Ring Ost",
+    "bezirk": "Tempelhof-Schöneberg",
+    "standort": "",
+    "neu_ab65": 3291,
+    "kumuliert": 7220
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.561628,
+     52.538622
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 3,
+    "planungsraum": "Bärenstein",
+    "bezirk": "Marzahn-Hellersdorf",
+    "standort": "",
+    "neu_ab65": 2927,
+    "kumuliert": 10147
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.513301,
+     52.506829
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 4,
+    "planungsraum": "Massower Straße",
+    "bezirk": "Lichtenberg",
+    "standort": "",
+    "neu_ab65": 2755,
+    "kumuliert": 12902
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.58582,
+     52.442829
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 5,
+    "planungsraum": "Allende I",
+    "bezirk": "Treptow-Köpenick",
+    "standort": "",
+    "neu_ab65": 2690,
+    "kumuliert": 15592
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.455138,
+     52.430988
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 6,
+    "planungsraum": "Gropiusstadt Nord-West",
+    "bezirk": "Neukölln",
+    "standort": "",
+    "neu_ab65": 2661,
+    "kumuliert": 18253
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.549071,
+     52.524859
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 7,
+    "planungsraum": "Oberfeldstraße",
+    "bezirk": "Marzahn-Hellersdorf",
+    "standort": "",
+    "neu_ab65": 2555,
+    "kumuliert": 20808
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.54421,
+     52.535594
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 8,
+    "planungsraum": "Alt-Marzahn",
+    "bezirk": "Marzahn-Hellersdorf",
+    "standort": "",
+    "neu_ab65": 2498,
+    "kumuliert": 23306
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.497556,
+     52.536739
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 9,
+    "planungsraum": "Landsberger Allee",
+    "bezirk": "Lichtenberg",
+    "standort": "",
+    "neu_ab65": 2478,
+    "kumuliert": 25784
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.336658,
+     52.461792
+    ]
+   },
+   "properties": {
+    "art": "neubau",
+    "rang": 10,
+    "planungsraum": "Feuerbachstraße",
+    "bezirk": "Steglitz-Zehlendorf",
+    "standort": "",
+    "neu_ab65": 2459,
+    "kumuliert": 28243
+   }
+  }
+ ]
+}

@@ -1,0 +1,1887 @@
+name,bezirk,plr_id,flaeche_m2,abstand_toilette_m,ohne_toilette,lat,lon
+Sömmeringstr. - neben 29 - Spielplatz,Charlottenburg-Wilmersdorf,04300518,2357,249,False,52.523181,13.30494
+Rudolstädter Str. - Skateranlage,Charlottenburg-Wilmersdorf,04501148,978,603,True,52.481584,13.310408
+Ruhwaldpark - Spielplatz,Charlottenburg-Wilmersdorf,04200308,947,867,True,52.524059,13.259978
+Schustehruspark - Spielplatz,Charlottenburg-Wilmersdorf,04300414,1809,638,True,52.515617,13.29921
+Heilsberger Allee 2 - Spielplatz,Charlottenburg-Wilmersdorf,04200205,1176,434,False,52.50871,13.244051
+Tegeler Weg - Spielplatz,Charlottenburg-Wilmersdorf,04300517,641,461,False,52.524388,13.297697
+Wundtstraße - Spielstraße,Charlottenburg-Wilmersdorf,04300415,1839,7,False,52.509945,13.290656
+Volkspark Jungfernheide - Spielplatz,Charlottenburg-Wilmersdorf,04100101,8072,1003,True,52.544583,13.286369
+Ortelsburgpark - Spielplatz,Charlottenburg-Wilmersdorf,04200206,5439,491,False,52.505966,13.250784
+Niebuhrstr. 33 - Spielplatz,Charlottenburg-Wilmersdorf,04501040,1344,390,False,52.505127,13.31083
+Stuttgarter Platz/Windscheidstr. - Spielplatz,Charlottenburg-Wilmersdorf,04300416,1421,128,False,52.504513,13.299554
+Schlüterstr. 24/Wielandstr. 42 - Spielplatz,Charlottenburg-Wilmersdorf,04300624,2140,376,False,52.505481,13.316544
+Lietzenseepark / Süd - Spielplatz,Charlottenburg-Wilmersdorf,04300415,2033,650,True,52.503641,13.287612
+Charlottenburg Nord - Halemweg - Spielplatz,Charlottenburg-Wilmersdorf,04100101,1885,600,True,52.536592,13.284626
+Königin-Elisabeth-Str. 51 - Spielplatz,Charlottenburg-Wilmersdorf,04200311,2210,701,True,52.517101,13.280072
+Cauerstr. 19b - Spielplatz,Charlottenburg-Wilmersdorf,04300622,2406,669,True,52.518348,13.318876
+Brixplatz - Spielplatz,Charlottenburg-Wilmersdorf,04200309,729,430,False,52.518399,13.25443
+Fürstenplatz - Spielplatz,Charlottenburg-Wilmersdorf,04200310,1277,538,True,52.511372,13.264109
+Alt-Lietzow - Spielplatz,Charlottenburg-Wilmersdorf,04300619,565,205,False,52.518149,13.311315
+Charlottenburger Ufer 7 - Spielplatz,Charlottenburg-Wilmersdorf,04300619,359,497,False,52.52108,13.302695
+Richard-Wagner-Str. 36 - Spielplatz,Charlottenburg-Wilmersdorf,04300621,3461,137,False,52.515514,13.307896
+Ulmenallee 22 - Spielplatz,Charlottenburg-Wilmersdorf,04200308,1260,723,True,52.516985,13.271005
+Mommsenstr. 48/49 - Spielplatz,Charlottenburg-Wilmersdorf,04501040,2314,172,False,52.503182,13.309857
+Knesebeckstr. 78/79 - Spielplatz,Charlottenburg-Wilmersdorf,04501041,1539,79,False,52.504374,13.322755
+Klausenerplatz - Spielplatz,Charlottenburg-Wilmersdorf,04300413,3352,54,False,52.518504,13.291706
+Mindener Str. 18 - Spielplatz,Charlottenburg-Wilmersdorf,04300517,598,365,False,52.525037,13.298823
+Oldenburgallee 29 - Spielplatz,Charlottenburg-Wilmersdorf,04200309,2510,244,False,52.510765,13.257179
+Spreebogen - Clara-von-Simson-Str. 7 - Spielplatz,Charlottenburg-Wilmersdorf,04300620,967,736,True,52.523978,13.320731
+Hebbelstraße 6 - Spielplatz,Charlottenburg-Wilmersdorf,04300414,2711,662,True,52.514993,13.29832
+Kurländer Platz/Kurländer Allee - Spielplatz,Charlottenburg-Wilmersdorf,04200207,130,548,True,52.503634,13.260539
+Schlosspark - nördlicher Spielplatz,Charlottenburg-Wilmersdorf,04300412,540,570,True,52.52826,13.293184
+Lietzenseepark/Nord - Großer Spielplatz,Charlottenburg-Wilmersdorf,04300415,3729,169,False,52.508595,13.289318
+Pestalozzistr./ Fritschestr. 52 - Spielplatz,Charlottenburg-Wilmersdorf,04300416,1173,277,False,52.507725,13.300944
+Karl-August-Platz - südl. Spielplatz,Charlottenburg-Wilmersdorf,04300623,570,239,False,52.508072,13.310464
+Karl-August-Platz - nördl. Spielplatz,Charlottenburg-Wilmersdorf,04300623,633,252,False,52.508653,13.310473
+Karolingerplatz - Spielplatz,Charlottenburg-Wilmersdorf,04200310,1350,326,False,52.507371,13.269159
+Murellenweg - Spielplatz,Charlottenburg-Wilmersdorf,04200203,735,173,False,52.523866,13.241395
+Wielandstr. 10 - Spielplatz,Charlottenburg-Wilmersdorf,04501041,1742,379,False,52.504855,13.315005
+Goethestr. 11a - Spielplatz,Charlottenburg-Wilmersdorf,04300624,1012,454,False,52.509092,13.31981
+Gierkezeile 43 - Spielplatz,Charlottenburg-Wilmersdorf,04300621,610,448,False,52.517795,13.302061
+Schillerstr. 108/Herderstr. - Spielplatz,Charlottenburg-Wilmersdorf,04300624,1422,687,True,52.510507,13.316171
+Bleibtreustr. 2 - Spielplatz,Charlottenburg-Wilmersdorf,04300624,274,266,False,52.507092,13.319958
+Mierendorffplatz - Spielplatz,Charlottenburg-Wilmersdorf,04300517,908,80,False,52.526105,13.305533
+Hessenallee - Spielstraße,Charlottenburg-Wilmersdorf,04200310,301,373,False,52.512669,13.259958
+Schillerstr. 086,Charlottenburg-Wilmersdorf,04300623,2852,190,False,52.509678,13.308308
+Margarete-und-Arthur-Eloesser-Park - Spielplatz,Charlottenburg-Wilmersdorf,04500936,4847,143,False,52.503678,13.301746
+Sömmeringanlage - Bonhoefferufer - Ballspielplatz,Charlottenburg-Wilmersdorf,04300518,538,370,False,52.522291,13.302402
+Lietzenseepark / Nord - Ballspielplatz,Charlottenburg-Wilmersdorf,04300415,658,444,False,52.506942,13.285915
+Lietzenseepark / Nord - Kleiner Spielplatz,Charlottenburg-Wilmersdorf,04300415,389,218,False,52.508682,13.293175
+Eosanderstr. 06 - Spielplatz,Charlottenburg-Wilmersdorf,04300619,1059,458,False,52.520199,13.304092
+Goslarer Platz - Spielplatz,Charlottenburg-Wilmersdorf,04300518,1194,644,True,52.5249,13.314205
+Klausingring - Spielplatz,Charlottenburg-Wilmersdorf,04100102,2094,8,False,52.536098,13.294621
+Spreetalallee 3 - Ballspielplatz,Charlottenburg-Wilmersdorf,04200308,1062,776,True,52.52318,13.26132
+Sesenheimer Str. - Spielplatz,Charlottenburg-Wilmersdorf,04300623,1965,162,False,52.509501,13.307964
+Gierkezeile 04 - Spielplatz,Charlottenburg-Wilmersdorf,04300621,1160,531,True,52.51322,13.303517
+Olbersstr. 23 - Spielplatz,Charlottenburg-Wilmersdorf,04300517,1623,23,False,52.529742,13.300999
+Sömmeringstr. 1 - Spielplatz,Charlottenburg-Wilmersdorf,04300518,1170,370,False,52.522082,13.30457
+Waitzstr. 10 - Spielplatz,Charlottenburg-Wilmersdorf,04500936,983,188,False,52.501081,13.305107
+Charlottenburg Nord - Schneppenhorstweg- Spielplatz,Charlottenburg-Wilmersdorf,04100101,555,752,True,52.536767,13.281241
+Fritschestr. 38 - Spielplatz,Charlottenburg-Wilmersdorf,04300416,708,451,False,52.509207,13.299765
+Volkspark Wilmersdorf - Kufsteiner Str. - Spielplatz,Charlottenburg-Wilmersdorf,04501153,7041,2,False,52.480708,13.336235
+Pariser Str. 10 - Spielplatz,Charlottenburg-Wilmersdorf,04501045,666,239,False,52.496894,13.326061
+Holsteinische Str. 45 - Spielplatz,Charlottenburg-Wilmersdorf,04501149,1755,410,False,52.490188,13.324238
+Landhausstr. 29 - Spielplatz,Charlottenburg-Wilmersdorf,04501149,1743,210,False,52.488281,13.329349
+Schaperstr. 06-08 - Spielplatz,Charlottenburg-Wilmersdorf,04501045,1522,339,False,52.499471,13.332793
+Messelpark - Spielplatz 1,Charlottenburg-Wilmersdorf,04400831,967,438,False,52.47256,13.281436
+Preußenpark/Brandenburgische Str. - Spielplatz,Charlottenburg-Wilmersdorf,04501043,3272,14,False,52.493519,13.311002
+Eisenzahnstr. 54 - Spielplatz,Charlottenburg-Wilmersdorf,04500939,1045,387,False,52.495074,13.305412
+Hochmeisterplatz - Spielplatz,Charlottenburg-Wilmersdorf,04500938,3607,40,False,52.49533,13.300518
+Volkspark Wilmersdorf - Livländische Str - Spielplatz,Charlottenburg-Wilmersdorf,04501150,7100,17,False,52.483417,13.3258
+Wilhelmsaue - Spielplatz,Charlottenburg-Wilmersdorf,04501150,1666,161,False,52.485401,13.325177
+Volkspark Wilmersdorf - Ball Kufsteiner - Spielplatz,Charlottenburg-Wilmersdorf,04501153,516,130,False,52.481771,13.336862
+Volkspark Wilmersdorf - Schrammstr. - Spielplatz,Charlottenburg-Wilmersdorf,04501150,561,224,False,52.482902,13.322831
+Eisenzahnstr. 6/Paulsborner Str. - Spielplatz,Charlottenburg-Wilmersdorf,04500938,2054,423,False,52.497664,13.304869
+Georg-Wilhelm-Str. 5-6 - Spielplatz,Charlottenburg-Wilmersdorf,04500937,3914,612,True,52.498445,13.291145
+Grieser Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400727,1010,549,True,52.491219,13.294282
+Heidelberger Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400834,152,637,True,52.478893,13.311948
+Warmbrunner Str. 6-8 . Spielplatz,Charlottenburg-Wilmersdorf,04400726,3348,1148,True,52.486857,13.28649
+Kolberger Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400830,377,150,False,52.477048,13.291421
+Messelpark - Spielplatz 2,Charlottenburg-Wilmersdorf,04400831,1515,469,False,52.472238,13.281891
+Joachim-Friedrich-Str. 47 - Spielplatz,Charlottenburg-Wilmersdorf,04500938,1231,290,False,52.496893,13.295508
+Rüdesheimer Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400835,1179,123,False,52.472949,13.316668
+Homburger Str. 14 - Spielplatz,Charlottenburg-Wilmersdorf,04400835,3626,108,False,52.474326,13.3161
+Blüthgenstr. 5 - Spielplatz,Charlottenburg-Wilmersdorf,04500939,751,222,False,52.491721,13.308212
+Heiligendammer Str. 5 - Spielplatz,Charlottenburg-Wilmersdorf,04400832,332,255,False,52.472161,13.295482
+Xantener Str. 03 - Spielplatz,Charlottenburg-Wilmersdorf,04501043,1243,324,False,52.498737,13.308657
+Volkspark Wilmersdorf - Rollschuhbahn,Charlottenburg-Wilmersdorf,04501146,901,191,False,52.483187,13.316819
+Helgolandstr. 15 - Spielplatz,Charlottenburg-Wilmersdorf,04400833,1660,469,False,52.471957,13.30231
+Aschaffenburger Str. 21-22 - Spielplatz,Charlottenburg-Wilmersdorf,04501152,2191,424,False,52.492399,13.335622
+Mannheimer Str. 19c - Spielplatz,Charlottenburg-Wilmersdorf,04501146,1182,311,False,52.484306,13.315069
+Pfalzburger Str. 38 - Spielplatz,Charlottenburg-Wilmersdorf,04501147,1572,517,True,52.489622,13.320824
+Bamberger Str. 25 - Spielplatz,Charlottenburg-Wilmersdorf,04501152,945,149,False,52.489685,13.33641
+Nikolsburger Str. 6-7 - Spielplatz,Charlottenburg-Wilmersdorf,04501149,3559,210,False,52.493894,13.328844
+Pfalzburger Str. 19c - Spielplatz,Charlottenburg-Wilmersdorf,04501044,1501,284,False,52.494487,13.320704
+Holsteinische Str. 33 - Spielplatz,Charlottenburg-Wilmersdorf,04501149,1156,112,False,52.49289,13.324511
+Forckenbeckstr. 39 - Spielplatz,Charlottenburg-Wilmersdorf,04400830,3359,715,True,52.482025,13.294626
+Ludwigkirchplatz - Spielplatz,Charlottenburg-Wilmersdorf,04501044,1488,25,False,52.497587,13.322279
+Wildentensteig 7 - Spielplatz,Charlottenburg-Wilmersdorf,04400729,1167,777,True,52.470596,13.275518
+Flinsberger Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400727,1133,930,True,52.484226,13.290098
+Fontanestr. 16 - Spielplatz,Charlottenburg-Wilmersdorf,04400728,1294,308,False,52.484681,13.265586
+Gieselerstr. 23 - Spielplatz,Charlottenburg-Wilmersdorf,04501147,657,543,True,52.490149,13.317667
+Mansfelder Str. 17 - Spielplatz,Charlottenburg-Wilmersdorf,04501146,1814,150,False,52.488584,13.311223
+Offenbacher Str. - Spielplatz,Charlottenburg-Wilmersdorf,04400835,790,297,False,52.476063,13.316389
+Wiesbadener Str. 36 - Spielplatz,Charlottenburg-Wilmersdorf,04400834,3312,166,False,52.47269,13.312017
+Ludwig-Barnay-Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400835,1498,429,False,52.468132,13.315175
+Habermannplatz - Spielplatz,Charlottenburg-Wilmersdorf,04501147,3470,335,False,52.488116,13.319997
+Plöner Str. 14 - Spielplatz,Charlottenburg-Wilmersdorf,04400727,3623,487,False,52.481283,13.283501
+Eberbacher Str. - Spielplatz,Charlottenburg-Wilmersdorf,04400834,845,11,False,52.473355,13.308704
+Misdroyer Str. 04 - Spielplatz,Charlottenburg-Wilmersdorf,04400832,785,300,False,52.470805,13.29427
+Krampasplatz - Spielplatz,Charlottenburg-Wilmersdorf,04400832,239,131,False,52.472172,13.291486
+Rudolf-Mosse-Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400833,1832,382,False,52.475304,13.304155
+Kissinger Platz - Spielplatz,Charlottenburg-Wilmersdorf,04400830,610,448,False,52.479184,13.295282
+Gerhart-Hauptmann-Park - Spielplatz,Charlottenburg-Wilmersdorf,04501045,1843,69,False,52.497464,13.329316
+Friedenthalpark - Spielplatz,Charlottenburg-Wilmersdorf,04400726,1066,652,True,52.496032,13.280428
+Volkspark Wilmersdorf - Prinzregentenstr - Spielplatz,Charlottenburg-Wilmersdorf,04501153,1949,137,False,52.4821,13.33248
+Volkspark Wilmersdorf - Babelsberger Str - Spielplatz,Charlottenburg-Wilmersdorf,04501153,291,118,False,52.481553,13.336165
+Delbrückstr. 4b - Spielplatz,Charlottenburg-Wilmersdorf,04400726,1534,870,True,52.486848,13.276869
+Volkspark Wilmersdorf - Rudolstädter Str - Spielplatz,Charlottenburg-Wilmersdorf,04501146,1385,364,False,52.483702,13.308792
+Danckelmannstr. 16 - Spielplatz,Charlottenburg-Wilmersdorf,04300413,1716,437,False,52.514676,13.289251
+Spreebogen - Heisenbergstr. 15 - Spielplatz,Charlottenburg-Wilmersdorf,04300620,2042,484,False,52.523695,13.326481
+Weichselstraße 33,Neukölln,08100312,1384,12,False,52.489195,13.438814
+Gutschmidtstraße,Neukölln,08200730,2508,224,False,52.435921,13.444402
+Zwickauer Damm,Neukölln,08401242,620,386,False,52.419307,13.478909
+Volkspark Hasenheide-Spielplatz IV,Neukölln,08100101,2857,270,False,52.484436,13.421883
+Südpark-Spielplatz,Neukölln,08401245,43,574,True,52.400236,13.504115
+In den Gärten-Spielplatz,Neukölln,08200832,267,677,True,52.420187,13.420739
+Ellricher Str.-Spielplatz,Neukölln,08200624,6457,620,True,52.461673,13.428495
+Britzer Damm-Spielplatz,Neukölln,08200624,807,459,False,52.462474,13.433165
+Wederstraße-Spielplatz,Neukölln,08200622,1035,393,False,52.462523,13.436956
+Käte-Frankenthal Weg 12,Neukölln,08401245,3343,517,True,52.400676,13.502863
+Volkspark Hasenheide-Spielplatz V,Neukölln,08100101,801,196,False,52.486308,13.417349
+Dürtenstrasse,Neukölln,08200726,230,594,True,52.448478,13.451736
+Hobrechtstrasse,Neukölln,08100310,997,305,False,52.491653,13.425494
+Britz-Süd-Spielplatz 261,Neukölln,08200727,340,135,False,52.437724,13.445326
+Heidekampgraben-Spielplatz,Neukölln,08100521,1037,621,True,52.466221,13.476913
+Hochspannungsweg-Spielplatz II,Neukölln,08200729,973,704,True,52.42368,13.418499
+Ortolanweg,Neukölln,08401140,2093,1421,True,52.439804,13.468472
+Drusenheimer Weg-Spielplatz,Neukölln,08200832,3719,1048,True,52.412489,13.423724
+Jeanette-Wolff-Str.,Neukölln,08401245,4782,300,False,52.40209,13.50594
+Reuterstraße 9,Neukölln,08100206,3319,292,False,52.482751,13.430228
+Boddinplatz - Spielplatz,Neukölln,08100206,109,8,False,52.480029,13.428371
+Rudower Höhe-Spielplatz,Neukölln,08401246,3745,41,False,52.417866,13.518703
+Selkestraße-Spielplatz,Neukölln,08100208,503,10,False,52.470478,13.436994
+BBR-Fitness Standorte Gropiusmeile 3,Neukölln,08301036,300,162,False,52.424079,13.465451
+Bürgerstraße,Neukölln,08200622,1853,464,False,52.461396,13.439311
+Columbiadamm-Spielplatz,Neukölln,08100102,816,266,False,52.479572,13.419321
+Finowstraße-Spielplatz,Neukölln,08100418,1504,311,False,52.481617,13.44277
+Wildenbruchstrasse 25,Neukölln,08100419,1805,363,False,52.486474,13.447536
+Hannemannstrasse,Neukölln,08200623,962,719,True,52.454668,13.440463
+Gutspark Britz Rosarium-Spielplatz,Neukölln,08200726,314,30,False,52.447349,13.440456
+Walkenrieder Strasse,Neukölln,08200624,1581,747,True,52.460062,13.431298
+Friedrichsbrunner Platz-Spielplatz,Neukölln,08200624,816,795,True,52.459883,13.429389
+Holzmindener Strasse,Neukölln,08200624,1348,1055,True,52.456828,13.431059
+Akazienwäldchen-Spielplatz,Neukölln,08200726,774,203,False,52.45205,13.449861
+Hannemannstraße-Spielplatz,Neukölln,08200623,1362,531,True,52.454506,13.443071
+Miningstrasse,Neukölln,08200726,5993,474,False,52.449712,13.447272
+Rungiusstrasse-Spielplatz,Neukölln,08200622,1646,380,False,52.461023,13.44047
+Buschkrugallee-Spielplatz,Neukölln,08200726,1220,481,False,52.449465,13.452956
+Park am Buschkrug-Spielplatz I,Neukölln,08200623,17640,18,False,52.453782,13.45014
+Bambachstrasse - Spielplatz,Neukölln,08100105,1979,418,False,52.465083,13.426788
+Silbersteinstrasse,Neukölln,08100105,1319,466,False,52.465369,13.42555
+Bendastrasse,Neukölln,08100209,1973,117,False,52.46487,13.437465
+Walterstrasse,Neukölln,08100209,1266,265,False,52.466208,13.441125
+ASP Wutzkyallee,Neukölln,08301036,4911,365,False,52.420366,13.471172
+Zwickauer Damm 112,Neukölln,08401242,3823,812,True,52.415014,13.474607
+Schirpitzer Weg-Spielplatz,Neukölln,08401246,3911,422,False,52.417463,13.511259
+Ringslebenstrasse,Neukölln,08301036,170,381,False,52.421103,13.462375
+Schmiedeteich-Spielplatz,Neukölln,08401243,105,325,False,52.418522,13.495744
+Parksiedlung Spruch 33,Neukölln,08200831,1060,1339,True,52.421276,13.409817
+Parksiedlung Spruch 8,Neukölln,08200831,859,1203,True,52.421994,13.411498
+Oderstrasse 174,Neukölln,08100104,11745,55,False,52.470164,13.418241
+Rütlistrasse 3,Neukölln,08100312,2426,338,False,52.486942,13.434674
+Lessinghöhe,Neukölln,08100207,12833,243,False,52.475256,13.434968
+Hertzbergplatz-Spielplatz,Neukölln,08100418,7671,199,False,52.477421,13.449899
+Saalestrasse-Spielplatz I,Neukölln,08100417,2797,337,False,52.470754,13.448963
+In den Volksgärten Spielplatz II,Neukölln,08100521,1164,561,True,52.465286,13.466887
+In den Volksgärten Spielplatz I,Neukölln,08100521,1065,476,False,52.465915,13.465814
+Richardplatz-Spielplatz 2,Neukölln,08100416,6809,20,False,52.474612,13.443075
+Drorystrasse,Neukölln,08100417,4175,188,False,52.47209,13.448356
+Kirchgasse 30,Neukölln,08100416,1098,248,False,52.477966,13.441942
+Schudomastrasse 23,Neukölln,08100417,1898,253,False,52.472456,13.452546
+Herrnhuter Weg,Neukölln,08100416,389,268,False,52.476373,13.44199
+Venusplatz-Spielplatz,Neukölln,08100521,1706,160,False,52.468821,13.465445
+Wildenbruchplatz-Spielplatz,Neukölln,08100418,2200,502,True,52.483318,13.446007
+Geygerstrasse,Neukölln,08100415,640,333,False,52.479465,13.443166
+Von-der-Schulenburg-Park-Spielplatz,Neukölln,08100521,3133,372,False,52.468099,13.468985
+Schudomastrasse,Neukölln,08100416,694,87,False,52.47443,13.447938
+Volkspark Hasenheide-Spielplatz III,Neukölln,08100101,2160,194,False,52.48062,13.416755
+Volkspark Hasenheide-Spielplatz II,Neukölln,08100101,2979,63,False,52.483625,13.417566
+Volkspark Hasenheide-Spielplatz I,Neukölln,08100101,1784,236,False,52.486796,13.417457
+Richardplatz-Spielplatz 1,Neukölln,08100416,418,79,False,52.474304,13.446656
+Lessinghöhe-Spielplatz,Neukölln,08100207,1461,159,False,52.475407,13.437236
+Schierkerplatz,Neukölln,08100208,1915,0,False,52.470318,13.437425
+Schierkerstrasse,Neukölln,08100208,4032,19,False,52.470224,13.43599
+Mahlower Strasse,Neukölln,08100102,2296,130,False,52.479671,13.424334
+Wartheplatz-Spielplatz,Neukölln,08100104,1235,434,False,52.469493,13.424096
+Thomashöhe-Spielplatz,Neukölln,08100208,2839,13,False,52.473892,13.438298
+Lichtenrader Strasse 45,Neukölln,08100102,1671,154,False,52.476079,13.420953
+Herrfurthstrasse,Neukölln,08100102,829,64,False,52.477093,13.419374
+Kienitzer Strasse,Neukölln,08100103,1692,234,False,52.47527,13.421912
+Weigandufer,Neukölln,08100418,7051,337,False,52.481916,13.448062
+Lichtenrader Str.,Neukölln,08100102,392,170,False,52.478525,13.419362
+Anzengruberstrasse,Neukölln,08100415,2079,217,False,52.48084,13.440132
+Mainzer Straße,Neukölln,08100206,1981,25,False,52.479694,13.427851
+Pflügerstrasse,Neukölln,08100310,1033,360,False,52.491564,13.426505
+Rütlistrasse,Neukölln,08100312,1572,313,False,52.487224,13.434842
+Maybachufer,Neukölln,08100310,1422,145,False,52.494997,13.421898
+Treptower Straße-Spielplatz,Neukölln,08100419,6284,412,False,52.482819,13.455201
+Weserstrasse,Neukölln,08100312,1654,185,False,52.484745,13.438838
+Sinsheimer Weg 6,Neukölln,08100419,3746,394,False,52.4852,13.452349
+Schinkestrasse,Neukölln,08100310,1153,187,False,52.49456,13.422473
+Schillerpromenade-Spielplatz 207,Neukölln,08100103,2036,228,False,52.475161,13.422683
+Schillerpromenade-Spielplatz 208,Neukölln,08100103,455,392,False,52.47403,13.423033
+Schillerpromenade-Spielplatz 206,Neukölln,08100102,756,78,False,52.478532,13.421644
+Weichselplatz-Spielplatz,Neukölln,08100312,3290,7,False,52.488484,13.439236
+Reuterplatz-Spielplatz,Neukölln,08100311,1286,474,False,52.488628,13.429429
+Pirnaer Strasse,Neukölln,08401242,6409,927,True,52.41244,13.484364
+Rudower Fließ-Spielplatz,Neukölln,08401244,1130,523,True,52.413972,13.490307
+BBR-Spielplatz 292,Neukölln,08301037,8629,144,False,52.422918,13.47935
+BBR-Spielplatz 291,Neukölln,08301036,1975,288,False,52.423281,13.467031
+Nordpark-Spielplatz,Neukölln,08401245,13867,17,False,52.406106,13.507467
+Pfarrer-Heß-Weg 85,Neukölln,08401243,3012,214,False,52.419642,13.50746
+Möwenweg,Neukölln,08401138,5826,1212,True,52.442725,13.463559
+Margueritenring-Spielplatz 288,Neukölln,08401243,1272,338,False,52.419155,13.499772
+Petunienweg-Spielplatz,Neukölln,08401241,1999,1318,True,52.433649,13.4848
+Margueritenring-Spielplatz 286,Neukölln,08401243,111,277,False,52.422751,13.500896
+Margueritenring-Spielplatz 287,Neukölln,08401243,2405,332,False,52.419977,13.498894
+Hochspannungsweg-Bauführerweg,Neukölln,08200730,2383,685,True,52.431116,13.445583
+BBR-Spielplatz 284,Neukölln,08200730,198,238,False,52.43569,13.449829
+Hochspannungsweg-Maurerweg,Neukölln,08200730,416,425,False,52.428698,13.437604
+BBR-Spielplatz 278,Neukölln,08300935,486,763,True,52.430868,13.451567
+BBR-Spielplatz 274,Neukölln,08200730,732,269,False,52.435368,13.450109
+Grüner Weg,Neukölln,08200727,1286,518,True,52.441368,13.451577
+BBR-Spielplatz 279,Neukölln,08300935,392,688,True,52.43155,13.451421
+BBR-Spielplatz 276,Neukölln,08200730,508,465,False,52.43335,13.449874
+Fritz-Reuter-Allee-Spielplatz 264,Neukölln,08200727,288,121,False,52.438454,13.448265
+BBR-Spielplatz 277,Neukölln,08300935,734,835,True,52.430241,13.452188
+Gielower Strasse-Spielplatz,Neukölln,08200727,1264,733,True,52.442692,13.454689
+Britz-Süd-Spielplatz 262,Neukölln,08200727,974,516,True,52.442092,13.441507
+Britz-Süd-Spielplatz 260,Neukölln,08200727,884,292,False,52.44004,13.444685
+Friedland I-Spielplatz,Neukölln,08200729,497,634,True,52.44046,13.426017
+Fritz-Reuter-Allee-Spielplatz 265,Neukölln,08200727,819,367,False,52.440897,13.44709
+Wildhüterweg 1,Neukölln,08200833,5950,398,False,52.421915,13.458091
+BBR-Spielplatz 285,Neukölln,08300934,4550,263,False,52.426203,13.459101
+Künheimer Weg 1,Neukölln,08200831,1542,1474,True,52.416321,13.410384
+BBR-Spielplatz 275,Neukölln,08300934,339,535,True,52.427346,13.456386
+Sandsteinweg,Neukölln,08200831,1332,1751,True,52.418401,13.405027
+Fläzsteinpfad 3,Neukölln,08200832,2422,134,False,52.423599,13.43272
+Feldspatweg-Spielplatz,Neukölln,08200831,1550,1419,True,52.421135,13.4086
+Hochspannungsweg-Spielplatz I,Neukölln,08200729,531,328,False,52.423468,13.417499
+Lindholzweg - Spielplatz,Neukölln,08200832,1461,609,True,52.415838,13.431326
+Asternplatz SP,Steglitz-Zehlendorf,06300629,132,38,False,52.448829,13.304641
+Begonienplatz SP -1/2,Steglitz-Zehlendorf,06300629,443,455,False,52.451082,13.310855
+Carmerplatz SP,Steglitz-Zehlendorf,06100207,557,506,True,52.452595,13.32069
+Am Eichgarten- / Borstellpromenade SP,Steglitz-Zehlendorf,06100206,202,595,True,52.445272,13.342698
+Stadtpark Steglitz SP -2/3,Steglitz-Zehlendorf,06100206,1119,120,False,52.448376,13.333319
+Stadtpark Steglitz SP -1/3,Steglitz-Zehlendorf,06100206,4768,282,False,52.447382,13.335477
+Stadtpark Steglitz SP -3/3,Steglitz-Zehlendorf,06100206,2109,98,False,52.447732,13.330309
+Munsterdamm 89 SP,Steglitz-Zehlendorf,06100204,952,77,False,52.458164,13.347859
+Friedrichsruher Platz SP,Steglitz-Zehlendorf,06100209,206,219,False,52.458801,13.336527
+Althoffplatz SP,Steglitz-Zehlendorf,06100208,492,597,True,52.456904,13.331651
+Markusplatz SP,Steglitz-Zehlendorf,06100205,1684,200,False,52.448552,13.342343
+Breisgauer Straße 1 C SP,Steglitz-Zehlendorf,06400838,581,141,False,52.440213,13.216996
+Platz der US-Berlin-Brigade SP,Steglitz-Zehlendorf,06300632,3612,916,True,52.419793,13.283855
+Lützelsteiner Weg SP,Steglitz-Zehlendorf,06400843,2105,442,False,52.446726,13.271212
+Breitenbachplatz SP,Steglitz-Zehlendorf,06400844,397,7,False,52.467097,13.308634
+Thielpark und Triestpark SP -2/2,Steglitz-Zehlendorf,06400844,136,702,True,52.453235,13.281281
+Jaehnstraße SP,Steglitz-Zehlendorf,06400839,1247,234,False,52.440139,13.241152
+Ramsteinweg SP,Steglitz-Zehlendorf,06300525,3459,1874,True,52.413988,13.255291
+Buchsweilerstraße SP,Steglitz-Zehlendorf,06400843,3573,970,True,52.443694,13.280724
+Schopenhauerstraße SP,Steglitz-Zehlendorf,06400838,3474,466,False,52.437168,13.220017
+Thielpark und Triestpark SP -1/2,Steglitz-Zehlendorf,06400843,1920,1023,True,52.448734,13.284719
+Echtermeyerstraße SP,Steglitz-Zehlendorf,06300527,3282,293,False,52.432485,13.272204
+Brettnacher Straße SP,Steglitz-Zehlendorf,06300527,4140,239,False,52.436593,13.278138
+Messelpark SP,Steglitz-Zehlendorf,06400844,213,772,True,52.464544,13.292966
+Dreipfuhlpark SP,Steglitz-Zehlendorf,06400843,259,638,True,52.445132,13.271245
+Steinstücken SP,Steglitz-Zehlendorf,06400735,1434,2742,True,52.390181,13.128636
+Werner-Sylten-Weg SP,Steglitz-Zehlendorf,06300528,21720,1901,True,52.413367,13.264643
+Hoffbauerpfad SP,Steglitz-Zehlendorf,06300528,1125,1323,True,52.41917,13.255709
+Am Erlenbusch SP,Steglitz-Zehlendorf,06400844,116,515,True,52.464431,13.302465
+Wasgenstraße SP,Steglitz-Zehlendorf,06400737,2035,709,True,52.430662,13.214241
+Kaiser-Wilhelm-Platz SP,Steglitz-Zehlendorf,06400844,64,794,True,52.464325,13.297924
+Paul-Ernst-Park SP,Steglitz-Zehlendorf,06400737,764,234,False,52.439755,13.210726
+Begonienplatz SP -2/2,Steglitz-Zehlendorf,06300629,1145,503,True,52.451621,13.311105
+Paulsenstraße 22a SP,Steglitz-Zehlendorf,06100102,3138,503,True,52.463433,13.313933
+Curtiusstraße 14 SP,Steglitz-Zehlendorf,06300634,1903,1038,True,52.442373,13.293538
+Elisabeth-Bergner-Park SP,Steglitz-Zehlendorf,06100103,1500,530,True,52.465326,13.316019
+Lauenburger Platz SP,Steglitz-Zehlendorf,06100209,3119,0,False,52.461233,13.338569
+Charkiw-Park SP,Steglitz-Zehlendorf,06100101,1261,173,False,52.457054,13.318169
+Eduard-Spranger-Promenade SP -1/2,Steglitz-Zehlendorf,06200421,1023,437,False,52.432866,13.31517
+Ruth-Andreas-Friedrich-Park SP -2/2,Steglitz-Zehlendorf,06100101,1913,723,True,52.455354,13.31062
+Ruth-Andreas-Friedrich-Park SP -1/2,Steglitz-Zehlendorf,06100101,252,769,True,52.455149,13.309445
+Lipaerstraße 28-29 SP,Steglitz-Zehlendorf,06300633,994,295,False,52.445485,13.312409
+Am Bäkequell SP,Steglitz-Zehlendorf,06100207,3724,543,True,52.452864,13.316613
+Harry-Bresslau-Park SP,Steglitz-Zehlendorf,06100103,1802,357,False,52.463778,13.320894
+Sonneberger Weg 29a SP,Steglitz-Zehlendorf,06200422,938,630,True,52.422636,13.331045
+Johann-Baptist-Gradl-Grünanlage SP -2/4,Steglitz-Zehlendorf,06200423,457,1176,True,52.414883,13.322035
+Sembritzkistraße 24 SP,Steglitz-Zehlendorf,06100204,2407,614,True,52.452413,13.352078
+Von-der-Trenck-Straße 10 SP,Steglitz-Zehlendorf,06400736,5174,813,True,52.421399,13.200433
+Pfeddersheimer Weg SP,Steglitz-Zehlendorf,06400737,3311,547,True,52.427471,13.209147
+Mörchinger Straße SP -1/2,Steglitz-Zehlendorf,06300527,140,368,False,52.437916,13.278122
+Heinrich-Laehr-Park SP -2/2,Steglitz-Zehlendorf,06300528,1151,2111,True,52.412926,13.270141
+Mörchinger Straße SP -2/2,Steglitz-Zehlendorf,06300527,93,429,False,52.438192,13.278903
+Dampferanlegestelle Wannsee SP,Steglitz-Zehlendorf,06400735,467,26,False,52.421357,13.175643
+Dubrowplatz SP,Steglitz-Zehlendorf,06400838,357,720,True,52.435103,13.221337
+Grünzug am Buschgraben SP,Steglitz-Zehlendorf,06300524,3378,1427,True,52.421828,13.244661
+Heinrich-Laehr-Park SP -1/2,Steglitz-Zehlendorf,06300528,923,1996,True,52.413937,13.269786
+Fischtalpark SP -2/2,Steglitz-Zehlendorf,06400840,648,489,False,52.450227,13.262168
+Fischtalpark SP -1/2,Steglitz-Zehlendorf,06400840,421,693,True,52.44307,13.255756
+Schönower Straße 5 SP,Steglitz-Zehlendorf,06300526,1010,211,False,52.429248,13.257649
+Paul-Mebes-Park SP,Steglitz-Zehlendorf,06300526,707,897,True,52.432063,13.246241
+Grünzug Düppel-Süd SP -2/2,Steglitz-Zehlendorf,06300524,1193,1519,True,52.422477,13.24158
+Krumme Lanke SP - Argentinische Allee,Steglitz-Zehlendorf,06400840,3884,341,False,52.448688,13.246118
+Gemeindewäldchen SP,Steglitz-Zehlendorf,06400839,3528,866,True,52.435442,13.248421
+Nieritzweg SP,Steglitz-Zehlendorf,06300525,915,1761,True,52.415472,13.253559
+Bolchener Straße SP,Steglitz-Zehlendorf,06300527,4940,227,False,52.433373,13.277093
+Windsteiner Weg SP,Steglitz-Zehlendorf,06300525,134,2080,True,52.412374,13.256553
+Schönower Park SP,Steglitz-Zehlendorf,06300528,2735,411,False,52.427685,13.263203
+Ahornstraße 3 SP,Steglitz-Zehlendorf,06300526,1847,530,True,52.433981,13.253027
+Grünzug Düppel-Süd SP -1/2,Steglitz-Zehlendorf,06300524,784,1166,True,52.422037,13.233624
+Königstraße 36 SP,Steglitz-Zehlendorf,06300526,723,552,True,52.432929,13.251758
+Yehudi-Menuhin-Park SP,Steglitz-Zehlendorf,06400736,4063,319,False,52.426471,13.219761
+Klopstockstraße SP,Steglitz-Zehlendorf,06400838,833,851,True,52.441424,13.227057
+Marga-Meusel-Platz SP,Steglitz-Zehlendorf,06400839,250,477,False,52.438128,13.238439
+Straße Zum Löwen SP,Steglitz-Zehlendorf,06400735,931,954,True,52.426829,13.159004
+Schäferstraße SP,Steglitz-Zehlendorf,06400735,970,379,False,52.411524,13.136734
+Taylorstraße SP,Steglitz-Zehlendorf,06400842,575,590,True,52.456226,13.267477
+Breitensteinweg SP,Steglitz-Zehlendorf,06300525,2628,2363,True,52.409587,13.257767
+Waltershauser Straße SP,Steglitz-Zehlendorf,06200315,2133,795,True,52.424793,13.34601
+Schilfluch- / Moorgraben SP,Steglitz-Zehlendorf,06200420,1847,612,True,52.414629,13.296977
+Potsdamer Chaussee 66 C SP,Steglitz-Zehlendorf,06400736,868,778,True,52.422099,13.201162
+Rathaus Lankwitz SP -2/2,Steglitz-Zehlendorf,06200313,1128,90,False,52.437858,13.341719
+Altdorfer Straße 1 SP,Steglitz-Zehlendorf,06300632,1977,295,False,52.428486,13.305909
+Kolonie Schweizerland SP,Steglitz-Zehlendorf,06300632,785,659,True,52.42344,13.286422
+Edwin-Redslob-Straße SP,Steglitz-Zehlendorf,06400844,1593,629,True,52.459448,13.295707
+Pappritz- / Wichurastraße SP -3/4,Steglitz-Zehlendorf,06200316,2848,991,True,52.430154,13.362255
+Apoldaer Straße SP -1/2,Steglitz-Zehlendorf,06200317,731,1384,True,52.41973,13.343866
+Apoldaer Straße SP -2/2,Steglitz-Zehlendorf,06200317,1039,1313,True,52.420412,13.344099
+Gemeindepark Lankwitz SP,Steglitz-Zehlendorf,06200315,2562,12,False,52.431797,13.34798
+Dillgesstraße 11 SP,Steglitz-Zehlendorf,06200314,909,441,False,52.434937,13.341097
+Dorfaue Alt-Lankwitz SP,Steglitz-Zehlendorf,06200311,310,653,True,52.439462,13.352896
+Bernkastler Platz SP,Steglitz-Zehlendorf,06200313,1565,204,False,52.440234,13.346182
+Rathaus Lankwitz SP -1/2,Steglitz-Zehlendorf,06200313,268,130,False,52.437815,13.343879
+Teltowkanalpromenade SP,Steglitz-Zehlendorf,06300631,3334,63,False,52.429934,13.309315
+Döhlauer Pfad SP,Steglitz-Zehlendorf,06200311,3189,1137,True,52.438503,13.361745
+Ahlener Weg SP -2/2,Steglitz-Zehlendorf,06200420,888,687,True,52.411278,13.303642
+Ahlener Weg SP -1/2,Steglitz-Zehlendorf,06200420,3435,732,True,52.410603,13.304599
+Schloßpark Lichterfelde SP -2/2,Steglitz-Zehlendorf,06300630,892,539,True,52.438609,13.316959
+Schloßpark Lichterfelde SP -1/2,Steglitz-Zehlendorf,06300630,1236,525,True,52.439719,13.318676
+Augustaplatz SP,Steglitz-Zehlendorf,06300633,258,312,False,52.442499,13.30735
+Bäkepark SP -1/3,Steglitz-Zehlendorf,06100207,2238,731,True,52.447612,13.320385
+Bäkepark SP -2/3,Steglitz-Zehlendorf,06100207,1665,560,True,52.447392,13.322956
+Bäkepark SP -3/3,Steglitz-Zehlendorf,06100206,3255,514,True,52.444979,13.326397
+Georg-von-Siemens-Park SP,Steglitz-Zehlendorf,06100204,2702,504,True,52.449342,13.358686
+Brauerplatz SP,Steglitz-Zehlendorf,06200422,1413,499,False,52.424046,13.321285
+Rathaus Lichterfelde Ost SP,Steglitz-Zehlendorf,06200421,597,542,True,52.429117,13.316996
+Osdorfer Straße 90-91 SP,Steglitz-Zehlendorf,06200423,2274,1370,True,52.410868,13.322227
+Lilienthal-Gedenkstätte SP -2/2,Steglitz-Zehlendorf,06200423,483,1694,True,52.413958,13.33798
+Johann-Baptist-Gradl-Grünanlage SP -1/4,Steglitz-Zehlendorf,06200423,1068,1127,True,52.415492,13.321427
+Lilienthal-Gedenkstätte SP -1/2,Steglitz-Zehlendorf,06200423,2318,1693,True,52.412271,13.328963
+Kolonie Königsgraben SP,Steglitz-Zehlendorf,06200317,1068,1040,True,52.422878,13.351607
+Calandrellistraße 51 SP,Steglitz-Zehlendorf,06200312,2246,386,False,52.441627,13.338711
+Johann-Baptist-Gradl-Grünanlage SP -3/4,Steglitz-Zehlendorf,06200423,908,1322,True,52.413423,13.323373
+Johann-Baptist-Gradl-Grünanlage SP -4/4,Steglitz-Zehlendorf,06200423,457,1562,True,52.411417,13.32576
+Pappritz- / Wichurastraße SP -1/4,Steglitz-Zehlendorf,06200317,2695,728,True,52.422981,13.359855
+Külzer Straße 3 SP,Steglitz-Zehlendorf,06100209,1507,427,False,52.458834,13.33248
+Finckensteinallee 170 SP,Steglitz-Zehlendorf,06300634,1678,446,False,52.432912,13.280373
+Elisabethstraße 37 SP,Steglitz-Zehlendorf,06200314,842,700,True,52.432083,13.334347
+Rütliplatz SP,Steglitz-Zehlendorf,06300632,973,358,False,52.425674,13.292025
+Breite Straße 6 SP,Steglitz-Zehlendorf,06100207,3114,528,True,52.453338,13.326683
+Karlplatz SP,Steglitz-Zehlendorf,06300634,630,1214,True,52.438153,13.295654
+Kaulbachstraße 55 SP,Steglitz-Zehlendorf,06200312,2339,285,False,52.438129,13.338891
+Stubenrauchstraße 14b SP,Steglitz-Zehlendorf,06300633,1072,741,True,52.441683,13.300797
+Marschnerstraße 44-46 SP,Steglitz-Zehlendorf,06300630,1016,305,False,52.44382,13.316567
+Potsdamer Straße 5 SP (Steglitz),Steglitz-Zehlendorf,06300634,2954,522,True,52.433794,13.302553
+Althoffstraße 22 SP,Steglitz-Zehlendorf,06100208,727,411,False,52.457415,13.327645
+Schönhauser Straße 9 SP,Steglitz-Zehlendorf,06100209,834,232,False,52.461142,13.335006
+Südendstraße 24 SP,Steglitz-Zehlendorf,06100208,1037,499,False,52.455468,13.333681
+Keffenbrinkweg SP,Steglitz-Zehlendorf,06200316,1570,1032,True,52.430881,13.363123
+Sachsenwaldstraße 4 SP,Steglitz-Zehlendorf,06100210,926,304,False,52.463101,13.340527
+Lenbachstraße 10 SP,Steglitz-Zehlendorf,06100209,2062,466,False,52.465639,13.338208
+Peschkestraße 11 SP,Steglitz-Zehlendorf,06100209,1224,414,False,52.464433,13.332156
+Fregestraße 39 SP,Steglitz-Zehlendorf,06100209,2197,455,False,52.464225,13.332773
+Lepsiusstraße 10 SP,Steglitz-Zehlendorf,06100103,1062,294,False,52.465742,13.321413
+Martinstraße 9 SP,Steglitz-Zehlendorf,06100207,628,529,True,52.452494,13.323269
+Pappritz- / Wichurastraße SP -2/4,Steglitz-Zehlendorf,06200316,487,866,True,52.427136,13.360651
+Wilkestr. 21 -23 (Spielplatz) -  Uferpromenade Tegeler Hafen,Reinickendorf,12200515,2069,170,False,52.590374,13.275028
+Eschachstr./Tile-Brügge-Weg (Spielplatz),Reinickendorf,12500824,4236,54,False,52.591529,13.288039
+Gorkistr./Trettachzeile (Spielplatz),Reinickendorf,12500824,1319,104,False,52.589036,13.289725
+Senftenberger Ring 101 (Skate-Park),Reinickendorf,12601134,1138,20,False,52.599944,13.354041
+Senftenberger Ring 94/96 (Spielplatz),Reinickendorf,12601134,1724,128,False,52.600944,13.352662
+Lindauer Allee 59-61 (Spielplatz),Reinickendorf,12100206,1975,669,True,52.574818,13.342751
+Bernauer Str. 136 A (Spielplatz),Reinickendorf,12200413,3189,810,True,52.576489,13.276359
+Neptunstr. 6 (Spielplatz),Reinickendorf,12100101,324,246,False,52.562093,13.374145
+Sommerstr./Seebeckstr. (Spielplatz),Reinickendorf,12100102,3703,626,True,52.573295,13.377102
+Freizeitpark Tegel (Spielplatz),Reinickendorf,12200515,10336,104,False,52.593985,13.268317
+Eichborndamm 281 (Spielplatz),Reinickendorf,12500927,836,317,False,52.59482,13.330218
+Reiherallee 34 (Spielplatz),Reinickendorf,12400619,5526,1494,True,52.602743,13.239497
+Almazeile (Spielplatz),Reinickendorf,12400616,1443,1009,True,52.570815,13.230543
+Wolfacher Pfad/Zehntwerder Weg (Spielplatz),Reinickendorf,12500928,1399,562,True,52.611848,13.323365
+Kienhorstpark (Spielplatz),Reinickendorf,12100206,1707,268,False,52.576359,13.337751
+"Bahnhofspark, S-Bhf. Rdf. (Spielplatz)",Reinickendorf,12100205,256,1103,True,52.57669,13.349097
+Freiheitsweg 6 (Spielplatz),Reinickendorf,12100205,2997,1300,True,52.575696,13.358411
+Waldstr. 37 (Spielplatz) - innen,Reinickendorf,12200307,3475,826,True,52.576476,13.320274
+Letteallee 74a (Spielplatz),Reinickendorf,12100101,1684,284,False,52.562818,13.375434
+Ruppiner Ch./Ziegenorter Pfad (Spielplatz),Reinickendorf,12400618,249,2757,True,52.62236,13.234363
+Falkenplatz (Spielplatz),Reinickendorf,12400616,1179,1039,True,52.5854,13.227695
+Im Erpelgrund (Spielplatz),Reinickendorf,12400619,1413,1882,True,52.605892,13.242339
+"Mattenbuder Pfad, Eschengraben (Spielplatz)",Reinickendorf,12400617,509,1905,True,52.614933,13.224157
+Büsumer Pfad (Spielplatz),Reinickendorf,12400617,1117,1196,True,52.608754,13.22169
+Welfenallee 18/An der Buche (Spielplatz),Reinickendorf,12400720,1862,188,False,52.630166,13.288722
+"Vierwaldstätter Weg, Schäferseepark (Spielplatz)",Reinickendorf,12100204,3644,11,False,52.563787,13.357519
+Reginhardstr.169-171 (Spielplatz),Reinickendorf,12100103,1522,776,True,52.570721,13.368609
+Mittelbruchzeile I (Spielplatz),Reinickendorf,12100101,1273,379,False,52.567168,13.370555
+Seggeluchbecken (Spielplatz),Reinickendorf,12601031,4516,632,True,52.60432,13.347874
+Waldshuter Zeile (Spielplatz),Reinickendorf,12601032,2644,289,False,52.609515,13.33631
+Volkspark Wittenau/Göschenstr. (Spielplatz),Reinickendorf,12500927,1142,167,False,52.596404,13.33019
+Rathauspromenade 73-75 (Spielplatz),Reinickendorf,12500930,2382,332,False,52.586373,13.327371
+Letteplatz (Spielplatz),Reinickendorf,12100101,6355,6,False,52.563737,13.371212
+Deutsche Str./Genfer Str. (Spielplatz),Reinickendorf,12100204,611,522,True,52.568236,13.357316
+Kamekestr. (Spielplatz),Reinickendorf,12100102,2228,799,True,52.570544,13.374593
+Dianaplatz/Dianastr. (Spielplatz),Reinickendorf,12500928,665,14,False,52.605902,13.312677
+Ludwig-Lesser-Park (Spielplatz),Reinickendorf,12400721,2471,823,True,52.639621,13.28946
+Waldseepark (Spielplatz),Reinickendorf,12400723,1861,753,True,52.623129,13.319078
+"Freizeitpark Tegel, Campestr. 11 (Spielplatz)",Reinickendorf,12200515,3102,56,False,52.592942,13.268054
+Markendorfer Str. 25 (Spielplatz),Reinickendorf,12601236,2361,749,True,52.595239,13.34328
+Greenwichpromenade (Spielplatz),Reinickendorf,12200515,893,208,False,52.587259,13.274385
+Saalmannsteig 12 (Spielplatz),Reinickendorf,12200307,1543,174,False,52.577644,13.33034
+Klamannstr./Borggrevestr. (Spielplatz),Reinickendorf,12100206,1223,396,False,52.573394,13.338562
+Sommerfelder Str. (Spielplatz),Reinickendorf,12500825,1272,1146,True,52.581045,13.30102
+Nordgraben/Techowpromenade (Spielplatz),Reinickendorf,12500926,964,129,False,52.587902,13.329172
+Steinbergpark (Spielplatz),Reinickendorf,12500824,2876,429,False,52.597701,13.306305
+Thurgauer Str./Aroser Allee (Spielplatz),Reinickendorf,12100205,6745,860,True,52.570802,13.352597
+Friedrich-Wilhelm-Str. 75 (Spielplatz),Reinickendorf,12100103,3425,501,True,52.569024,13.363756
+Klemkepark (Spielplatz),Reinickendorf,12100103,1197,1192,True,52.575099,13.362285
+Breitkopfbecken/Armbrustweg (Spielplatz),Reinickendorf,12100103,1090,978,True,52.57333,13.364789
+"Letteallee 25, Semkensteig (Spielplatz)",Reinickendorf,12100101,606,166,False,52.563447,13.368312
+"Berliner Str. 82, Durchgang Buddestr. (Spielplatz)",Reinickendorf,12200412,567,261,False,52.585821,13.289467
+Lärchenkamp (Spielplatz),Reinickendorf,12100205,4722,537,True,52.567471,13.341493
+Amendestr. 84/86 (Spielplatz),Reinickendorf,12100102,1069,627,True,52.569188,13.369328
+"Ascheberger Weg, Bolzplatz",Reinickendorf,12200412,540,275,False,52.573057,13.283506
+Karolinenstr.(Fitnessplatz),Reinickendorf,12200515,234,123,False,52.592254,13.279197
+Steinbergpark (Fitnessplatz),Reinickendorf,12500824,153,511,True,52.597129,13.305892
+Senftenberger Ring 94 (BMX-/Rodelbahn),Reinickendorf,12601134,4868,84,False,52.600217,13.351769
+Senftenberger Ring 23 (Spielplatz),Reinickendorf,12601134,6855,132,False,52.601144,13.356014
+Senftenberger Ring Fitnessplatz (Mittelfeldbecken),Reinickendorf,12601134,162,200,False,52.601307,13.355301
+Herrenholzbecken (Spielplatz),Reinickendorf,12601031,1813,560,True,52.60499,13.329474
+"Kienhorstpark, Ausstellungsfläche BSF (Spielplatz)",Reinickendorf,12100206,849,958,True,52.577218,13.34703
+"Waldstr., Durchgang Kienhorststr. (2. Spielplatz)",Reinickendorf,12200308,1087,862,True,52.574615,13.320126
+"Waldstr. 70/71, Durchgang Kienhorststr. (1. Spielplatz)",Reinickendorf,12200308,1312,840,True,52.575377,13.320187
+Segenskirche - Auguste-Viktoria-Allee (Spielplatz),Reinickendorf,12200308,6333,631,True,52.570772,13.324547
+"Zobeltitzstr. 94 A, Fasanenpromenade (Spielplatz)",Reinickendorf,12200310,2780,0,False,52.570524,13.308843
+Borsigaue/Altenhofer Weg (Spielplatz),Reinickendorf,12500825,1417,754,True,52.58959,13.299973
+"Holländerstr. 36 B, verlängerte Teichstr. Süd (Spielplatz)",Reinickendorf,12100204,2047,300,False,52.563475,13.346045
+"Zobeltitzstr. 45-47, Rosengarten (Spielplatz)",Reinickendorf,12200309,751,626,True,52.568683,13.318063
+Buddeplatz (Spielplatz),Reinickendorf,12200515,1761,0,False,52.588306,13.288241
+"Mäckeritzwiesen, Vor den Toren I+II (Spielplatz)",Reinickendorf,12200414,1619,1629,True,52.550384,13.282961
+"Freizeitpark Lübars, Fasanerie (Spielplatz)",Reinickendorf,12500929,9254,5,False,52.607442,13.365765
+Falkentaler Steig 12 (Spielplatz),Reinickendorf,12400722,659,578,True,52.620733,13.303329
+Dr. Ilse-Kassel-Platz (Spielplatz),Reinickendorf,12400723,2189,6,False,52.616885,13.313074
+Spektegrünzug C Teil-1-Mehrgenerationenplatz,Spandau,05100208,5904,73,False,52.54816,13.163463
+Spektegrünzug C-Teil 1-Kletterfelsen,Spandau,05100208,531,322,False,52.544258,13.167428
+Mary-Poppins-Schulhort-SP,Spandau,05400943,147,329,False,52.47254,13.125245
+Altstadt-Spielpunkt 3 vor Karstadt,Spandau,05100316,4,73,False,52.536757,13.20307
+Münsinger Park (BS),Spandau,05100316,562,83,False,52.536155,13.19949
+Münsinger Park (KS),Spandau,05100316,1165,193,False,52.537064,13.198361
+Schulzenstraße (KS),Spandau,05100211,2483,1121,True,52.541345,13.178447
+Spektegrünzug B-(KS) Zeppelinstraße,Spandau,05100211,1065,1251,True,52.5416,13.182365
+Spektegrünzug B-(KS) an der Bötzowbahn,Spandau,05100211,1490,494,False,52.543925,13.170452
+Maselakepark 2 (KS),Spandau,05100104,143,658,True,52.55539,13.215102
+Altstadt-Spielpunkt 2 vor Karstadt,Spandau,05100316,3,21,False,52.536204,13.201999
+Maselakepark 1 (KS),Spandau,05100104,1114,644,True,52.555137,13.215803
+Haveleckpark (KS),Spandau,05300735,1530,1314,True,52.557119,13.228028
+Gorgasring (KS),Spandau,05300737,1613,475,False,52.540607,13.242095
+Wasserwerkstraße zw Falkenseer Chaussee / Pionierstr.,Spandau,05100208,272,610,True,52.554344,13.164002
+Altstadt-Markt (KS),Spandau,05100316,91,21,False,52.537052,13.205244
+Bullengrabengrünzug I-Päwesiner Weg (KS),Spandau,05200629,180,1273,True,52.530458,13.179822
+Saint-Exupery-Straße (KS)-Landstadt Gatow,Spandau,05400943,303,634,True,52.470582,13.130259
+Havelblick (KS),Spandau,05400942,509,984,True,52.492082,13.177254
+Spektegrünzug A-(KS)-Hohenzollernring,Spandau,05100316,760,881,True,52.5425,13.189839
+Torweg (KS),Spandau,05200418,2185,1622,True,52.539955,13.135366
+Landstadt Gatow (KS),Spandau,05400943,2036,637,True,52.473243,13.130713
+Hohenzollernpark (KS),Spandau,05100313,1552,468,False,52.554437,13.208181
+Boca-Raton-Straße (KS),Spandau,05100103,1344,903,True,52.561535,13.220583
+"Spektegrünzug C-Teil 2-(BS) ""Wilde Kerle""",Spandau,05100208,1278,1393,True,52.552074,13.144669
+Wansdorfer Platz I (BS),Spandau,05100105,571,933,True,52.558073,13.204984
+Spektegrünzug A-(KS)-Neuhausweg,Spandau,05100316,555,451,False,52.538632,13.194304
+Westerwaldstraße (KS),Spandau,05100209,3572,750,True,52.551979,13.175602
+Altstadt-Alte Stadtmauer (KKS),Spandau,05100316,301,94,False,52.537051,13.201425
+Wasserwerkstraße (KS),Spandau,05100208,5364,631,True,52.554937,13.164339
+Germersheimer Platz-östl. (KS),Spandau,05100210,968,1119,True,52.544498,13.187639
+Schmidt-Knobelsdorf-Straße (KS),Spandau,05200630,4498,1118,True,52.52529,13.178947
+Spandauer Burgwall (KS),Spandau,05200629,2507,321,False,52.528216,13.198252
+Im Spektefeld (KS),Spandau,05100208,1596,293,False,52.548366,13.160148
+Cosmarweg (KS),Spandau,05200525,7567,538,True,52.525319,13.155096
+Anschützweg-Mareyzeile (KS),Spandau,05200528,2390,392,False,52.517176,13.16156
+Ziegelhof (KKS),Spandau,05200629,65,470,False,52.529127,13.19947
+Hauptstraße 30 (KS),Spandau,05200422,1187,676,True,52.530454,13.138794
+Spandauer Straße (KS),Spandau,05200421,4191,1367,True,52.536583,13.144854
+Wilhelm-von-Siemens-Park (KS)-Dihlmannstr,Spandau,05300839,1078,650,True,52.543661,13.267338
+Jonny K.-Aktivpark-Egelpfuhlpark (KS),Spandau,05200527,1442,604,True,52.524645,13.170406
+"Földerichplatz (KS) ""Ritterburg""",Spandau,05200630,1248,553,True,52.520256,13.19363
+Reclamweg (BS),Spandau,05200527,494,806,True,52.520005,13.175403
+Zitadelle-östl Glacis (KKS),Spandau,05300736,293,435,False,52.539553,13.213294
+Bullengrabengrünzug I-Elsflether Weg (KS),Spandau,05200629,3030,667,True,52.529753,13.189732
+Wörther Platz (KS),Spandau,05200631,1063,237,False,52.524366,13.20061
+Südpark (KS)-Parkbrücke,Spandau,05200633,1853,480,False,52.517139,13.191015
+Teltower Straße (KS),Spandau,05200632,758,878,True,52.524736,13.217875
+Stresowpark (KS),Spandau,05100317,1423,219,False,52.535134,13.207382
+Haveldüne (KKS) Havelfischer,Spandau,05200634,409,1354,True,52.502372,13.185284
+Heidelake-Ungewitterweg (KS),Spandau,05200419,1226,1309,True,52.542579,13.144111
+Jugendweg (KS),Spandau,05300841,2401,330,False,52.538173,13.264685
+Romy-Schneider-Str. (KS),Spandau,05300736,463,876,True,52.545562,13.225227
+Grützmachergraben (KS),Spandau,05300736,1681,498,False,52.548357,13.233731
+Wilhelm-von-Siemens-Park (KKS)-Quellweg,Spandau,05300839,527,578,True,52.543091,13.271115
+Wröhmännerpark II (KKS),Spandau,05100314,311,285,False,52.543425,13.208642
+"Fehrbelliner Tor ""Dschungeldorf"" (KS)",Spandau,05100312,5246,1025,True,52.554307,13.196129
+Parkstraße (KS),Spandau,05100313,2039,101,False,52.549069,13.210882
+Kolk (KKS),Spandau,05100316,421,199,False,52.539225,13.208154
+Falkenhagener Tor (KS)-Barrierefrei,Spandau,05100315,6142,1151,True,52.548873,13.192336
+Spektegrünzug A-(KS)-Jenneweg 2,Spandau,05100316,1723,557,True,52.540299,13.19299
+Spektegrünzug A-(BS)-Glacisweg,Spandau,05100316,918,409,False,52.538394,13.194745
+Grimnitzseepark-Genfenbergstr. (KS),Spandau,05200631,1123,531,True,52.517055,13.200018
+Spektegrünzug A-(BS)-südl KGA Tsingtau,Spandau,05100316,568,656,True,52.541523,13.192704
+Stresow-Plantage (KS),Spandau,05100317,1647,362,False,52.532167,13.203323
+Wröhmännerpark II (BS),Spandau,05100314,408,293,False,52.54356,13.20845
+Groß-Glienicker See-Badestelle Moorloch (KS),Spandau,05400943,564,116,False,52.460023,13.114766
+Koeltzepark (KKS),Spandau,05100314,128,452,False,52.545554,13.205963
+Germersheimer Platz-westl. (BS),Spandau,05100210,1232,1187,True,52.544593,13.186472
+Wansdorfer Platz II (KS),Spandau,05100105,584,905,True,52.558017,13.205878
+Bullengrabengrünzug IV-Magistratsweg (KS),Spandau,05200423,4119,908,True,52.529695,13.157192
+Waldschluchtpfad (KS),Spandau,05400942,983,1594,True,52.469441,13.17443
+Földerichplatz (BS) Bolzplatz,Spandau,05200630,979,617,True,52.519748,13.193627
+Runeberg (KS),Spandau,05400944,2366,52,False,52.454424,13.147043
+Spandauer Burgwall ( KKS),Spandau,05200629,161,302,False,52.527865,13.197997
+Koeltzepark (KS),Spandau,05100314,5043,494,False,52.546362,13.204113
+Aalemann-2 Fährstation (KS),Spandau,05100101,548,1059,True,52.57346,13.22314
+Jonny K.-Aktivpark-Egelpfuhlpark (BS),Spandau,05200527,640,654,True,52.524345,13.171681
+Mittelstraße (KS),Spandau,05100315,2999,761,True,52.547735,13.199243
+Waldpark Hakenfelde (KS),Spandau,05100101,2117,329,False,52.565969,13.206268
+Imchenallee (BS),Spandau,05400944,512,103,False,52.45339,13.150017
+Cladow Center (KKS),Spandau,05400944,48,107,False,52.454828,13.143886
+Metzer Platz (KKS),Spandau,05200630,35,9,False,52.525151,13.196716
+Windmühlenberg (KS),Spandau,05400942,1051,721,True,52.486554,13.173499
+An der Havelspitze (KS),Spandau,05100104,1231,786,True,52.55544,13.218539
+Groß-Glienicker See-Verlängerte Uferpromenade (BS),Spandau,05400943,903,64,False,52.460234,13.115474
+Grützmacherpark  West (KS),Spandau,05300736,1037,507,True,52.545137,13.229662
+Paula-Hirschfeld-Promenade (KS),Spandau,05100313,1277,508,True,52.545332,13.210324
+Goldbeckweg (BS) Bolzplatz,Spandau,05300736,725,564,True,52.542237,13.230538
+Poelzigpark (KS),Spandau,05100104,2072,1001,True,52.559273,13.218064
+Pfarrer-Theile-Straße (KS),Spandau,05200525,2048,205,False,52.525488,13.147859
+Richard-Münch-Straße (BS)-Blauer Platz,Spandau,05200525,1235,123,False,52.524064,13.148634
+Havelspitze-Uferpromenade (KS),Spandau,05100104,818,1048,True,52.557245,13.221151
+Aalemannufer-Zu den Fichtewiesen (KS),Spandau,05100101,366,829,True,52.574059,13.21687
+Aalemannufer-Am Teufelsbruch (KS),Spandau,05100101,1751,790,True,52.574589,13.213004
+Am Rain (KS),Spandau,05200524,556,305,False,52.527013,13.136482
+Jaczostraße (KS),Spandau,05200634,4182,452,False,52.511787,13.188025
+Bundesring (Nord) - Spielplatz,Tempelhof-Schöneberg,07400721,253,554,True,52.478758,13.381357
+"Feldstedter Weg 30,32 / Schillerstr.67",Tempelhof-Schöneberg,07601442,2534,1535,True,52.411021,13.396566
+Heilandsweide - Bolzplatz,Tempelhof-Schöneberg,07601237,600,351,False,52.413718,13.368607
+Lichtenrader Damm 201,Tempelhof-Schöneberg,07601443,2325,130,False,52.395367,13.407435
+Marienhöhe - Spielplatz Marienhöher Weg,Tempelhof-Schöneberg,07400826,5277,282,False,52.452638,13.368311
+Heilandsweide - Spielplatz,Tempelhof-Schöneberg,07601237,1428,590,True,52.415267,13.373312
+Hampelsche Baumschule - Spielplatz II,Tempelhof-Schöneberg,07601340,1202,812,True,52.409488,13.352909
+Lessingplatz - Bolzplatz,Tempelhof-Schöneberg,07601442,171,976,True,52.405423,13.392181
+Spirdingseestr. 1,Tempelhof-Schöneberg,07601547,1192,1014,True,52.378508,13.411712
+Hattenheimer Str. 3 - Spielplatz,Tempelhof-Schöneberg,07400928,2048,217,False,52.461733,13.421648
+Taunusstr.73,Tempelhof-Schöneberg,07601443,4078,703,True,52.396603,13.415933
+Tauernallee/Ankogelweg - Spielplatz,Tempelhof-Schöneberg,07501134,854,1526,True,52.4248,13.401125
+Ringstr. Süd - Spielplatz Ringstr. 18-23,Tempelhof-Schöneberg,07501029,7374,514,True,52.444876,13.369194
+Hollabergweg 69,Tempelhof-Schöneberg,07601238,1645,935,True,52.419048,13.383926
+FZP Marienfelde - Bolzplätze,Tempelhof-Schöneberg,07601341,3832,1086,True,52.403704,13.368629
+Götzstr. 64 östl. Felixstr. - Spielplatz,Tempelhof-Schöneberg,07400927,2549,423,False,52.462175,13.395228
+Franziusweg 4,Tempelhof-Schöneberg,07601546,1372,614,True,52.397508,13.386674
+Schätzelberge - Spielpl. Steinhellenweg,Tempelhof-Schöneberg,07501031,2172,832,True,52.449933,13.395605
+Germaniastr. 1,Tempelhof-Schöneberg,07400927,546,164,False,52.465394,13.389427
+FZP Marienfelde - Skateboard,Tempelhof-Schöneberg,07601341,1744,1054,True,52.403929,13.366145
+Illigstr./ Grenzweg,Tempelhof-Schöneberg,07601546,1936,688,True,52.394253,13.38658
+Priesterweg 21,Tempelhof-Schöneberg,07300619,7558,484,False,52.464381,13.356805
+Ella-Barowsky-Straße 5-7 (Spiel),Tempelhof-Schöneberg,07200412,1387,261,False,52.478415,13.355956
+Dennewitzstr. 25-26 - Bolzplatz,Tempelhof-Schöneberg,07100205,457,69,False,52.497558,13.36798
+Crellestr. 18 - Spielplatz,Tempelhof-Schöneberg,07200411,1778,589,True,52.487232,13.361165
+Pallasstr. 7 - Spielplatz,Tempelhof-Schöneberg,07100103,2733,186,False,52.49523,13.358454
+Gottlieb-Dunkel-Str.-Spielplatz,Tempelhof-Schöneberg,07400928,4211,275,False,52.460055,13.415579
+Pechsteinstr. - Verlängerung,Tempelhof-Schöneberg,07601548,2279,1212,True,52.385408,13.427843
+Eisenacher Str. 94-95 - Spielstraße,Tempelhof-Schöneberg,07100204,454,258,False,52.493373,13.35019
+Riemenschneider Weg 11,Tempelhof-Schöneberg,07300619,882,721,True,52.465131,13.350166
+Hans-Baluschek-Park - Spielbereiche,Tempelhof-Schöneberg,07300619,457,502,True,52.470335,13.361168
+Gleditschstr. 11-13 - Spielplatz,Tempelhof-Schöneberg,07100103,991,52,False,52.495842,13.355901
+Tempelhofer Damm 103,Tempelhof-Schöneberg,07400721,495,12,False,52.471382,13.386167
+Handjerystr. 61,Tempelhof-Schöneberg,07300516,1265,372,False,52.46875,13.330823
+Bornstr./ Büsingstr. 21,Tempelhof-Schöneberg,07300516,2902,3,False,52.46583,13.325951
+Schwalbacher Str. 9 / Rheingaustr.,Tempelhof-Schöneberg,07300516,1986,290,False,52.469915,13.321847
+Dickhardtstr. 16,Tempelhof-Schöneberg,07300618,459,364,False,52.467802,13.334362
+Retzdorffpromenade 4 - Spielplatz,Tempelhof-Schöneberg,07300516,1686,323,False,52.46786,13.322509
+Niedstr. 8,Tempelhof-Schöneberg,07300517,935,187,False,52.472729,13.333539
+Friedrich-Wilhelm-Platz - Spielplatz,Tempelhof-Schöneberg,07300515,104,16,False,52.472779,13.328094
+Stubenrauchstr. 6,Tempelhof-Schöneberg,07300516,685,346,False,52.469437,13.326362
+Handjerystr. 27,Tempelhof-Schöneberg,07300517,945,210,False,52.472272,13.332346
+Görrestr. 16/Bachestr. 10,Tempelhof-Schöneberg,07300515,1587,217,False,52.474657,13.326836
+Innsbrucker Platz - Spielplatz,Tempelhof-Schöneberg,07300618,1112,113,False,52.477662,13.344857
+Ceciliengärten - Spielplatz,Tempelhof-Schöneberg,07300618,662,412,False,52.474948,13.341814
+Wielandstr. 40/41,Tempelhof-Schöneberg,07300618,1815,359,False,52.473745,13.339551
+Perelsplatz - Spielplatz,Tempelhof-Schöneberg,07300517,884,29,False,52.475658,13.334669
+Ringstr. Nord - Spielplatz Ringstr. 10,Tempelhof-Schöneberg,07400826,834,410,False,52.446245,13.36477
+Ekensunder Platz - Spielplatz,Tempelhof-Schöneberg,07601442,4378,23,False,52.396609,13.397327
+Bosepark - Spielplatz,Tempelhof-Schöneberg,07400824,1864,120,False,52.463188,13.379258
+Küstriner Str.,Tempelhof-Schöneberg,07601443,6528,1563,True,52.410187,13.415465
+Kaiserplatz - Spielplatz,Tempelhof-Schöneberg,07601547,1059,949,True,52.3791,13.405904
+Hirzerweg - Spielplatz,Tempelhof-Schöneberg,07501133,2346,786,True,52.432556,13.384732
+Volkspark Mariendorf - Rixdorfer Str. 15,Tempelhof-Schöneberg,07501031,1369,350,False,52.442483,13.395484
+Bundesring (Süd) - Spielplatz,Tempelhof-Schöneberg,07400721,2224,451,False,52.477366,13.381416
+Am Hellespont - Spielplatz,Tempelhof-Schöneberg,07501032,3166,1146,True,52.442797,13.408783
+Domagkstraße 4a (Spielplatz),Tempelhof-Schöneberg,07601237,1256,396,False,52.416107,13.367525
+Riegerzeile,Tempelhof-Schöneberg,07501029,304,100,False,52.445065,13.378138
+Hildburghauser Str.,Tempelhof-Schöneberg,07601236,9759,698,True,52.414883,13.352437
+Sennockstr.,Tempelhof-Schöneberg,07400824,1708,181,False,52.467675,13.383985
+Richterstr. - Spielplatz,Tempelhof-Schöneberg,07501030,3101,172,False,52.441479,13.385217
+Erich-Hermann-Platz,Tempelhof-Schöneberg,07601546,1770,387,False,52.389007,13.393819
+Lessingplatz - Spielplatz,Tempelhof-Schöneberg,07601442,849,1003,True,52.405901,13.39208
+Alarichplatz - Spielplatz,Tempelhof-Schöneberg,07400826,6747,199,False,52.453588,13.376189
+Garten der Blumen und Wasserspiele,Tempelhof-Schöneberg,07400721,5764,573,True,52.481038,13.378459
+Buchsteinweg/Säntisstr. 10,Tempelhof-Schöneberg,07501135,1439,1555,True,52.422707,13.394387
+Amstelveen - Spielplatz,Tempelhof-Schöneberg,07601341,192,827,True,52.406539,13.358652
+Burgemeisterpark - Spielplatz,Tempelhof-Schöneberg,07400825,6223,160,False,52.456816,13.378758
+Wimbachpromenade - Spielplatz,Tempelhof-Schöneberg,07501134,766,847,True,52.430912,13.398853
+Maximilian-Kaller-Str. - Spielplatz,Tempelhof-Schöneberg,07601236,12075,633,True,52.418145,13.355898
+Teltowkanal Südpromenade - Spielplatz,Tempelhof-Schöneberg,07501029,160,534,True,52.451031,13.375547
+Lehnepark - Spielplatz,Tempelhof-Schöneberg,07400824,563,240,False,52.463424,13.382584
+Lichtenrader Graben West - Spielplatz,Tempelhof-Schöneberg,07601544,1531,325,False,52.388869,13.402009
+Achenbachpromenade - Spielplatz,Tempelhof-Schöneberg,07400720,5865,292,False,52.484281,13.378771
+Stegerwaldstr. 52,Tempelhof-Schöneberg,07601236,1447,257,False,52.421533,13.367186
+Gutspark Marienfelde - Spielplatz,Tempelhof-Schöneberg,07601237,1811,571,True,52.410561,13.370388
+Rohrbeckstr. - Spielplatz,Tempelhof-Schöneberg,07400928,1055,18,False,52.462688,13.41766
+Bäumerplan - Spielplatz,Tempelhof-Schöneberg,07400721,7775,674,True,52.479723,13.37513
+Augsburger Platz - Spielplatz,Tempelhof-Schöneberg,07601548,4528,563,True,52.385477,13.418378
+Volkspark Mariendorf - Prühßstraße,Tempelhof-Schöneberg,07501031,6269,414,False,52.443929,13.392898
+Ma-Damm - Ullsteinstr. - Spielplatz,Tempelhof-Schöneberg,07501030,2095,179,False,52.451086,13.384133
+Hampelsche Baumschule - Spielplatz I,Tempelhof-Schöneberg,07601340,1401,840,True,52.412458,13.350402
+Wolffring - Spielplatz,Tempelhof-Schöneberg,07400721,803,547,True,52.480635,13.380385
+Machonstr. 33-35,Tempelhof-Schöneberg,07501030,807,189,False,52.447558,13.382434
+Volkspark Mariendorf - Mariendorfer Damm,Tempelhof-Schöneberg,07501031,1715,145,False,52.443037,13.386891
+Lortzingplatz - Spielplatz,Tempelhof-Schöneberg,07601546,3351,747,True,52.379802,13.394952
+Tempelhofer Damm 161 - Spielplatz,Tempelhof-Schöneberg,07400927,250,92,False,52.463968,13.387295
+Poppenreuther Weg - Spielplatz,Tempelhof-Schöneberg,07601341,5184,756,True,52.408316,13.354747
+Marienhöhe - Spielplatz Gerdsmeyerweg,Tempelhof-Schöneberg,07400826,4960,407,False,52.453975,13.366151
+Franckepark - Spielplatz,Tempelhof-Schöneberg,07400927,873,199,False,52.4607,13.387741
+Ringstr. 27,Tempelhof-Schöneberg,07501029,1972,563,True,52.444421,13.370851
+Rehagener Platz,Tempelhof-Schöneberg,07601547,1267,389,False,52.384029,13.402826
+Götzstraße 30,Tempelhof-Schöneberg,07400927,469,217,False,52.462816,13.391812
+Kitty-Kuse-Platz Spielplatz,Tempelhof-Schöneberg,07200413,518,443,False,52.481162,13.364831
+Geßlerstraße,Tempelhof-Schöneberg,07200414,2097,675,True,52.486615,13.367003
+Cheruskerpark Spielplatz Nord,Tempelhof-Schöneberg,07200413,708,305,False,52.483426,13.357748
+Baumeisterstr.,Tempelhof-Schöneberg,07300618,343,106,False,52.470545,13.340907
+Finchleystr. - Lichtenrader Graben West,Tempelhof-Schöneberg,07601544,2876,317,False,52.391005,13.404154
+Bülowstr. 69 - Spielplatz,Tempelhof-Schöneberg,07100205,474,64,False,52.496956,13.368204
+Alboinplatz - Spielplatz,Tempelhof-Schöneberg,07400822,2596,128,False,52.459961,13.369002
+Cranachstr. 25,Tempelhof-Schöneberg,07300619,1250,486,False,52.464479,13.342259
+Grazer Platz - Spielplatz,Tempelhof-Schöneberg,07300619,3165,512,True,52.467323,13.348812
+Der Insulaner - Spielplatz,Tempelhof-Schöneberg,07300619,6409,21,False,52.458563,13.350261
+Cheruskerpark - Spielplatz Süd,Tempelhof-Schöneberg,07200413,1937,18,False,52.480517,13.358672
+Cheruskerstr. 8 / Roßbachstr. 4,Tempelhof-Schöneberg,07200413,590,319,False,52.483407,13.359345
+Naumannstr. 42/44,Tempelhof-Schöneberg,07200413,1359,336,False,52.48199,13.3631
+Ebersstr. 85-86,Tempelhof-Schöneberg,07200410,976,267,False,52.48186,13.354841
+Torgauerstr. 3/ Leberstr.,Tempelhof-Schöneberg,07200413,2555,235,False,52.479476,13.361917
+Brunhildstr. 1,Tempelhof-Schöneberg,07200414,648,660,True,52.486293,13.362235
+Herbertstr. 10,Tempelhof-Schöneberg,07200410,614,446,False,52.486015,13.358972
+Hohenfriedbergstr. 25-26,Tempelhof-Schöneberg,07200414,2123,582,True,52.487743,13.36536
+Katzlerstr. 1/Yorckstr. 50 - Spielplatz,Tempelhof-Schöneberg,07100206,379,20,False,52.492664,13.368615
+Katzlerstr. 12,Tempelhof-Schöneberg,07100206,3012,135,False,52.491153,13.369684
+Gotenstr. 83-84 - Spielplatz,Tempelhof-Schöneberg,07200413,1649,523,True,52.485064,13.360888
+Nelly-Sachs-Park - Spielplatz,Tempelhof-Schöneberg,07100205,1732,106,False,52.498214,13.367759
+Mansteinstr. 11,Tempelhof-Schöneberg,07100206,1274,126,False,52.492099,13.367038
+Herbertstr. 8-9,Tempelhof-Schöneberg,07200410,845,435,False,52.48556,13.359095
+Leuthener Platz - Spielplatz,Tempelhof-Schöneberg,07200413,1398,306,False,52.481164,13.362952
+Frobenstr. 12-19 - Spielplatz,Tempelhof-Schöneberg,07100103,2523,204,False,52.497427,13.359631
+Maienstr. 1,Tempelhof-Schöneberg,07100102,1399,552,True,52.50103,13.352522
+Else-Lasker-Schüler-Str. 8,Tempelhof-Schöneberg,07100103,1633,448,False,52.500804,13.356217
+Frobenstr. 28-29,Tempelhof-Schöneberg,07100103,2945,136,False,52.499467,13.360789
+Eisenacher Str. 120,Tempelhof-Schöneberg,07100102,1294,421,False,52.499447,13.35026
+Eisenacher Str. 4-5,Tempelhof-Schöneberg,07100102,1029,344,False,52.499133,13.349164
+Alice-Salomon-Park - Spielplatz,Tempelhof-Schöneberg,07100204,1822,420,False,52.491329,13.350469
+Haberlandstr. 2-4,Tempelhof-Schöneberg,07200307,2297,292,False,52.491317,13.338692
+Eisenacher Str. 94-95 - Spielplatz,Tempelhof-Schöneberg,07100204,3492,261,False,52.493059,13.350184
+Rosenheimer Str. - Spielplatz,Tempelhof-Schöneberg,07200307,2333,296,False,52.490634,13.341319
+Berchtesgadener Str. 29-31,Tempelhof-Schöneberg,07200307,2544,180,False,52.489754,13.344138
+Hohenstaufenstr. 6,Tempelhof-Schöneberg,07100102,575,122,False,52.495086,13.351671
+Motzstr. 51,Tempelhof-Schöneberg,07100101,678,119,False,52.49608,13.343687
+Barbarossastr. 66,Tempelhof-Schöneberg,07100204,804,330,False,52.491818,13.352919
+Starnberger Str. 1 - Spielplatz,Tempelhof-Schöneberg,07100204,529,461,False,52.492766,13.346913
+Rudolph-Wilde-Park - Spielpl. Milchhaus,Tempelhof-Schöneberg,07200308,239,104,False,52.483831,13.343597
+Viktoria-Luise-Platz - Spielplatz,Tempelhof-Schöneberg,07100101,54,208,False,52.495823,13.34259
+Salzburger Str. 14 - Spielplatz,Tempelhof-Schöneberg,07200307,836,205,False,52.487755,13.341001
+Heinrich-v.-Kleist-Park Spielplatz Nord,Tempelhof-Schöneberg,07100204,4073,175,False,52.493464,13.359509
+Heinrich-v.-Kleist-Park - Spielplatz Süd,Tempelhof-Schöneberg,07100204,1099,421,False,52.491257,13.359239
+Neue Steinmetzstr. 5,Tempelhof-Schöneberg,07100206,520,420,False,52.490895,13.362747
+Motzstr. 46,Tempelhof-Schöneberg,07100101,1017,29,False,52.496798,13.344412
+Neue Steinmetzstr. - Spielstr.,Tempelhof-Schöneberg,07100206,737,437,False,52.490914,13.362372
+Kurt-Hiller-Park - Spielplatz,Tempelhof-Schöneberg,07200409,6311,531,True,52.490023,13.358242
+Belziger Str. 8-10,Tempelhof-Schöneberg,07200409,3028,457,False,52.488395,13.355636
+Heinrich-Lassen-Park - Spielplatz II,Tempelhof-Schöneberg,07200409,1534,88,False,52.484835,13.350044
+Apostel-Paulus-Str./Kirche - Spielplatz,Tempelhof-Schöneberg,07200409,660,465,False,52.488737,13.352451
+Crellestr. 47,Tempelhof-Schöneberg,07200411,545,460,False,52.487176,13.357973
+Wartburgplatz - Spielstraße,Tempelhof-Schöneberg,07200409,2400,1,False,52.488047,13.346166
+Wartburgplatz - Spielplatz,Tempelhof-Schöneberg,07200409,1959,80,False,52.487442,13.346939
+Apostel-Paulus-Str. 36-38  - Spielplatz,Tempelhof-Schöneberg,07200409,3086,361,False,52.488156,13.351462
+Heinrich-Lassen-Park - Spielplatz I,Tempelhof-Schöneberg,07200409,1163,15,False,52.485041,13.348707
+Großgörschenstr. 29,Tempelhof-Schöneberg,07100206,1048,128,False,52.491578,13.367745
+"Friedenstraße 10-12, Spiel",Friedrichshain-Kreuzberg,02400520,1514,128,False,52.525789,13.428043
+"Annemirl-Bauer-Platz, Spiel Bolz",Friedrichshain-Kreuzberg,02500834,2149,23,False,52.504718,13.466189
+"Karl-Marx-Allee 70C-F, Spiel",Friedrichshain-Kreuzberg,02400623,1198,553,True,52.516854,13.434418
+"Weidenweg ggü. 23-25, Spiel",Friedrichshain-Kreuzberg,02400522,1351,342,False,52.517316,13.447943
+"Forckenbeckplatz, Spiel Bolz",Friedrichshain-Kreuzberg,02500727,5529,5,False,52.51952,13.461665
+"Holzmarktstr.  51, Spiel",Friedrichshain-Kreuzberg,02400623,2381,445,False,52.513559,13.426167
+"Comeniusplatz, Spiel Bolz",Friedrichshain-Kreuzberg,02400624,1526,56,False,52.511801,13.448135
+"Boxhagener Platz, Spiel",Friedrichshain-Kreuzberg,02500833,1172,85,False,52.51075,13.459071
+"Straße der Pariser Kommune 22-32, Spiel Bolz",Friedrichshain-Kreuzberg,02400624,2580,150,False,52.514976,13.441176
+"Rüdersdorfer Str. 45B, Spiel",Friedrichshain-Kreuzberg,02400624,2364,199,False,52.513313,13.443252
+"Simplonstr. 2-4/ Simon-Dach-Str. 34, Spiel",Friedrichshain-Kreuzberg,02500834,887,297,False,52.509595,13.456394
+"Forckenbeckplatz, Pädag. Spiel",Friedrichshain-Kreuzberg,02500727,1942,80,False,52.5201,13.459573
+"Forckenbeckplatz, Plansche",Friedrichshain-Kreuzberg,02500727,907,19,False,52.519662,13.460872
+"Liebigstraße 41A , Spiel",Friedrichshain-Kreuzberg,02500727,2293,292,False,52.517287,13.455094
+"Krautstraße 25-29, Spiel",Friedrichshain-Kreuzberg,02400623,1956,456,False,52.513875,13.427479
+"Mollstraße 23-24, Spiel",Friedrichshain-Kreuzberg,02400520,891,372,False,52.524238,13.424067
+"Volkspark Friedrichshain, Spiel 1",Friedrichshain-Kreuzberg,02400520,6924,65,False,52.528727,13.432463
+"Volkspark Friedrichshain, Spiel 2 Bolz",Friedrichshain-Kreuzberg,02400520,5064,70,False,52.529062,13.435073
+"Volkspark Friedrichshain, Spiel 4",Friedrichshain-Kreuzberg,02400520,742,200,False,52.524543,13.435719
+"Traveplatz, Spiel Bolz",Friedrichshain-Kreuzberg,02500832,1975,84,False,52.510649,13.470815
+"Lange Str. 86, Spiel Bolz",Friedrichshain-Kreuzberg,02400623,2349,458,False,52.513677,13.428292
+"Volkspark Friedrichshain, Spiel 5",Friedrichshain-Kreuzberg,02400520,1980,68,False,52.526561,13.428661
+"Andreasstr. 21-22, Spiel",Friedrichshain-Kreuzberg,02400623,896,330,False,52.514398,13.432527
+"Volkspark Friedrichshain, Spiel 3",Friedrichshain-Kreuzberg,02400520,5697,166,False,52.527524,13.430888
+"Palmkernzeile, Spiel",Friedrichshain-Kreuzberg,02500836,1495,212,False,52.495547,13.474786
+"Voigtstr. 17, Spiel",Friedrichshain-Kreuzberg,02500729,755,405,False,52.519005,13.469663
+"Petersburger Platz, Spiel Bolz",Friedrichshain-Kreuzberg,02400522,1028,27,False,52.521508,13.450281
+"Rudolfplatz, Spiel Bolz",Friedrichshain-Kreuzberg,02500835,2472,90,False,52.50314,13.45527
+"Büschingstr. 29, Spiel",Friedrichshain-Kreuzberg,02400520,3310,272,False,52.524302,13.428275
+"Hildegard-Jadamowitz-Str. 25, Spiel",Friedrichshain-Kreuzberg,02400624,621,355,False,52.515143,13.451835
+"Jessnerstr. 13, Spiel",Friedrichshain-Kreuzberg,02500832,750,229,False,52.512505,13.473421
+"Wühlischplatz, Spiel",Friedrichshain-Kreuzberg,02500834,92,72,False,52.507474,13.464792
+"Wilhelm-Stolze-Str. 36, Spiel",Friedrichshain-Kreuzberg,02400522,1774,294,False,52.524175,13.446113
+"Hübnerstr. 12-15, Spiel",Friedrichshain-Kreuzberg,02500727,3748,365,False,52.52004,13.455214
+"Weinstr. 3, Spiel",Friedrichshain-Kreuzberg,02400520,567,137,False,52.52592,13.426371
+"Höchste Str. ggü. 17-19, Spiel",Friedrichshain-Kreuzberg,02400520,1401,54,False,52.526603,13.426332
+"Alt-Stralau 50, Spiel",Friedrichshain-Kreuzberg,02500836,1968,320,False,52.49431,13.471038
+"Tunnelstr. 13, Spiel",Friedrichshain-Kreuzberg,02500836,761,35,False,52.489525,13.480908
+"Boxhagener Platz, Plansche",Friedrichshain-Kreuzberg,02500833,1148,85,False,52.511074,13.459225
+"Adalbertstr. 95A, Spiel",Friedrichshain-Kreuzberg,02300314,772,35,False,52.500449,13.418348
+"Müncheberger Str., Spiel",Friedrichshain-Kreuzberg,02400623,2447,169,False,52.513186,13.435438
+"Barnimstr. neben 38, Spiel Bolz",Friedrichshain-Kreuzberg,02400520,2215,324,False,52.524985,13.423729
+"Hausburgstr. 3-4, Spiel, Bolz",Friedrichshain-Kreuzberg,02500726,2383,518,True,52.526879,13.452039
+"Schleidenplatz, Spiel",Friedrichshain-Kreuzberg,02500729,1133,6,False,52.515405,13.472663
+Boxhagener Str. 119 Zufahrt Spiel,Friedrichshain-Kreuzberg,02500830,721,139,False,52.514868,13.454985
+"Karl-Marx-Allee 141-143, Spiel",Friedrichshain-Kreuzberg,02400522,1035,407,False,52.517099,13.452166
+"Auerstraße 8-20, Spiel Bolz",Friedrichshain-Kreuzberg,02400522,1642,308,False,52.518328,13.446088
+"Blumenstraße ggü. 39-49, Spiel",Friedrichshain-Kreuzberg,02400623,327,471,False,52.517497,13.431799
+"Lebuser Str. 15A, Spiel",Friedrichshain-Kreuzberg,02400521,1608,377,False,52.5191,13.432601
+"Lasdehner Str./ Hildegard-Jadamowitz-Str., Spiel",Friedrichshain-Kreuzberg,02400624,1454,430,False,52.515401,13.449437
+"Krautstraße 1-4, Spiel",Friedrichshain-Kreuzberg,02400623,428,377,False,52.517391,13.428798
+"Singerstr. 23, Spiel",Friedrichshain-Kreuzberg,02400623,688,461,False,52.515276,13.429167
+"Lichtenberger Straße 13, Spiel Bolz",Friedrichshain-Kreuzberg,02400521,2219,209,False,52.519598,13.429956
+"Wühlischstr. 3-4, Spiel",Friedrichshain-Kreuzberg,02500833,646,186,False,52.507601,13.466772
+Corinth-/ Persiusstr.,Friedrichshain-Kreuzberg,02500835,1764,243,False,52.500949,13.460014
+"Fischzug, Fit",Friedrichshain-Kreuzberg,02500836,2009,26,False,52.496849,13.472093
+"Müggelstr. 12, Spiel",Friedrichshain-Kreuzberg,02500832,614,63,False,52.510527,13.468931
+"Naunynstr. 43-45, Spiel",Friedrichshain-Kreuzberg,02300314,1186,151,False,52.502881,13.417609
+"Fontanepromenade, Spiel",Friedrichshain-Kreuzberg,02200210,1298,7,False,52.492651,13.408957
+"Lohmühleninsel, Spiel Bolz",Friedrichshain-Kreuzberg,02300419,7697,0,False,52.495441,13.446954
+"Cuvrystr. 40 / Wrangelstr. 61, Spiel",Friedrichshain-Kreuzberg,02300419,436,168,False,52.497479,13.444094
+"Lausitzer Platz, Spiel Bolz Basket",Friedrichshain-Kreuzberg,02300315,2241,35,False,52.500474,13.430562
+"Görlitzer Park, Spiel 2",Friedrichshain-Kreuzberg,02300418,2338,113,False,52.496708,13.435825
+"Pücklerstr. neben 12, Spiel Bolz",Friedrichshain-Kreuzberg,02300316,1956,504,True,52.504599,13.432285
+"Bernburger Str. 14-15, Spiel",Friedrichshain-Kreuzberg,02100101,1686,207,False,52.505691,13.377723
+"Luckauer Str. 11, 15, Spiel Bolz",Friedrichshain-Kreuzberg,02100104,2807,137,False,52.503676,13.413213
+"Wrangelstr. 10, Spiel Bolz",Friedrichshain-Kreuzberg,02300315,1241,254,False,52.503839,13.428438
+"Bevernstr.1/ May-Ayim-Ufer, Spiel",Friedrichshain-Kreuzberg,02300316,570,129,False,52.501983,13.442497
+"Falckensteinstr. 6, Spiel Bolz",Friedrichshain-Kreuzberg,02300419,3888,35,False,52.499517,13.442246
+"Falckensteinstr. 23/ Görlitzer Str. 48, Spiel",Friedrichshain-Kreuzberg,02300419,425,167,False,52.496855,13.440303
+"Wiener Str. 47-48/ Glogauer Str. 1, Spiel",Friedrichshain-Kreuzberg,02300418,1022,35,False,52.494855,13.438367
+"Zossener Str. 65, Bolz Basket",Friedrichshain-Kreuzberg,02200210,276,222,False,52.496446,13.396674
+"Besselpark, Spiel Plansche",Friedrichshain-Kreuzberg,02100102,2926,117,False,52.504212,13.393464
+"Marheinekeplatz, Spiel",Friedrichshain-Kreuzberg,02200211,446,185,False,52.489146,13.396207
+"Hallesche Str. neben 20, Spiel Bolz",Friedrichshain-Kreuzberg,02100101,4111,150,False,52.500848,13.384176
+"Bethanien, Waldemarstr. 57, Civilipark",Friedrichshain-Kreuzberg,02300314,3506,153,False,52.503459,13.42201
+"Stresemannstr. zw. 38-44, Spiel",Friedrichshain-Kreuzberg,02100101,1060,123,False,52.501394,13.387855
+"Hornstraße 18-21, Spiel",Friedrichshain-Kreuzberg,02200208,508,113,False,52.494168,13.381201
+"Chamissoplatz, Spiel",Friedrichshain-Kreuzberg,02200211,1001,274,False,52.48802,13.391113
+"Ohlauer Str. 26, Spiel",Friedrichshain-Kreuzberg,02300417,916,339,False,52.495944,13.430321
+"Schleiermacherstr. ggü. 8, Spiel",Friedrichshain-Kreuzberg,02200210,813,257,False,52.492938,13.399014
+"Urbanstr. 44, Spiel Bolz",Friedrichshain-Kreuzberg,02200212,2202,306,False,52.490485,13.416324
+"Grimmstr. 4-9 Promenade, Spiel",Friedrichshain-Kreuzberg,02200213,1572,88,False,52.493904,13.414423
+"Viktoriapark, Spiel Bolz",Friedrichshain-Kreuzberg,02200209,5603,13,False,52.487176,13.378457
+"Ratiborstr. 14B, Spiel",Friedrichshain-Kreuzberg,02300418,1301,270,False,52.491448,13.439333
+"Riemannstr., Spiel",Friedrichshain-Kreuzberg,02200211,63,266,False,52.490636,13.391716
+"Bethanien, Spiel Bolz",Friedrichshain-Kreuzberg,02300314,4319,54,False,52.503177,13.422951
+"Skalitzer Str. 121, Spiel",Friedrichshain-Kreuzberg,02300315,594,339,False,52.499462,13.423814
+"Alte Jakobstr. 128, Spiel",Friedrichshain-Kreuzberg,02100103,1358,382,False,52.503926,13.397242
+"Carl-Herz-Ufer 34, Spiel",Friedrichshain-Kreuzberg,02200210,1129,380,False,52.49659,13.399412
+"Dresdener Str. 127, Spiel",Friedrichshain-Kreuzberg,02300314,632,118,False,52.500487,13.416797
+"Solmsstr. 49, Spiel",Friedrichshain-Kreuzberg,02200210,503,306,False,52.493746,13.393651
+"Waldeckpark, Spiel Bolz",Friedrichshain-Kreuzberg,02100104,1569,29,False,52.506357,13.40357
+"Solmsstr. neben 38, Spiel Bolz Basket",Friedrichshain-Kreuzberg,02200211,615,337,False,52.491192,13.392932
+"Baerwaldstr./ Urbanstr., Spiel",Friedrichshain-Kreuzberg,02200210,753,367,False,52.493377,13.403075
+"Körtestr. 13, Spiel Bolz",Friedrichshain-Kreuzberg,02200212,2338,222,False,52.490443,13.410913
+"Wilhelmshöhe, Spiel Bolz",Friedrichshain-Kreuzberg,02200209,3476,174,False,52.486312,13.384404
+"Theodor-Wolff-Park, Spiel Bolz",Friedrichshain-Kreuzberg,02100102,3021,27,False,52.501263,13.390315
+"Görlitzer Park, Rasen-Bolzplatz",Friedrichshain-Kreuzberg,02300418,6966,27,False,52.497307,13.436468
+"Falckensteinstr. 19, Bolz",Friedrichshain-Kreuzberg,02300419,357,200,False,52.497395,13.440841
+"Urbanhafen, Spiel",Friedrichshain-Kreuzberg,02200213,106,121,False,52.495594,13.406296
+"Möckernstr. neben 81, Spiel",Friedrichshain-Kreuzberg,02200209,909,232,False,52.491164,13.379882
+"Baerwaldstr. 35, Spiel Bolz",Friedrichshain-Kreuzberg,02200211,2120,79,False,52.489647,13.398535
+"Bethanien, Bolz",Friedrichshain-Kreuzberg,02300314,2041,191,False,52.503502,13.421373
+"Naunynstr. 89-91/ Audre-Lorde-Str., Spiel",Friedrichshain-Kreuzberg,02300315,1272,226,False,52.500223,13.4266
+"Böcklerpark, Spiel Skate",Friedrichshain-Kreuzberg,02100106,973,50,False,52.496941,13.405946
+"Böckhstr. 25, Spiel Bolz",Friedrichshain-Kreuzberg,02200213,957,96,False,52.492868,13.420625
+"Obentrautstr. 56-58, Spiel Bolz",Friedrichshain-Kreuzberg,02200208,1020,370,False,52.49727,13.382525
+Möckernstr. 131/ Hallesche Str.,Friedrichshain-Kreuzberg,02100101,5609,220,False,52.501005,13.382349
+"Willibald-Alexis-Str. 23-24, Bolz",Friedrichshain-Kreuzberg,02200211,1587,283,False,52.487453,13.390414
+"Wilhelmstr. 121B, Spiel",Friedrichshain-Kreuzberg,02100101,2630,124,False,52.503559,13.386353
+"Mendelssohn-Bartholdy-Park, Spiel",Friedrichshain-Kreuzberg,02100101,331,44,False,52.502628,13.377065
+"Hohenstaufenplatz, Spiel Bolz",Friedrichshain-Kreuzberg,02200213,2328,28,False,52.491279,13.421794
+"Ratiborstr. 14E-G, Spiel",Friedrichshain-Kreuzberg,02300418,933,251,False,52.492652,13.439392
+"Oranienstr. 96, Spiel Bolz",Friedrichshain-Kreuzberg,02100103,545,208,False,52.507131,13.399449
+"Mittenwalder Str. 54-55, Spiel Bolz",Friedrichshain-Kreuzberg,02200210,829,328,False,52.493616,13.39742
+"Wassertorplatz Süd, Spiel",Friedrichshain-Kreuzberg,02100106,468,324,False,52.498225,13.413326
+"Audre-Lorde-Str. 34, Spiel",Friedrichshain-Kreuzberg,02300315,904,285,False,52.502692,13.428947
+"Naunynstr. 49-51, Spiel Bolz",Friedrichshain-Kreuzberg,02300314,1568,146,False,52.502325,13.417621
+"Böcklerpark, Spiel Bolz",Friedrichshain-Kreuzberg,02100106,1509,140,False,52.496329,13.409947
+"Cuvrystr. 13-15, Spiel Bolz",Friedrichshain-Kreuzberg,02300419,1478,24,False,52.498608,13.443415
+"Ritterstr./ Lobeckstr., Spiel",Friedrichshain-Kreuzberg,02100104,2467,411,False,52.503177,13.406255
+"Arndtstr. 8-9, Spiel Bolz",Friedrichshain-Kreuzberg,02200211,674,353,False,52.488527,13.393786
+"Waldemarstr. 30, Spiel",Friedrichshain-Kreuzberg,02300314,674,237,False,52.503557,13.418663
+"Görlitzer Park, Kinderbauernhof",Friedrichshain-Kreuzberg,02300418,6812,24,False,52.495668,13.438616
+"Marchlewskistr. 25, Spiel",Friedrichshain-Kreuzberg,02400624,667,178,False,52.515136,13.445308
+"Helsingforser Straße, Bolz Skate",Friedrichshain-Kreuzberg,02400625,2345,73,False,52.507681,13.448686
+"Laskerstr. 6, 8, Bolz",Friedrichshain-Kreuzberg,02500835,389,290,False,52.501276,13.464981
+"Marchlewskistr. 78, Spiel",Friedrichshain-Kreuzberg,02400624,1742,67,False,52.510872,13.446474
+"Gleisdreieck, Spiel 1",Friedrichshain-Kreuzberg,02200207,1674,221,False,52.496727,13.379313
+"Dossestr./ Gürtelstr., Spiel",Friedrichshain-Kreuzberg,02500832,1023,245,False,52.511307,13.474406
+"Dossestr. 19, Spiel",Friedrichshain-Kreuzberg,02500832,581,301,False,52.510737,13.473604
+"Gleisdreieck, Spiel 2",Friedrichshain-Kreuzberg,02200207,1175,21,False,52.494053,13.379048
+"Alt-Stralau 10-12, Spiel",Friedrichshain-Kreuzberg,02500836,1628,355,False,52.494379,13.468783
+"Simplonstr. 58-62, Spiel",Friedrichshain-Kreuzberg,02500834,1865,15,False,52.504959,13.464778
+"Mühlenstr. 64-73, Bolz",Friedrichshain-Kreuzberg,02400625,565,133,False,52.502936,13.444893
+"Bänschstraße 78, Spiel",Friedrichshain-Kreuzberg,02500729,744,185,False,52.516967,13.470529
+"Blumenstraße zw. 47 und 49, Spiel",Friedrichshain-Kreuzberg,02400623,3116,481,False,52.516915,13.431561
+"Böcklinstr. 11, Spiel",Friedrichshain-Kreuzberg,02500834,700,208,False,52.507064,13.466843
+"Knorrpromenade 6/ Krossener Str. 30-31, Bolz",Friedrichshain-Kreuzberg,02500833,893,164,False,52.50962,13.46269
+"Volkspark Friedrichshain, Plansche",Friedrichshain-Kreuzberg,02400520,1453,27,False,52.526979,13.428121
+"Eldenaer Str. 22/ Samariterstr. 21, Spiel",Friedrichshain-Kreuzberg,02500728,908,397,False,52.519933,13.467199
+"Schreinerstraße 25-26, Spiel",Friedrichshain-Kreuzberg,02500729,1371,181,False,52.516311,13.469787
+"Volkspark Friedrichshain, Spiel 7",Friedrichshain-Kreuzberg,02400520,550,189,False,52.52807,13.441253
+"Kreutzigerstr. 2-3, Spiel",Friedrichshain-Kreuzberg,02500830,1114,97,False,52.514543,13.460619
+"Schreinerstraße 48-49, Spiel",Friedrichshain-Kreuzberg,02500728,1475,372,False,52.517331,13.466825
+"Wismarplatz, Spiel",Friedrichshain-Kreuzberg,02500831,955,215,False,52.510752,13.464325
+"Schreinerstraße 45-46, Spiel",Friedrichshain-Kreuzberg,02500728,991,354,False,52.51714,13.46773
+"Oderstr. 15 / Jungstr. 27, Spiel",Friedrichshain-Kreuzberg,02500831,920,174,False,52.51151,13.46624
+"Gubener Straße 24, Spiel",Friedrichshain-Kreuzberg,02400624,974,121,False,52.51042,13.448698
+"Lindenstr. 76, Spiel Bolz",Friedrichshain-Kreuzberg,02100102,543,332,False,52.505669,13.395649
+"Volkspark Friedrichshain, Spiel 8",Friedrichshain-Kreuzberg,02400520,1587,129,False,52.528651,13.441579
+"Grünberger Straße 43-45, Spiel",Friedrichshain-Kreuzberg,02500833,1548,220,False,52.512655,13.455505
+"Krautstr. 30A, Bolz",Friedrichshain-Kreuzberg,02400623,818,513,True,52.512297,13.426621
+"Volkspark Friedrichshain, Spiel 9",Friedrichshain-Kreuzberg,02400520,141,277,False,52.528176,13.439763
+"Görlitzer Park, Spiel 1",Friedrichshain-Kreuzberg,02300418,2670,22,False,52.494685,13.44166
+Lübecker Str. 20-21,Mitte,01200625,1123,393,False,52.529542,13.345764
+Kolberger Str. 26,Mitte,01300836,731,426,False,52.544572,13.375153
+"Lützowstr. 43,  An der Pumpe",Mitte,01100103,1712,636,True,52.50485,13.357703
+Paulstr. 20 A Spielplatz,Mitte,01200628,242,687,True,52.519274,13.354558
+Großer Tiergarten - Hanseatenweg,Mitte,01200629,391,265,False,52.518021,13.344982
+Kirchstr. 8A - 13,Mitte,01200626,2226,380,False,52.52234,13.347698
+Großer Tiergarten - Oswald-Schumann-Kispi,Mitte,01100102,4142,0,False,52.515417,13.345979
+Zinzendorfstr. 12,Mitte,01200522,535,296,False,52.523614,13.33149
+Großer Tiergarten - Lutherbrücken-Kispi,Mitte,01100102,3119,414,False,52.516584,13.358591
+Levetzowstr. 7  Ecke Jagowstr.,Mitte,01200522,2226,446,False,52.521027,13.332901
+Quitzowstr. 137,Mitte,01200623,1072,609,True,52.53506,13.351979
+Wullenweberstr. 14 - 15,Mitte,01200522,1118,439,False,52.517542,13.333861
+Unionstr. 5,Mitte,01200520,2648,655,True,52.531827,13.337887
+Essener Str. 17 / Elberfelder Str.,Mitte,01200522,755,194,False,52.523206,13.33645
+Großer Tiergarten - Luiseninsel-Kispi,Mitte,01100102,3403,113,False,52.510861,13.366704
+Großer Tiergarten - Bartningallee,Mitte,01100102,2918,370,False,52.518977,13.348057
+Bremer Str. 30,Mitte,01200520,2400,612,True,52.531211,13.339221
+Pohlstr. 9 - 19,Mitte,01100104,2279,190,False,52.499915,13.368699
+Bissingzeile 15,Mitte,01100104,2303,348,False,52.502941,13.370553
+Fritz-Schloß-Park,Mitte,01200623,3523,557,True,52.526033,13.357066
+Berlichingenstr. 20 - 23,Mitte,01200518,2829,550,True,52.531689,13.325343
+Helgoländer Ufer 4,Mitte,01200626,1449,541,True,52.52109,13.35028
+Rostocker Str. 44-45 / Berlichingenstr. 8,Mitte,01200518,2958,335,False,52.529337,13.325993
+Klopstockstr. 5,Mitte,01200629,1198,332,False,52.515346,13.337866
+Carl-von-Ossietzky-Park Spielpl. II,Mitte,01200626,528,623,True,52.52262,13.355514
+Fritz-Schloß-Park,Mitte,01200623,885,510,True,52.529525,13.355022
+Großer Tiergarten - Maienspielplatz,Mitte,01100102,1184,424,False,52.510241,13.348258
+Wiclefstr. / Emdener / Oldenburger 41,Mitte,01200519,7407,351,False,52.529801,13.335183
+Lützowplatz,Mitte,01100103,231,744,True,52.504955,13.353116
+Wiebestr. 38,Mitte,01200517,2868,788,True,52.529507,13.318955
+Kleiner Tiergarten - Ottopark Gerätespielplatz,Mitte,01200521,1054,152,False,52.525786,13.337561
+Waldstr. 20 / Wiclefstr. 27,Mitte,01200519,1990,398,False,52.531119,13.332003
+Kurfürstenstr. 51,Mitte,01100103,1389,433,False,52.501627,13.357101
+Fritz-Schloß-Park,Mitte,01200623,173,524,True,52.529262,13.355261
+"Am Karlsbad, Spielplatz I",Mitte,01100104,2530,251,False,52.504358,13.37076
+Zwinglistr. 18,Mitte,01200521,686,178,False,52.525901,13.329237
+Unionplatz / Siemensstr. 20 A,Mitte,01200520,630,826,True,52.533135,13.338651
+Lützowstr. hinter 61 - 63,Mitte,01100103,1876,688,True,52.50411,13.355041
+Lehrter Str. 31 - 34,Mitte,01200624,6076,84,False,52.533979,13.360068
+Reuchlinstr. 7,Mitte,01200518,1265,361,False,52.527188,13.325006
+Turmstr. 87,Mitte,01200626,3111,186,False,52.525968,13.351143
+Carl-von-Ossietzky-Park Spielpl. I,Mitte,01200626,1836,624,True,52.521665,13.354434
+Waldenserstr. 12,Mitte,01200519,315,235,False,52.529035,13.333178
+Helgoländer Ufer 1,Mitte,01200626,1814,648,True,52.520111,13.351601
+Zwinglistr. 6,Mitte,01200521,402,166,False,52.525736,13.333169
+Quitzowstr. 142,Mitte,01200623,1112,465,False,52.535328,13.354695
+Am Karlsbad Spielplatz II,Mitte,01100104,225,347,False,52.505271,13.369056
+Magdeburger Platz,Mitte,01100103,1515,425,False,52.503711,13.360719
+Wilhelm-Kuhr-Str. / Gottschalkstr.,Mitte,01300731,1027,529,True,52.564495,13.38682
+Tegeler Str. 28a,Mitte,01401047,5181,288,False,52.543875,13.355969
+Schillerpark,Mitte,01400940,1745,25,False,52.560051,13.346715
+Leopoldplatz,Mitte,01401048,1659,97,False,52.549152,13.362757
+Drontheimer Str. 10,Mitte,01300730,15,414,False,52.558715,13.377562
+Koloniestr. 130 Spielplatz Bürgergarten,Mitte,01300730,91,348,False,52.558755,13.378123
+Kleiner Tiergarten - Ottopark Bewegungsspiel,Mitte,01200521,740,11,False,52.525574,13.335488
+Siemensstr. 27,Mitte,01200517,1493,744,True,52.533562,13.335947
+Fernsehturmanlage hinter Panoramastr. 1,Mitte,01100310,537,110,False,52.520566,13.410028
+"Neues Ufer Sportpark, vier Sportspielplätze",Mitte,01200517,317,884,True,52.52374,13.318286
+Sprengelpark Spielplatz f. Kinder/Jugend,Mitte,01401046,1121,608,True,52.540573,13.353097
+Park auf dem Nordbahnhof,Mitte,01100414,1629,749,True,52.53567,13.383234
+Park am Plötzensee,Mitte,01400937,193,289,False,52.544161,13.331621
+Luisenstädt. Kanal Blütensträuchergarten,Mitte,01100313,185,406,False,52.506405,13.427149
+"Luisenstädtischer Kirchpark, Sebastianstr. gegenüber 30",Mitte,01100312,1973,350,False,52.508326,13.408109
+Bundesratufer / Bochumer Str.,Mitte,01200522,50,413,False,52.52166,13.338651
+Sprengelpark Gerätespielplatz,Mitte,01401046,548,560,True,52.541124,13.353544
+"Volkspark Rehberge, Transvaal II",Mitte,01400937,50,124,False,52.547188,13.331711
+Gormannstr. -  Rosenthaler Str.,Mitte,01100309,887,540,True,52.52692,13.403908
+Schönwalder Str. 19,Mitte,01300836,841,81,False,52.541079,13.371116
+Biesentaler Str. 7,Mitte,01300732,1037,180,False,52.556725,13.386342
+Grüntaler Str. hinter Stettiner Str. 28,Mitte,01300733,1403,331,False,52.554377,13.389747
+Grüntaler Str. Ecke Bellermannstr. 82,Mitte,01300733,1672,374,False,52.553246,13.38785
+"Grüntaler Str.,  Promenade II",Mitte,01300732,740,27,False,52.556718,13.393957
+Strelitzer Str.  5 - 6,Mitte,01100415,834,300,False,52.534237,13.396746
+Grüntaler Str. 78 / Bellermannstr. 16,Mitte,01300733,240,332,False,52.5524,13.386769
+Ravenéstr. 12 / Kunkelstr.,Mitte,01300836,2602,255,False,52.543483,13.37318
+"Auguststr. 3 A, 4, 5",Mitte,01100309,1380,692,True,52.525939,13.391689
+Bundesratufer 2,Mitte,01200522,77,334,False,52.523187,13.341697
+Travemünder Str. an der Wendekehre,Mitte,01401045,624,42,False,52.554274,13.380729
+Auguststr. 64,Mitte,01100309,652,576,True,52.527122,13.396438
+Monbijou Park Spielplatz II,Mitte,01100309,1669,171,False,52.522751,13.397313
+Kurstr./ Niederwallstr.,Mitte,01100207,1798,14,False,52.512086,13.400348
+Mollstr. 5 - 11,Mitte,01100311,2309,392,False,52.523487,13.422148
+Krausenstr.- Leipziger Str.44,Mitte,01100207,1824,293,False,52.510052,13.396759
+Mollstr. 15-18,Mitte,02400520,2293,211,False,52.522798,13.425644
+Köllnischer Park,Mitte,01100312,887,39,False,52.512796,13.415163
+Gormannstr. -  Rosenthaler Str. 59,Mitte,01100309,1152,511,True,52.527167,13.403932
+"Weydemeyerstr., Plansche",Mitte,01100311,5016,0,False,52.521143,13.427515
+Eichendorffstr. Wasserspielbereich,Mitte,01100415,8911,654,True,52.531021,13.387948
+"Singerstr., Planschbecken",Mitte,01100311,5947,0,False,52.516934,13.423762
+Ackerstr. zw. 157 -162,Mitte,01100415,1030,300,False,52.531688,13.396023
+"Zillepark, Bergstr. 78",Mitte,01100415,6174,422,False,52.52996,13.394371
+Strelitzer Str. 12-13,Mitte,01100415,2753,377,False,52.53525,13.396125
+Singerstr. 109 - 117,Mitte,01100311,5203,157,False,52.517019,13.425737
+Arkonaplatz Spielplatz,Mitte,01100416,4594,399,False,52.536987,13.401358
+Max-Beer-Str.,Mitte,01100310,2555,606,True,52.527349,13.408696
+Invalidenpark,Mitte,01100308,2217,216,False,52.530211,13.375168
+Holzmarktstr.-Ifflandstr. Spielplatz,Mitte,01100311,1331,185,False,52.515714,13.420934
+Gipsstr. 29 - 30,Mitte,01100309,591,500,True,52.527121,13.400433
+Schillingstr. 24 - 26,Mitte,01100311,1008,249,False,52.519282,13.420686
+"Holzmarktstr. 73-75, am Hochhaus",Mitte,01100311,1657,160,False,52.516397,13.419172
+"Schmidstr. 1 - 2, Annenstr. 3 - 5, Michaelkirchplatz 23 - 24",Mitte,01100313,433,235,False,52.507359,13.417321
+Fischerinsel 6,Mitte,01100312,1354,393,False,52.512309,13.407209
+Linienstr. - Zolastr.,Mitte,01100310,750,699,True,52.527924,13.411873
+Schmidstr. 1 - 11,Mitte,01100313,1023,240,False,52.507909,13.417778
+"Volkspark am Weinbergsweg, Plansche",Mitte,01100416,666,30,False,52.531981,13.402383
+"Volkspark am Weinbergsweg, Spielplatz",Mitte,01100416,4705,75,False,52.53299,13.403112
+"Neue Jakobstr. 31-34, Annenstr.5-12",Mitte,01100312,1751,104,False,52.509489,13.413906
+Köpenicker Str.- Heinrich-Heine-Str.,Mitte,01100313,773,270,False,52.509492,13.41833
+Monbijou Park Spielplatz I,Mitte,01100309,2999,315,False,52.522761,13.395305
+Fischerinsel 1 - 2,Mitte,01100312,160,221,False,52.514393,13.40708
+Neue Jakobstr. - Heinrich-Heine-Str. 39,Mitte,01100312,1281,213,False,52.51028,13.414364
+Koppenplatz,Mitte,01100309,1311,429,False,52.527976,13.398051
+Neue Blumenstr. 19 - 21,Mitte,01100311,364,208,False,52.518171,13.425814
+"Luisenstädtischer Kirchpark, Sebastianstr. 57",Mitte,01100312,1447,326,False,52.508007,13.408685
+Berolinastr. 4 - 6,Mitte,01100311,3785,20,False,52.521258,13.426481
+Berolinastr. 12 - 17,Mitte,01100311,2382,430,False,52.521948,13.42071
+Gartenstr. Rollerbahn,Mitte,01100415,3134,710,True,52.531304,13.389721
+Eichendorffstr.,Mitte,01100415,2126,747,True,52.531096,13.389016
+"Chausseestr. 94 dahinter, Spielplatz Park an der Südpanke",Mitte,01100308,1077,518,True,52.536169,13.373554
+Reinhardtstr. - Schumannstr.im Agnes-Sorma-Park,Mitte,01100308,561,449,False,52.523504,13.382677
+Claire-Waldoff-Str.,Mitte,01100308,1830,508,True,52.524953,13.385342
+Spittelkolonnaden Spielplatz,Mitte,01100207,2173,164,False,52.510274,13.399083
+Körnerstr. / Pohlstr.,Mitte,01100104,423,228,False,52.500711,13.366409
+Unionstr. 12 / Siemensstr.,Mitte,01200520,386,773,True,52.533251,13.337157
+Weydinger Str.  an der Volksbühne,Mitte,01100310,1626,573,True,52.526816,13.412705
+Mulackstr. 9-10,Mitte,01100309,1015,502,True,52.527534,13.405899
+Holzmarktstr. nördlich Hnr.: 69,Mitte,01100311,456,199,False,52.516416,13.420078
+Michaelkirchplatz 7-10,Mitte,01100313,1059,464,False,52.50692,13.421143
+"Nauener Platz, 30891",Mitte,01401049,1926,367,False,52.552996,13.367622
+Groninger Str. 22-24 /Oudenarder 23-26,Mitte,01401049,1937,316,False,52.552973,13.363018
+Ramlerstr. hinter Nr.20 - 21,Mitte,01300834,1735,193,False,52.547755,13.397717
+Lynarstr. 28 - 29 / Tegeler Str. 52,Mitte,01401046,1733,522,True,52.539523,13.358694
+Swinemünder Str. Grünzug Vinetaplatz,Mitte,01300834,606,83,False,52.540561,13.399437
+Afrikanische Str. 28 Spielplatz,Mitte,01400938,1796,538,True,52.548592,13.341547
+"Stephanplatz, Spielplatz",Mitte,01200623,2166,754,True,52.533203,13.346624
+Kleiner Tiergarten S1,Mitte,01200626,3568,42,False,52.52543,13.347788
+Ackerstr. 158 - 160,Mitte,01100415,354,301,False,52.530595,13.395773
+Pappelplatz Skaterspielplatz,Mitte,01100415,697,403,False,52.532603,13.394607
+Joachimstr. 18 - 19,Mitte,01100309,720,455,False,52.527449,13.40063
+Malplaquetstr. 29,Mitte,01401048,168,246,False,52.551189,13.358569
+Veteranenstr. 18,Mitte,01100416,833,56,False,52.533618,13.40165
+Koloniestr. 24B / Stockholmer Str. 37-,Mitte,01300730,5124,131,False,52.558461,13.38148
+"Geschichtspark, Invalidenstr. 54 - 55",Mitte,01200624,381,385,False,52.527161,13.365218
+"Geschichtspark, Invalidenstr. 54 - 55",Mitte,01200624,315,323,False,52.526346,13.365781
+Oranienburger Str. 18,Mitte,01100309,1162,315,False,52.524627,13.396829
+Travemünder Str. neben Nr. 2,Mitte,01401045,207,135,False,52.555042,13.380921
+Fernsehturmanlage Spielplatz,Mitte,01100310,336,135,False,52.519691,13.409053
+"Zeppelinplatz, Antwerpener Str. 15",Mitte,01400942,1052,40,False,52.545339,13.352691
+Gartenplatz Spielplätze für Jugendliche,Mitte,01300835,836,839,True,52.537939,13.383033
+Stockholmer Str. / Soldiner Str. 76,Mitte,01300730,565,38,False,52.55934,13.382887
+Ritterlandweg 52d-56,Mitte,01300730,629,443,False,52.560506,13.375839
+Exerzierstr. 32a,Mitte,01401045,1418,470,False,52.554691,13.373288
+Sparrplatz,Mitte,01401047,1393,523,True,52.541275,13.361002
+"Antwerpener Str. 6, Mittelstr.",Mitte,01400942,458,192,False,52.547706,13.350069
+Pankstr. 83,Mitte,01401044,761,278,False,52.546654,13.371756
+Kühnemannstr. ggü. Nordbahnstr. 17,Mitte,01300731,432,287,False,52.566137,13.386934
+Malplaquetstr. 34,Mitte,01401048,967,120,False,52.550231,13.359391
+Guineastr. / Kongostr.,Mitte,01400938,765,499,False,52.550031,13.342978
+"Ofener Str., Spielpl.",Mitte,01400939,291,165,False,52.556618,13.34589
+"Volkspark Rehberge, Afrikanische",Mitte,01400937,374,122,False,52.551553,13.337322
+Grüntaler Str. 85,Mitte,01300733,1748,218,False,52.551626,13.38536
+Schillerpark,Mitte,01400940,153,182,False,52.554313,13.353763
+Ostender Str. 48 / Genter Str. 34,Mitte,01400942,739,172,False,52.547103,13.355175
+Liebenwalder Str. 15,Mitte,01401049,2434,246,False,52.552478,13.363264
+Hochstr. 46,Mitte,01300836,1335,600,True,52.544235,13.378323
+Adolfstr. 13,Mitte,01401043,4540,260,False,52.547474,13.367655
+"Volkspark Rehberge, Transvaal",Mitte,01400937,775,286,False,52.549996,13.337863
+Stettiner Str. 54,Mitte,01300733,1614,274,False,52.553026,13.384835
+Koloniestr. 116-117 / Soldiner Str.,Mitte,01300731,3569,273,False,52.560869,13.379314
+Freienwalder Str. 25,Mitte,01300732,1940,188,False,52.557687,13.391368
+Eulerstr. 3,Mitte,01300733,4147,285,False,52.552691,13.390403
+Hussitenstr. 62,Mitte,01300835,439,545,True,52.537738,13.387787
+Togostr. 57 / Transvaalstr.,Mitte,01400938,411,384,False,52.552231,13.342352
+Lütticher Str. ggb. 8 -11,Mitte,01400942,552,220,False,52.545558,13.349061
+Togostr. 11 / 68,Mitte,01400938,376,419,False,52.550683,13.345126
+Togostr. 24/ Otawistr.,Mitte,01400937,312,234,False,52.553867,13.339488
+Togostr./ Kongostr.,Mitte,01400938,381,508,True,52.551325,13.34402
+"Grüntaler Str.,  Promenade I",Mitte,01300732,212,51,False,52.555948,13.392513
+"Grüntaler Str.,  Promenade III",Mitte,01300732,679,211,False,52.557888,13.39593
+Schillerpark,Mitte,01400940,294,233,False,52.556988,13.353331
+Schillerpark,Mitte,01400940,1142,108,False,52.559288,13.348951
+Schillerpark,Mitte,01400940,421,151,False,52.557341,13.347028
+"Nauener Platz, 30459",Mitte,01401049,438,327,False,52.552181,13.367662
+Volkspark Rehberge - Strohhaus,Mitte,01400937,2742,453,False,52.551105,13.329603
+Scheringstr. 1,Mitte,01300835,956,731,True,52.540706,13.380957
+Goethepark an der Rodelbahn,Mitte,01400938,233,588,True,52.545792,13.338649
+"Volkspark Rehberge, Swakopmunder",Mitte,01400937,2584,660,True,52.557837,13.328779
+"Volkspark Rehberge, Windhuker Str.",Mitte,01400937,480,615,True,52.556519,13.329787
+Brunnenplatz Schönstedtstr.,Mitte,01401044,947,514,True,52.549991,13.375595
+Pekinger Platz,Mitte,01401046,577,692,True,52.540036,13.35459
+Sparrplatz,Mitte,01401047,2060,439,False,52.542257,13.360088
+"Zeppelinplatz, Spielplatz",Mitte,01400942,2502,11,False,52.546276,13.352845
+"Leopoldplatz, Maxstr.",Mitte,01401048,1123,36,False,52.549865,13.363337
+Grenzstr. 6-7 / Gartenstr. 75,Mitte,01300836,1797,577,True,52.541961,13.378899
+"Volkspark Humboldthain, 30428",Mitte,01300835,1988,512,True,52.543198,13.383051
+"Volkspark Humboldthain, 30427",Mitte,01300835,1419,348,False,52.546707,13.382473
+Goethepark Spielplatz südl. d. Kreuzung,Mitte,01400938,2120,264,False,52.545382,13.333863
+Groninger Str. 12/ Hochstädter Str.7-8,Mitte,01401049,3739,153,False,52.551474,13.363722
+"Max-Josef-Metzger-Platz, 30425",Mitte,01300836,2384,213,False,52.544325,13.36459
+Gartenplatz Gerätespielplatz,Mitte,01300835,1013,804,True,52.538222,13.383331
+Wolliner Str. 22 / Bernauer Str. 65,Mitte,01300834,1325,200,False,52.540219,13.401699
+Tegeler Str. 53 / Nordufer,Mitte,01401046,1564,508,True,52.53921,13.358596
+neben Soldiner Str. 34,Mitte,01300731,456,24,False,52.559637,13.383907
+Neue Hochstr. 47 neben Kita /Schulzendorfer Str.10,Mitte,01300836,477,409,False,52.539369,13.374973
+Drontheimer Str. 10/ Koloniestr.132,Mitte,01300730,2510,359,False,52.558445,13.377897
+Schönwalder Str. 27 / Kunkelstr.,Mitte,01300836,1208,240,False,52.541818,13.373703
+Neue Hochstr.47 / Schulzendorfer Str. 10,Mitte,01300836,488,384,False,52.539303,13.374494
+"Volkspark Humboldthain, 30412",Mitte,01300835,1164,387,False,52.545845,13.384585
+Schillerpark,Mitte,01400940,443,234,False,52.557624,13.350898
+Schillerpark,Mitte,01400940,162,77,False,52.555019,13.354832
+Utrechter Str. 39,Mitte,01401048,508,235,False,52.551081,13.360839
+Togostr. 3 / Seestr.,Mitte,01400938,468,286,False,52.549253,13.347617
+Togostr. 16 / 56,Mitte,01400937,353,342,False,52.552561,13.341792
+Swinemünder Str. ggb 80,Mitte,01300834,654,308,False,52.544516,13.396442
+Am Rückhaltebecken Panke,Mitte,01300731,886,528,True,52.563718,13.387216
+Usedomer Str. 18a / Hussitenstr. 19,Mitte,01300835,892,599,True,52.539241,13.386168
+Cambridger Str. 18 - 26,Mitte,01400941,382,657,True,52.562742,13.336452
+Brunnenplatz Thurneysserstr.,Mitte,01401044,857,372,False,52.550951,13.377031
+Leopoldplatz,Mitte,01401048,252,115,False,52.547985,13.360145
+Liesenstr. 15 - 16,Mitte,01300836,801,526,True,52.538498,13.376116
+Brienzer Str. zw. Nr. 6 und 8,Mitte,01400940,287,500,False,52.55844,13.362961
+Themsestr. 4,Mitte,01400941,127,416,False,52.559158,13.340917
+Sellerstr.,Mitte,01300836,482,43,False,52.53704,13.36654
+Vinetaplatz Spielplatz,Mitte,01300834,3730,25,False,52.541165,13.399769
+Blochplatz,Mitte,01300836,595,45,False,52.54953,13.385056
+Stockholmer Str. / Gotenburger Str.,Mitte,01300730,128,160,False,52.557925,13.382667
+Heubuder Str. / Stockholmer Str.,Mitte,01300731,135,264,False,52.561647,13.384887
+Schulzendorfer Str. 10,Mitte,01300836,676,347,False,52.539762,13.374388
+Wollankstr. 53 - 54,Mitte,01300731,924,346,False,52.561463,13.387655
+Soldiner Str. südl. 78,Mitte,01300730,893,61,False,52.558586,13.383343
+Buchstr. / Nordufer 20,Mitte,01401046,178,843,True,52.539018,13.348337
+Wolfshagener Str. 105,Pankow,03400724,5126,715,True,52.575382,13.415629
+"Günter-Litfin-Str. 19, 21",Pankow,03500932,1349,968,True,52.561013,13.44728
+Solonplatz - Spielplatz,Pankow,03500936,571,439,False,52.549231,13.462466
+Schützenstr. ggü. 29-30,Pankow,03200310,1991,636,True,52.612582,13.425016
+Walter-Friedrich-Str. ggü. Nr. 27,Pankow,03100103,1769,486,False,52.631134,13.493101
+Grünzug am Siedlungsrand - Skaterspielplatz,Pankow,03200310,470,351,False,52.610273,13.422099
+Gravensteinstr. 46,Pankow,03200309,735,1363,True,52.607915,13.440919
+Rettigweg 11,Pankow,03400721,1907,248,False,52.564941,13.396505
+Meyerbeerstr. 18/ Borodinstr. 12,Pankow,03500936,1106,202,False,52.546257,13.452023
+Tassostr. ggü. 12-14,Pankow,03500935,630,318,False,52.55092,13.453333
+Ullerplatz,Pankow,03300517,5520,1377,True,52.57197,13.46292
+Siverstorpstr. ggü. Nr. 4,Pankow,03300411,2924,339,False,52.613968,13.488091
+Gewanneweg ggü. Nr. 4,Pankow,03300411,3065,607,True,52.620714,13.480286
+Falkenberger Str. 151 bis 155,Pankow,03501038,8271,931,True,52.556884,13.480854
+Bahnhofstr. 13,Pankow,03300412,960,348,False,52.612515,13.47286
+Romain-Rolland-Str. 111,Pankow,03300516,1578,1659,True,52.572225,13.437121
+Bernkasteler Str. 15-16 A,Pankow,03501037,1174,628,True,52.5568,13.475448
+Frieda-Seidlitz-Str.,Pankow,03500932,1406,747,True,52.556504,13.439794
+Sägebockweg 107,Pankow,03300411,1299,431,False,52.613663,13.490192
+Schönstr. 65,Pankow,03500933,1573,191,False,52.557011,13.456704
+Meyerbeerstr. 65-67,Pankow,03500936,1214,236,False,52.548006,13.457969
+Mahlerstr.  27,Pankow,03500936,1438,123,False,52.546465,13.454384
+Märchenlandspielplatz,Pankow,03300517,1808,2095,True,52.578406,13.461448
+Gatterweg hinter Nr. 11 und 17,Pankow,03300411,3577,773,True,52.611382,13.494638
+Otto-Brahm-Str. zw. 7 und 11,Pankow,03500936,2317,506,True,52.546449,13.461982
+Straße 43 Nr. 13 A,Pankow,03300413,2836,1295,True,52.604843,13.479542
+Buschallee 87 - Spielplatz 1,Pankow,03501037,1506,645,True,52.554638,13.475582
+Haduweg (Arboretum) - Spielplatz,Pankow,03300411,3930,562,True,52.617746,13.49768
+Ingwäonenweg 62,Pankow,03300411,5460,1015,True,52.60977,13.497663
+Bernkasteler Str. 73 a,Pankow,03501037,1625,494,False,52.557422,13.473633
+Bühringstr. neben 25,Pankow,03500932,990,818,True,52.558616,13.437888
+Otto-Brahm-Str. ggü. 17,Pankow,03500936,745,638,True,52.546927,13.463843
+Falkenberger Str. 5-12/ Buschallee,Pankow,03501037,2114,399,False,52.554355,13.472114
+Wigandstaler Str. 39 A - Spielplatz,Pankow,03500932,3869,993,True,52.559647,13.440278
+"Gartenstr. 6, Hansastr. 151- Spielplatz",Pankow,03501038,1552,546,True,52.551087,13.474267
+Malchower Str. 27,Pankow,03300516,1792,1631,True,52.568786,13.447144
+Stargarder Str. 51/ Ahlbecker Str. 16,Pankow,03601348,1325,228,False,52.544278,13.424317
+Käthe-Niederkirchner-Str. 27,Pankow,03701660,573,226,False,52.530332,13.432834
+Platz A Heinersdorf - Spielplatz,Pankow,03300516,659,2233,True,52.578258,13.442341
+Schützenstr. ggü. 15,Pankow,03200310,1999,733,True,52.613957,13.421923
+Wichertstr. 37 / Kanzowstr. 7,Pankow,03601244,1290,120,False,52.546187,13.425358
+Esmarchstr. 14/ Pasteurstr. 14,Pankow,03701660,660,271,False,52.533503,13.432838
+Schäferstege 5,Pankow,03300514,4445,2378,True,52.593181,13.449312
+Mühlenstr. 22-24,Pankow,03400721,4573,363,False,52.564233,13.405971
+Zeuschelstr. neben 125 - Spielplatz,Pankow,03200310,2710,937,True,52.615693,13.423973
+Am Bürgerpark 15 - 18,Pankow,03400620,7454,31,False,52.568873,13.388798
+Mauerpark - Spielplatz 1,Pankow,03601142,3249,48,False,52.548548,13.399783
+Oderberger Str. 19,Pankow,03701554,3564,136,False,52.539953,13.408155
+Tassostr. 18,Pankow,03500935,4998,113,False,52.549677,13.452043
+"Goethestr. 9, 11 / Lehderstr. 73",Pankow,03500934,1577,350,False,52.550876,13.435163
+Lehderstr. 68,Pankow,03500934,1007,255,False,52.551223,13.433742
+Christburger Str. 34,Pankow,03701658,414,144,False,52.535623,13.428045
+Pestalozzistr. neben 8A,Pankow,03400722,666,213,False,52.571246,13.404295
+Kopenhagener Str. 11,Pankow,03601142,1266,254,False,52.549141,13.410148
+Dunckerstr. 6,Pankow,03601348,945,184,False,52.541306,13.420315
+Ernst-Thälmann-Park - Spielplatz 3,Pankow,03701657,4067,439,False,52.537,13.43269
+Helmholtzplatz - Spielplatz,Pankow,03601347,4387,0,False,52.543308,13.418013
+Lehderstr. zw. Nr. 101 und Nr. 104,Pankow,03601245,2605,569,True,52.548727,13.442484
+Göhrener Str.,Pankow,03601348,394,275,False,52.540858,13.421088
+Humannplatz - Spielplatz,Pankow,03601244,3253,65,False,52.549016,13.422209
+Teutoburger Platz  - Spielplatz,Pankow,03701554,2460,376,False,52.532043,13.409255
+"Preußstr. neben 5, 6, 7 - Spielplatz",Pankow,03601245,2795,427,False,52.544933,13.434448
+Metzer Str. 28-30,Pankow,03701556,2752,215,False,52.531866,13.417244
+Kreuzpfuhl - Spielplatz,Pankow,03500933,737,517,True,52.553478,13.451757
+Ernst-Thälmann-Park - Spielplatz 1,Pankow,03701657,703,467,False,52.538538,13.432916
+Ernst-Thälmann-Park - Spielplatz 2,Pankow,03701657,499,300,False,52.53972,13.434683
+Prenzlauer Allee/ Ostseestr. - Spielplatz,Pankow,03601245,2161,246,False,52.550045,13.43069
+Senefelderstr./ Stargarder Str. 30/31,Pankow,03601348,960,319,False,52.543971,13.423419
+Seelower Str.19,Pankow,03601141,442,193,False,52.552991,13.410475
+Lychener Str. 53,Pankow,03601347,757,224,False,52.545029,13.417798
+Falkplatz - Spielplatz,Pankow,03601142,913,103,False,52.546504,13.403484
+Pappelallee 16/17 - Spielplatz,Pankow,03601347,458,142,False,52.542926,13.416342
+Sonnenburger Str. neben 69,Pankow,03601142,734,167,False,52.548022,13.40719
+Busonistr. hinter Nr. 81,Pankow,03300411,2819,469,False,52.619664,13.48219
+Park Am Weißen See - Spielplatz 2,Pankow,03500933,6976,84,False,52.555492,13.460879
+Straße 147/ Stadtgärten,Pankow,03200308,1533,581,True,52.602047,13.423755
+Kanzowstr. 12,Pankow,03601244,1050,130,False,52.545525,13.425137
+Lewaldplatz,Pankow,03601243,2505,347,False,52.552045,13.420873
+Gounodstr. 37-39,Pankow,03500936,1109,161,False,52.546651,13.456258
+Röländer Str. neben Nr. 38,Pankow,03300411,1407,561,True,52.621797,13.482578
+Ernst-Thälmann-Park - Spielplatz 4,Pankow,03701657,1079,410,False,52.54222,13.429282
+Fröbelplatz - Spielplatz,Pankow,03701657,2264,561,True,52.539924,13.427228
+Arnimplatz - Spielplatz 1,Pankow,03601141,2719,254,False,52.551274,13.409315
+Werner-Klemke-Park (Goldfischteich) - Spielplatz,Pankow,03500933,1076,183,False,52.554337,13.456353
+Park am Faulen See - Spielplatz,Pankow,03501038,1647,584,True,52.55174,13.492155
+Park Am Weißen See - Spielplatz 1,Pankow,03500933,2994,167,False,52.552033,13.463559
+Choriner Str. 47,Pankow,03701554,1323,459,False,52.536841,13.410159
+Kollwitzplatz - Spielplatz,Pankow,03701556,1665,10,False,52.536462,13.417732
+Fritz-Riedel-Str.,Pankow,03601452,2315,434,False,52.528493,13.450383
+Heinz-Kapelle-Str. neben 11,Pankow,03601451,656,319,False,52.533307,13.442023
+Hanns-Eisler-Str. 2-4 - Spielplatz,Pankow,03601449,3750,104,False,52.542914,13.444736
+Gethsemanestr.,Pankow,03601346,606,255,False,52.547869,13.417143
+Andreas-Hofer-Platz - Spielplatz 2,Pankow,03400826,710,470,False,52.558123,13.407053
+Hörstenweg 79A,Pankow,03100101,589,1519,True,52.648388,13.503269
+Blankensteinpark - Spielplatz,Pankow,03601453,3560,163,False,52.521797,13.459942
+Schönholzer Heide - Spielplatz 2,Pankow,03400620,5487,462,False,52.5754,13.383987
+Mahlerstr.,Pankow,03500936,501,150,False,52.546226,13.454121
+Bernhard-Lichtenberg-Str. 7/8,Pankow,03601451,1215,170,False,52.535323,13.436637
+Friedrich-Engels Straße n.196 / Hauptstraße,Pankow,03400618,331,1335,True,52.597517,13.376168
+Hauptstr. vor 171,Pankow,03400618,471,1056,True,52.602391,13.380188
+Bürgerpark-Skaterbereich,Pankow,03400620,1135,54,False,52.57,13.389733
+Buschallee 87 - Spielplatz 2,Pankow,03501037,284,685,True,52.554123,13.476228
+Hiddenseer Str. 5,Pankow,03601348,566,363,False,52.543024,13.424253
+Mühlenstr. 8-11,Pankow,03400721,2405,158,False,52.567624,13.404126
+Gounodstr. 58,Pankow,03500936,1941,333,False,52.546572,13.459245
+Hausburgpark - Spielplatz 2,Pankow,03601453,500,441,False,52.525049,13.454587
+"Raabestr. 4, 5",Pankow,03701659,672,157,False,52.531824,13.421798
+Mauerpark - Spielplatz 3,Pankow,03601142,1612,65,False,52.544805,13.401526
+Kopenhagener Str. 70/ Rhinower Str. 6,Pankow,03601142,686,291,False,52.548649,13.410307
+Paule-Park - Spielplatz,Pankow,03400722,2887,173,False,52.570861,13.402687
+Kreuzstr./ Wollankstr. - Spielplatz,Pankow,03400721,584,270,False,52.567812,13.397947
+Bleichröderpark - Spielplatz,Pankow,03400723,1483,82,False,52.569345,13.407454
+Herthaplatz - Spielplatz,Pankow,03200207,845,727,True,52.584908,13.409394
+Görschstr. / Florastr.,Pankow,03400721,805,41,False,52.566012,13.400775
+Theodor-Brugsch-Str. ggü. Nr. 36-50,Pankow,03100103,3054,865,True,52.629809,13.503865
+Heegermühler Weg - Spielplatz,Pankow,03400619,1885,1757,True,52.584867,13.369882
+Friedrich-Engels-Str. 62/ Eichenstr. 29,Pankow,03200205,1500,824,True,52.585502,13.390511
+Pestalozzistr. 9-11 - Spielplatz,Pankow,03400722,1896,232,False,52.572094,13.405037
+Paracelsusplatz - Spielplatz,Pankow,03400724,1537,1283,True,52.578321,13.424303
+Klaustaler Platz - Spielplatz,Pankow,03400723,281,865,True,52.574628,13.421471
+Uhlandstr. 12 A/ Waldstr. 31,Pankow,03200205,1147,724,True,52.587122,13.39751
+Hauptstr./ Garibaldistr. 13,Pankow,03400619,586,1816,True,52.585295,13.367056
+Schlosspark Schönhausen - Spielplatz West,Pankow,03400725,3164,599,True,52.579675,13.409286
+"Binzstr. 28-28 b, 29-29 b SP",Pankow,03400829,3205,779,True,52.563523,13.424364
+Beethovenstr. 12 / Lessingstr.,Pankow,03400619,1177,1698,True,52.588647,13.37155
+Tiriotstr.,Pankow,03200310,3005,64,False,52.607899,13.419997
+Walter-Friedrich-Str. 39-57 - Spielplatz,Pankow,03100103,3977,409,False,52.631496,13.495333
+Grünzug am Siedlungsrand - Spielplatz,Pankow,03200310,3128,376,False,52.608307,13.426533
+Lindenberger Str. neben 24 - Spielplatz,Pankow,03400725,968,1239,True,52.582035,13.418681
+Max-Lingner-Str. 7-9 b,Pankow,03400829,3225,58,False,52.560949,13.41429
+SP Wilhelm-Wolff-Str. 23,Pankow,03200206,1442,376,False,52.580091,13.394611
+Schlosspark Schönhausen - Spielplatz Ost,Pankow,03400725,6133,977,True,52.578846,13.414977
+Elisabethweg 1 - Spielplatz,Pankow,03400722,652,442,False,52.574231,13.405529
+Bruno-Apitz-Str. neben 14,Pankow,03100103,982,943,True,52.626946,13.494811
+Brosepark - Spielplatz,Pankow,03200207,66,499,False,52.583803,13.405595
+Karlstadter Platz - Spielplatz,Pankow,03400830,270,636,True,52.5686,13.422511
+Fritz-Reuter-Str. 31-32,Pankow,03200207,1279,987,True,52.58877,13.407423
+Karower-/ E.-Christinen-Str.- Spielplatz,Pankow,03400725,1313,1365,True,52.582414,13.420488
+Friedrich-Richter-Str. neben Nr. 8,Pankow,03100103,1077,828,True,52.624871,13.492373
+Thulestr. 69 - 73 - Spielplatz,Pankow,03400828,916,508,True,52.55678,13.426833
+Hadlichstr. ggü. 33-34,Pankow,03400723,1115,262,False,52.570169,13.416304
+"Zwischen Panke u. KGA ""Blankenburg""- Spielplatz",Pankow,03400725,1201,2160,True,52.589533,13.434591
+Niederauer Weg östl. Nr. 8,Pankow,03400618,1995,1207,True,52.595498,13.387391
+Dusekestr. neben 14-22,Pankow,03400723,3751,279,False,52.56747,13.407804
+Heinz-Knobloch-Platz - Spielplatz,Pankow,03400826,5864,277,False,52.562402,13.410998
+Trelleborger Str. 44,Pankow,03400827,6081,386,False,52.558025,13.419652
+Garibaldistr. 44 - Spielplatz,Pankow,03400619,1843,1551,True,52.586375,13.361869
+Andreas-Hofer-Platz - Spielplatz 1,Pankow,03400826,1395,393,False,52.558829,13.407698
+Cunistr. neben 35,Pankow,03200310,3605,203,False,52.609239,13.421332
+"Schweizer Tal, neben 18",Pankow,03200310,2015,318,False,52.605653,13.424855
+Mazetstr. ggü. 14,Pankow,03200308,3493,348,False,52.603754,13.417737
+Dietzgenstr. 60 SP,Pankow,03200207,2308,679,True,52.586756,13.403442
+Anton-Saefkow-Park - Spielplatz 2,Pankow,03601451,5315,531,True,52.535658,13.444935
+Mauerpark - Spielplatz 2,Pankow,03601142,1513,172,False,52.546096,13.401026
+Gaudystr. (Jahn-Sportpark),Pankow,03601142,1946,161,False,52.545611,13.407524
+Storkower Str. 80,Pankow,03601449,153,572,True,52.537397,13.446694
+Thomas-Mann-Str. ggü. 61,Pankow,03601449,569,369,False,52.541187,13.448509
+Hanns-Eisler-Straße 76 SP,Pankow,03601449,4078,484,False,52.540466,13.450644
+Hanns-Eisler-Str. neben 6 - Spielplatz,Pankow,03601449,663,217,False,52.543962,13.444667
+Einsteinpark - Spielplatz,Pankow,03601449,3208,213,False,52.539985,13.444163
+Bernhard-Lichtenberg-Str. 12,Pankow,03601451,1075,173,False,52.53521,13.438129
+Thomas-Mann-Str. hinter 2-12 - Spielpl.,Pankow,03601449,2403,0,False,52.541956,13.443228
+Michelangelostr. 63,Pankow,03601449,863,501,True,52.543476,13.451312
+Einsteinstr. hinter 16A-16D,Pankow,03601449,1536,576,True,52.539322,13.450361
+Thomas-Mann-Str. 31-35 - Spielplatz,Pankow,03601449,1265,175,False,52.542305,13.446015
+Thomas-Mann-Str. ggü. 65,Pankow,03601449,1100,399,False,52.541618,13.449093
+Mauerpark - Spielplatz 4,Pankow,03601142,1268,168,False,52.542785,13.402891
+Gürtelstr. neben 35 - Spielplatz,Pankow,03601449,1138,312,False,52.545319,13.449358
+Schwedter Str. 90,Pankow,03601142,629,32,False,52.54806,13.400295
+Greifswalder Str. 80D,Pankow,03601451,3612,262,False,52.538777,13.438373
+Storkower Str. 108,Pankow,03601450,1210,747,True,52.53617,13.448747
+Syringenweg ggü. 7 - Spielplatz,Pankow,03601450,436,870,True,52.531228,13.457569
+Volkspark Prenzlauer Berg - Spielplatz 1,Pankow,03601450,1410,446,False,52.536397,13.465967
+Schneeglöckchenstr. ggü. 13-15 -Spielpl.,Pankow,03601450,205,756,True,52.529931,13.458747
+"Schulzestr. 33, 34 SP",Pankow,03400721,843,412,False,52.566136,13.392086
+Schliemannstr. 7/8,Pankow,03601347,1556,136,False,52.541421,13.418054
+Norwegerstr. 1/ Behmstr.,Pankow,03601140,1410,325,False,52.551422,13.400525
+Lychener Str. 69,Pankow,03601347,737,253,False,52.546364,13.419765
+"Saarbrücker Str.8, 9/Straßburger Str. 14",Pankow,03701556,750,455,False,52.530394,13.41483
+"Hans-Otto-Str. 8, 10",Pankow,03701660,1235,198,False,52.530108,13.435271
+Schneeglöckchenstr. neben 15 - Spielpl.,Pankow,03601450,787,810,True,52.53058,13.458363
+Anton-Saefkow-Park - Spielplatz 1,Pankow,03601451,1015,466,False,52.537113,13.441184
+Wisbyer Platz - Spielplatz,Pankow,03400827,121,529,True,52.553769,13.421193
+Mahlerstr. 30,Pankow,03500936,1709,140,False,52.546299,13.453596
+Hausburgpark - Spielplatz 1,Pankow,03601453,1175,452,False,52.525371,13.454368
+Blankenfelder Str. 106,Pankow,03200310,5871,364,False,52.609193,13.415907
+Rudolf-Majut-Str. 11,Pankow,03200206,1825,259,False,52.583008,13.401879
+Zimbelstr./ Posaunenweg,Pankow,03200207,985,1865,True,52.590738,13.42764
+Zehdenicker Str. 29/ 30,Pankow,03701554,771,347,False,52.529669,13.406999
+"Rykestr. 20, 21/ Sredzkistr. 61",Pankow,03701555,1380,403,False,52.53788,13.42226
+Volkspark Prenzlauer Berg - Spielplatz 2,Pankow,03601450,1121,886,True,52.538042,13.458973
+Malmöer Str. 8,Pankow,03601140,3273,454,False,52.552184,13.404302
+"Rykestr. 33, 34",Pankow,03701555,883,451,False,52.538638,13.421784
+Pappelallee 74/75,Pankow,03601346,2269,138,False,52.543788,13.4141
+Arnswalder Platz - Spielplatz 2,Pankow,03701660,1715,69,False,52.532822,13.436306
+Mendelssohnstr. - Spielplatz 2,Pankow,03701659,420,442,False,52.527395,13.420662
+Am Friedrichshain 19-21,Pankow,03701660,1840,344,False,52.530244,13.42981
+Dietrich-Bonhoeffer-Str. 22-27,Pankow,03701660,3431,147,False,52.534525,13.434555
+Prenzlauer Berg 5,Pankow,03701659,2465,456,False,52.528856,13.419614
+Liselotte-Herrmann-Str. 29,Pankow,03701660,655,230,False,52.53151,13.435959
+Pasteurstr. 24,Pankow,03701660,968,180,False,52.532821,13.434439
+Mendelssohnstr. - Spielplatz 1,Pankow,03701659,1138,493,False,52.527643,13.419297
+Jablonskistr. 33 - 34,Pankow,03701658,863,161,False,52.535611,13.429172
+Jablonskistr. 7-8,Pankow,03701658,1091,228,False,52.536122,13.429086
+Arnswalder Platz - Spielplatz 1,Pankow,03701660,1635,93,False,52.53249,13.437041
+Marienburger Str. 46 - Marie,Pankow,03701658,1013,172,False,52.535585,13.424343
+Kollwitzstr. 23-35,Pankow,03701556,3910,225,False,52.533557,13.414375
+Wasserturmplatz - Spielplatz 2,Pankow,03701556,483,181,False,52.533836,13.417452
+Wasserturmplatz - Spielplatz 1,Pankow,03701556,2910,110,False,52.533789,13.418727
+Marienburger Str. 45,Pankow,03701658,8461,114,False,52.535472,13.424571
+Choriner Str. 21,Pankow,03701554,3353,472,False,52.534394,13.409682
+Seelgrabenpark Marzahn/Nord,Marzahn-Hellersdorf,10100103,1268,725,True,52.562709,13.5629
+"Springpfuhlpark, Spielplatz",Marzahn-Hellersdorf,10100312,286,426,False,52.53179,13.539528
+Murtzaner Ring 2 - 28,Marzahn-Hellersdorf,10100312,734,637,True,52.532104,13.544988
+Marchwitzastr/ Allee d.Kosmonauten,Marzahn-Hellersdorf,10100312,638,752,True,52.521932,13.543471
+"Bruno-Baum-Straße - Grünzug, Spielplatz",Marzahn-Hellersdorf,10100313,1781,573,True,52.539553,13.541531
+Bärensteinstraße,Marzahn-Hellersdorf,10100315,597,870,True,52.540665,13.567969
+Grünzug Akazienwäldchen Murtzaner Ring 1-7,Marzahn-Hellersdorf,10100312,1562,833,True,52.533165,13.547759
+Kienbergstraße 34 bis 64,Marzahn-Hellersdorf,10100315,613,1210,True,52.537531,13.56449
+"Springpfuhlpark, Bolzplatz",Marzahn-Hellersdorf,10100312,813,333,False,52.528714,13.543042
+Nordpromenade,Marzahn-Hellersdorf,10300733,2203,71,False,52.512614,13.555321
+Grünzug Akazienwäldchen/Poelchaustr.,Marzahn-Hellersdorf,10100312,706,437,False,52.528526,13.544712
+Bärensteinstraße,Marzahn-Hellersdorf,10100315,7238,863,True,52.540496,13.567259
+"""Wiesenpark"" Landsberger Tor",Marzahn-Hellersdorf,10100316,981,782,True,52.543357,13.578911
+Grünzug Akazienwäldchen/Murtzaner Ring 23 - 29,Marzahn-Hellersdorf,10100312,207,501,True,52.530134,13.544662
+Marchwitzastr/ Allee d.Kosmonauten/,Marzahn-Hellersdorf,10100312,593,810,True,52.521589,13.544272
+Marchwitzastr/ Allee d.Kosmonauten/,Marzahn-Hellersdorf,10100312,1065,666,True,52.522478,13.542672
+Grünzug Fichtelbergstr./ Pekrunstraße,Marzahn-Hellersdorf,10100314,931,694,True,52.538901,13.554712
+"Grünzug Akazienwäldchen, Poelchaustr.",Marzahn-Hellersdorf,10100312,337,815,True,52.532306,13.547953
+Cecilienstraße 182,Marzahn-Hellersdorf,10300732,583,1130,True,52.526506,13.574057
+"Kienbergstr. 34 bis 64, Spielplätze",Marzahn-Hellersdorf,10100315,909,1186,True,52.537992,13.566576
+Marchwitzastr/ Allee d.Kosmonauten/,Marzahn-Hellersdorf,10100312,2414,651,True,52.521921,13.542747
+Murtzaner Ring 2 - 28,Marzahn-Hellersdorf,10100312,3721,609,True,52.532501,13.54562
+"KGA ""Am Kienberg""",Marzahn-Hellersdorf,10300732,498,794,True,52.529716,13.577628
+Rebhuhnweg - am Dorf Marzahn,Marzahn-Hellersdorf,10100313,906,550,True,52.542648,13.559468
+"Hain der Freundschaft,",Marzahn-Hellersdorf,10100315,867,1033,True,52.539381,13.566815
+Marchwitzastr/ Allee d.Kosmonauten/,Marzahn-Hellersdorf,10100312,755,527,True,52.524432,13.543702
+Langhoffstraße 2 - 26,Marzahn-Hellersdorf,10100312,3088,500,True,52.532112,13.542226
+"Paul-Schwenk-Straße, Wohnhof",Marzahn-Hellersdorf,10100313,969,826,True,52.537344,13.541253
+Fichtelbergstraße 20 Wohnhof,Marzahn-Hellersdorf,10100314,102,900,True,52.536837,13.554484
+"Grünzug Fichtelbergstr./Pekrunstr.,",Marzahn-Hellersdorf,10100314,433,1024,True,52.535155,13.551107
+Grünzug  Fichtelbergstr./Pekrunstraße,Marzahn-Hellersdorf,10100314,539,969,True,52.535727,13.552416
+"Paul-Schwenk-Straße, Wohnhof",Marzahn-Hellersdorf,10100313,677,795,True,52.537714,13.541282
+Grünzug Anger /Kienbergpark,Marzahn-Hellersdorf,10100315,188,901,True,52.540713,13.564086
+Grünzug Fichtelbergstr./Pekrunstraße,Marzahn-Hellersdorf,10100314,1138,956,True,52.535673,13.552021
+"Springpfuhlpark, Spielplatz",Marzahn-Hellersdorf,10100312,626,294,False,52.528667,13.542402
+"Bruno-Baum-Straße - Grünzug,",Marzahn-Hellersdorf,10100313,1584,547,True,52.540012,13.544024
+Grünzug Fichtelbergstraße/ Pekrunstraße,Marzahn-Hellersdorf,10100314,451,686,True,52.539165,13.554988
+am Freizeitforum Marzahn - Spielplatz 2,Marzahn-Hellersdorf,10100210,2032,122,False,52.546155,13.556284
+Spielplatz  Albrecht- Dürer- Straße,Marzahn-Hellersdorf,10400938,1599,1492,True,52.518184,13.632361
+Skatepark,Marzahn-Hellersdorf,10200420,3653,379,False,52.537799,13.595507
+Wilhelmplatz - Spielplatz,Marzahn-Hellersdorf,10400836,913,933,True,52.510214,13.588133
+Südlich Cecilienstraße - Ballspielanlage,Marzahn-Hellersdorf,10300732,1946,1443,True,52.528669,13.567971
+"Wateweg, Wuhlegrünzug",Marzahn-Hellersdorf,10300734,255,153,False,52.480642,13.561327
+"Sprühplantsche ""Altlandsberger Platz""",Marzahn-Hellersdorf,10100316,431,655,True,52.542756,13.57303
+Garziner Platz - Spielplatz,Marzahn-Hellersdorf,10300734,1336,946,True,52.495414,13.559065
+Öffentlicher Spielplatz,Marzahn-Hellersdorf,10200526,1002,204,False,52.535081,13.604079
+Alfred-Döblin-Straße - Spielplatz,Marzahn-Hellersdorf,10100208,373,573,True,52.552491,13.553877
+Kienbergstraße 54 - Spielplatz,Marzahn-Hellersdorf,10100315,582,1247,True,52.53748,13.565463
+Stolzenhagener Straße gegenüber Sportpl.,Marzahn-Hellersdorf,10100210,943,290,False,52.547416,13.55198
+Spielplatz am Waldowpark,Marzahn-Hellersdorf,10400939,2020,641,True,52.506089,13.610696
+Burghardweg 40,Marzahn-Hellersdorf,10300732,2273,1342,True,52.533245,13.569543
+Zossener Str. Jugendspielplatz,Marzahn-Hellersdorf,10200417,10790,752,True,52.546856,13.585502
+"Wuhletalstraße - an der Gleisschleife,",Marzahn-Hellersdorf,10100206,3941,1033,True,52.560566,13.566774
+Spielplatz an der Frohburger Straße,Marzahn-Hellersdorf,10200525,765,960,True,52.530128,13.617405
+Rosenbecker Straße 37,Marzahn-Hellersdorf,10100102,1945,473,False,52.572668,13.571961
+Spielplatz am Lehnitzplatz,Marzahn-Hellersdorf,10400941,2027,704,True,52.482249,13.611989
+Kyritzer Str. - Bolzplatz,Marzahn-Hellersdorf,10200418,3167,480,False,52.543106,13.583672
+"Bausdorf Str.8,9 - Spielplatz",Marzahn-Hellersdorf,10400835,1383,910,True,52.51279,13.592193
+Alte- Hellersdorfer- Str. Bolzplatz,Marzahn-Hellersdorf,10200627,714,247,False,52.533634,13.59088
+Waldheimer/Jenaer Str.-Bolzplatz,Marzahn-Hellersdorf,10200525,473,905,True,52.528713,13.615865
+Landsberger Chaussee (Skateanlage),Marzahn-Hellersdorf,10200417,1326,920,True,52.547518,13.594367
+Zerbster Straße - Spielplatz,Marzahn-Hellersdorf,10200423,9514,497,False,52.542063,13.611804
+Adele-Sandrock-Str.-Bolzplatz,Marzahn-Hellersdorf,10200524,715,984,True,52.533761,13.617742
+Peter-Huchel-Str. - Bolzplatz,Marzahn-Hellersdorf,10200628,1039,298,False,52.526545,13.590939
+Kastanie/Teupitzer Str.Spiel und Bolzplatz,Marzahn-Hellersdorf,10200417,5326,903,True,52.546934,13.597877
+Auerbacher Ring - Bolzplatz,Marzahn-Hellersdorf,10200526,255,280,False,52.533595,13.598827
+Zerbster Straße- Bolzplatz,Marzahn-Hellersdorf,10200423,2044,519,True,52.54221,13.611337
+Peter-Huchel-Str.-Spielplatz,Marzahn-Hellersdorf,10200628,17206,210,False,52.52636,13.590369
+Teterower Ring - Bolzplatz,Marzahn-Hellersdorf,10200629,396,433,False,52.520454,13.581904
+"Sella-Hasse-Straße, an der Turnhalle",Marzahn-Hellersdorf,10100208,1090,672,True,52.5537,13.557503
+"Brodowiner Ring, am RHB",Marzahn-Hellersdorf,10100207,69,469,False,52.549217,13.577053
+Brodowiner Ring 22,Marzahn-Hellersdorf,10100207,324,527,True,52.548665,13.578117
+Franz-Stenzer-Straße 17/19,Marzahn-Hellersdorf,10100210,718,127,False,52.545177,13.547667
+Hohenwalder/Schorfheider Straße -Dreieck,Marzahn-Hellersdorf,10100104,3834,696,True,52.573124,13.575627
+Clara-Zetkin-Park II,Marzahn-Hellersdorf,10100104,418,763,True,52.564984,13.573667
+Bürgerpark Marzahn - großer Spielplatz,Marzahn-Hellersdorf,10100208,4907,530,True,52.552286,13.560438
+Bürgerpark Marzahn - Skateboardanlage,Marzahn-Hellersdorf,10100208,315,568,True,52.551717,13.561516
+Clara-Zetkin-Park II,Marzahn-Hellersdorf,10100104,569,749,True,52.564896,13.573174
+Grohsteig 23 - Bolzplatz,Marzahn-Hellersdorf,10100209,857,268,False,52.548361,13.56589
+Liebensteiner Promenade/Trusetaler Str.,Marzahn-Hellersdorf,10100206,475,1218,True,52.559094,13.564089
+"Geraer Ring, Grünzug Marzahn/West",Marzahn-Hellersdorf,10100101,855,418,False,52.567689,13.560706
+Dessauer Straße/Schwarzwurzelstraße,Marzahn-Hellersdorf,10100101,3348,1111,True,52.568257,13.549266
+Franz-Stenzer-Str. 17/19,Marzahn-Hellersdorf,10100210,706,149,False,52.54533,13.547442
+Parsteiner Ring 44 - Holzspielplatz,Marzahn-Hellersdorf,10100207,311,1006,True,52.552046,13.583979
+Schwarzburger Str. 15/ 17,Marzahn-Hellersdorf,10100206,526,1005,True,52.557659,13.570323
+"Geraer Ring vor 54 , Grünzug Marzahn/West,",Marzahn-Hellersdorf,10100101,938,172,False,52.569435,13.561708
+Clara-Zetkin-Park II,Marzahn-Hellersdorf,10100104,2057,711,True,52.56507,13.573021
+Marzahner Promenade /Franz-Stenzer-Straße,Marzahn-Hellersdorf,10100210,431,136,False,52.546475,13.555176
+Landsberger Allee 565 - Spielplatz,Marzahn-Hellersdorf,10100207,728,805,True,52.549648,13.582196
+Basdorfer Straße/ Zühlsdorfer Straße,Marzahn-Hellersdorf,10100210,592,259,False,52.546842,13.548564
+Trusetaler Straße 37/ 39,Marzahn-Hellersdorf,10100206,411,1134,True,52.558546,13.56627
+Glambecker Ring 52 - Spielplatz,Marzahn-Hellersdorf,10100207,104,923,True,52.554264,13.580102
+Walter-Felsenstein-Straße,Marzahn-Hellersdorf,10100208,741,543,True,52.552522,13.556981
+Parsteiner Ring 24 - Spielplatz,Marzahn-Hellersdorf,10100207,324,906,True,52.553454,13.581515
+Clara-Zetkin-Park I,Marzahn-Hellersdorf,10100103,386,509,True,52.56608,13.569667
+Lea-Grundig-Str. - Spielberg,Marzahn-Hellersdorf,10100209,669,319,False,52.548676,13.561057
+Seelgrabenpark Marzahn/ Nord,Marzahn-Hellersdorf,10100104,1461,1062,True,52.562279,13.576596
+"""Wiesenpark"" Landsberger Tor",Marzahn-Hellersdorf,10100316,341,767,True,52.542094,13.578253
+"""Wiesenpark"" Landsberger Tor",Marzahn-Hellersdorf,10100316,1426,669,True,52.544736,13.578496
+Mühlenberg - Dorf Alt-Marzahn,Marzahn-Hellersdorf,10100313,95,652,True,52.543571,13.563845
+"Habichtshorst, Apollofalterallee",Marzahn-Hellersdorf,10300734,1206,465,False,52.503319,13.566407
+Eichhorster Str. an der Gleisschleife,Marzahn-Hellersdorf,10100102,1574,560,True,52.572245,13.573611
+"Habichtshorst 1 ""Am Brodersengarten""",Marzahn-Hellersdorf,10300734,566,1032,True,52.50093,13.574037
+Spielplatz Am Baltenring,Marzahn-Hellersdorf,10200630,2700,426,False,52.520932,13.595098
+Hohensaatener Straße am RHB,Marzahn-Hellersdorf,10100207,775,393,False,52.549317,13.576409
+Spielplatz Kyritzer Straße,Marzahn-Hellersdorf,10200418,183,446,False,52.542595,13.593614
+"Schwarzwurzelpark,",Marzahn-Hellersdorf,10100101,812,500,False,52.568909,13.557442
+"Schwarzwurzelpark,",Marzahn-Hellersdorf,10100101,351,592,True,52.5689,13.557163
+Biesdorfer Baggersee Südteil,Marzahn-Hellersdorf,10300733,1105,123,False,52.502221,13.546578
+Langenbeckplatz - Bolzplatz,Marzahn-Hellersdorf,10400941,514,1467,True,52.490319,13.618914
+Windschutzstreifen-Spielplatz,Marzahn-Hellersdorf,10200526,1194,363,False,52.528967,13.599815
+Senftenberger Str.-Spielplatz,Marzahn-Hellersdorf,10200420,12810,295,False,52.538732,13.59933
+Lubminer -Spielplatz,Marzahn-Hellersdorf,10200629,7702,487,False,52.52014,13.580396
+Auerbacher Ring -Spielplatz,Marzahn-Hellersdorf,10200526,2536,253,False,52.533515,13.599336
+Simrockplatz - Spielplatz,Marzahn-Hellersdorf,10400938,749,877,True,52.519949,13.613741
+Am Moosbruch - Spielplatz,Marzahn-Hellersdorf,10400837,7809,2,False,52.486348,13.567061
+Langenbeckplatz - Spielplatz,Marzahn-Hellersdorf,10400941,3869,1452,True,52.490503,13.618948
+Senzigerstr.-Spielplatz,Marzahn-Hellersdorf,10400836,1297,224,False,52.511696,13.577993
+Spielplatz Suhler Straße,Marzahn-Hellersdorf,10200420,913,435,False,52.535008,13.58785
+Albert-Kuntz-Str.-Spielplatz-Bolzplatz,Marzahn-Hellersdorf,10200524,4483,802,True,52.537181,13.616645
+Teterower Ring -Spielplatz,Marzahn-Hellersdorf,10200629,3072,414,False,52.520427,13.582229
+Eichenstraße - Spielplatz,Marzahn-Hellersdorf,10400837,1321,999,True,52.486165,13.581671
+Melanchthonplatz - Spielplatz,Marzahn-Hellersdorf,10400938,2148,1267,True,52.522083,13.621654
+Ullrichplatz - Spielplatz,Marzahn-Hellersdorf,10400941,734,332,False,52.480149,13.604432
+Kaulsdorfer Busch - Spielplatz,Marzahn-Hellersdorf,10400837,2382,1433,True,52.493708,13.585119
+Kressenweg-Spielplatz,Marzahn-Hellersdorf,10400940,357,991,True,52.49129,13.597146
+Dramburger Str./ Heesestraße,Marzahn-Hellersdorf,10300734,151,999,True,52.498071,13.568253
+Alte Hellersdorfer  Str. Spielplatz,Marzahn-Hellersdorf,10200627,1857,230,False,52.533663,13.590447
+Jänschwalder Str.-Bolzplatz,Marzahn-Hellersdorf,10200524,600,1434,True,52.533299,13.624531
+Deulstraße 19/20 Ob KSP,Treptow-Köpenick,09200510,2130,254,False,52.466228,13.510649
+Plönzeile 15A Ob KSP,Treptow-Köpenick,09200511,1352,326,False,52.461467,13.524588
+Hartriegelstraße gegenüber Nr. 114/ Ballspielplatz Nie KSP,Treptow-Köpenick,09200614,2275,1127,True,52.448344,13.529812
+Hartriegelstraße ggü.Nr.114 Nie KSP,Treptow-Köpenick,09200614,3524,1084,True,52.44859,13.528912
+Am Treptower Park/ TT  Heidegarten AT KSP,Treptow-Köpenick,09100101,49,420,False,52.49072,13.472609
+Am Treptower Park/ TT Revierunterkunft AT KSP,Treptow-Köpenick,09100101,43,197,False,52.492806,13.466133
+Hermann-Dorner-Allee/ Beachvolleyball Jo KSP,Treptow-Köpenick,09100409,382,244,False,52.435779,13.522453
+Hermann-Dorner-Allee/ Rollfeld Jo KSP,Treptow-Köpenick,09100409,3262,118,False,52.435089,13.521358
+Eichbuschplatz Bo KSP,Treptow-Köpenick,09301025,1900,1598,True,52.393341,13.583134
+Waltraud-Krause-Weg/ Wilhelminenhofstraße 9-10 Ob KSP,Treptow-Köpenick,09200510,1006,151,False,52.463421,13.51191
+Chorweiler Straße/ Coloniapark IV Ag KSP,Treptow-Köpenick,09300923,1434,1198,True,52.404121,13.546683
+Hasselwerderstraße neben Nr 15 (Ball) Nie KSP,Treptow-Köpenick,09200613,800,504,True,52.457162,13.519301
+Hasselwerderstraße 38 Nie KSP,Treptow-Köpenick,09200613,1339,202,False,52.454844,13.513296
+Philipp-Jacob-Rauch-Straße nb.Nr.64 Mü KSP,Treptow-Köpenick,09401635,1867,1946,True,52.415538,13.650052
+Höhensteig/ Lindenblütenstraße 25 Bo KSP,Treptow-Köpenick,09301024,2230,837,True,52.407069,13.567782
+Grünauer Straße 30/ Keltensteig Ag KSP,Treptow-Köpenick,09300920,895,1473,True,52.418432,13.545892
+Hainstraße neben Nr. 45/ Hasselwerder Ufer Nie KSP,Treptow-Köpenick,09200613,721,539,True,52.455284,13.520598
+Lehmusstraße/ Mohnweg Ag KSP,Treptow-Köpenick,09300923,174,1095,True,52.406495,13.543819
+Weidenweg/ Rodenkirchener Straße Ag KSP,Treptow-Köpenick,09300923,3019,846,True,52.401305,13.541463
+Willi-Sänger-Straße hinter Nr. 1 Pl KSP,Treptow-Köpenick,09100203,668,678,True,52.476978,13.483775
+Bohnsdorfer Weg 97 Ag KSP,Treptow-Köpenick,09300921,2152,1524,True,52.40906,13.55059
+Kiefholzstraße 207/ Britzer Zweigkanal Ba KSP,Treptow-Köpenick,09100304,1079,287,False,52.46246,13.490246
+Emrichstraße 51/ hinter Peter-Hille-Straße 99 Fr KSP,Treptow-Köpenick,09501737,1930,275,False,52.448613,13.6215
+Hoppendorfer Straße/ Wuhlewanderweg Köp KSP,Treptow-Köpenick,09502043,2164,789,True,52.473312,13.567235
+Lindenstraße/ Wuhlemündung Köp KSP,Treptow-Köpenick,09501939,261,921,True,52.454863,13.566715
+Piepertswinkel/ Wuhleweg Köp KSP,Treptow-Köpenick,09502043,65,1159,True,52.470019,13.567256
+Wiebelskircher Weg/ Ballspielecke Ra KSP,Treptow-Köpenick,09501838,360,316,False,52.436323,13.722654
+Klutstraße 18 Fr KSP,Treptow-Köpenick,09501737,801,453,False,52.453013,13.63038
+An der Wuhlheide/ Waldspielplatz Ob KSP,Treptow-Köpenick,09200512,1723,458,False,52.464981,13.528118
+Müggelschlößchenweg/ Alfred-Randt-Straße ggü. Nr. 34 Köp KSP,Treptow-Köpenick,09401433,242,1578,True,52.440083,13.601503
+Landjägerstraße/ Amtswäldchen (Ball) Köp KSP,Treptow-Köpenick,09401534,1468,289,False,52.444495,13.583679
+Sterndamm 241 Jo KSP,Treptow-Köpenick,09100408,792,1184,True,52.438585,13.50402
+Wolfgang-Harlan-Straße/ Westfuge Jo KSP,Treptow-Köpenick,09100409,3130,400,False,52.43447,13.513928
+Höhensteig 2/ Grünzug Falkenberg Bo KSP,Treptow-Köpenick,09301024,4780,980,True,52.407058,13.563117
+Gerhard-Sedlmayr-Straße/ Bolzplatz Jo KSP,Treptow-Köpenick,09100409,2373,763,True,52.440783,13.516619
+Schöntaler Weg/ Mosischstraße Ba KSP,Treptow-Köpenick,09100304,681,268,False,52.468272,13.485627
+Odernheimer Straße 13 Mü KSP,Treptow-Köpenick,09401635,2540,1074,True,52.414042,13.664299
+Segelfliegerdamm 47 A/ Bolzplatz Jo KSP,Treptow-Köpenick,09100409,446,1029,True,52.441221,13.509051
+Köpenicker Straße/ am alten Friedhof Ag KSP,Treptow-Köpenick,09300920,549,1198,True,52.419172,13.539253
+Dämeritzstraße/ Lindenstraße Ra KSP,Treptow-Köpenick,09501838,619,1560,True,52.425337,13.726697
+Alt-Köpenick/ Luisenhain Köp KSP,Treptow-Köpenick,09401534,195,32,False,52.445177,13.573334
+Kirchsteig Bolzplatz Bo KSP,Treptow-Köpenick,09301024,1238,678,True,52.408018,13.569717
+Zum Alten Windmühlenberg  Ag KSP,Treptow-Köpenick,09300920,1000,1068,True,52.420464,13.532938
+Hundsfelder Straße/ Siebweg Bo KSP,Treptow-Köpenick,09301025,1245,1672,True,52.399064,13.566247
+Ehrenfelder Straße 25-27 Ag KSP,Treptow-Köpenick,09300923,3497,1078,True,52.401718,13.54463
+Venusstraße/ Ortolfstraße Ag KSP,Treptow-Köpenick,09300922,2663,186,False,52.404809,13.530467
+Peenestraße Ag KSP,Treptow-Köpenick,09300920,978,662,True,52.416132,13.53315
+Schönefelder Chaussee 213 Ag KSP,Treptow-Köpenick,09300922,1284,102,False,52.403753,13.527117
+Porzer Straße/ Coloniapark II Ag KSP,Treptow-Köpenick,09300923,993,1094,True,52.404543,13.545048
+Müngersdorfer Straße/ Coloniapark III Ag KSP,Treptow-Köpenick,09300923,1337,1338,True,52.4045,13.548384
+Lehmusstraße/ Mohnweg (Ballspielplatz) Ag KSP,Treptow-Köpenick,09300923,1059,1114,True,52.406812,13.544175
+Lieselstraße ggü.Nr.36a Ag KSP,Treptow-Köpenick,09300920,599,423,False,52.414789,13.52579
+Chorweiler Straße/ Coloniapark I Ag KSP,Treptow-Köpenick,09300923,900,1124,True,52.403886,13.545605
+Lehmusstraße/ Altglienicker Aue Ag KSP,Treptow-Köpenick,09300923,1638,723,True,52.405071,13.539322
+Zum Alten Windmühlenberg/ Rapunzelstraße Ag KSP,Treptow-Köpenick,09300920,2800,996,True,52.420698,13.531764
+Siriusstraße/ Uranusstraße Ag KSP,Treptow-Köpenick,09300922,794,291,False,52.401339,13.525101
+Büchnerweg 22 Ahof KSP,Treptow-Köpenick,09200717,836,528,True,52.436424,13.555775
+Zinsgutstraße hinter 38/ Büchnerweg Ahof KSP,Treptow-Köpenick,09200717,1980,514,True,52.437501,13.556118
+Hasselwerderstraße neben Nr. 22 Nie KSP,Treptow-Köpenick,09200613,890,535,True,52.457392,13.518715
+Friedlander Straße 148a Ahof KSP,Treptow-Köpenick,09200717,1080,161,False,52.441514,13.54733
+Wassermannstraße 72/ Dörpfeldstraße Ahof KSP,Treptow-Köpenick,09200717,516,288,False,52.439618,13.551556
+Vogelbeerstraße hint.Nr. 9-15/Köllnische Heide Ahof KSP,Treptow-Köpenick,09200717,4353,384,False,52.442414,13.540423
+Anna-Seghers-Straße 101-105 Ahof KSP,Treptow-Köpenick,09200716,5579,294,False,52.436793,13.542992
+Köllnische Straße 35 Nie KSP,Treptow-Köpenick,09200613,1033,836,True,52.450743,13.527181
+Hartriegelstraße 73 Nie KSP,Treptow-Köpenick,09200614,2276,1092,True,52.447826,13.532128
+Britzer Straße 1 Nie KSP,Treptow-Köpenick,09200613,1779,546,True,52.452698,13.517678
+Schneckenburger Straße/ Gellertstraße Ahof KSP,Treptow-Köpenick,09200716,1871,337,False,52.435715,13.544269
+Sterndamm neben Nr. 252 Jo KSP,Treptow-Köpenick,09100407,2073,1202,True,52.437136,13.502676
+Springbornstraße 11 Jo KSP,Treptow-Köpenick,09100407,1982,1474,True,52.436431,13.498416
+Megedestraße 4-6/ Sterndamm 104 Jo KSP,Treptow-Köpenick,09100407,1005,1245,True,52.443426,13.501538
+Engelhardstraße Jo KSP,Treptow-Köpenick,09100408,3802,597,True,52.44795,13.509695
+Springbornstraße vor Nr. 144 Jo KSP,Treptow-Köpenick,09100407,2750,1579,True,52.43948,13.49814
+Königsheideweg 215/ Weststraße Jo KSP,Treptow-Köpenick,09100407,4046,850,True,52.447997,13.500208
+Südostallee hinter Nr. 216-222 Jo KSP,Treptow-Köpenick,09100407,731,233,False,52.453047,13.505764
+Breiter Weg neben Nr. 35 Jo KSP,Treptow-Köpenick,09100407,803,189,False,52.452266,13.5072
+Bergaustraße/ Eichbuschallee Pl KSP,Treptow-Köpenick,09100203,6803,695,True,52.472873,13.479266
+Hänselstraße/ Kiefholzstraße vor Nr. 151 Ba KSP,Treptow-Köpenick,09100304,3236,605,True,52.469163,13.479174
+Frauenlobstraße 15/ Mörikestraße Ba KSP,Treptow-Köpenick,09100304,1943,327,False,52.464441,13.482204
+Köpenicker Landstraße/ Rodelbergweg Ba KSP,Treptow-Köpenick,09100305,1335,593,True,52.468237,13.495393
+Dammweg/ Plansche Pl KSP,Treptow-Köpenick,09100203,11878,449,False,52.481415,13.489038
+Neue Krugallee neben 174/ Lakegrund Ba KSP,Treptow-Köpenick,09100305,1403,673,True,52.47176,13.490307
+Am Treptower Park/ große Liegewiese (Park) AT KSP,Treptow-Köpenick,09100101,423,309,False,52.490686,13.461735
+Am Treptower Park/ ggü. Hans-Thoma-Straße AT KSP,Treptow-Köpenick,09100101,938,119,False,52.48871,13.463802
+Alt-Treptow 12/ Weltspielplatz AT KSP,Treptow-Köpenick,09100101,9900,3,False,52.485809,13.479266
+Isingstraße gegenüber Nr. 13-17 AT KSP,Treptow-Köpenick,09100101,1750,401,False,52.491451,13.444321
+Karpfenteichstraße neben Nr. 4 Pl KSP,Treptow-Köpenick,09100202,2454,363,False,52.483874,13.465761
+Lohmühlenstraße 57 AT KSP,Treptow-Köpenick,09100101,956,344,False,52.492353,13.44438
+Wildenbruchstraße 38 AT - Keine Pflege!,Treptow-Köpenick,09100101,2973,93,False,52.48825,13.450007
+Karl-Kunger-Straße zw. 30 u.33 AT KSP,Treptow-Köpenick,09100101,1667,67,False,52.48818,13.450854
+Lohmühlenstraße/ Görlitzer Bahndamm AT KSP,Treptow-Köpenick,09100101,1963,251,False,52.494255,13.445412
+Lohmühlenstraße 24 AT KSP,Treptow-Köpenick,09100101,984,356,False,52.491608,13.442207
+Kiefholzstraße 235/ Britzer Zweigkanal Ba KSP,Treptow-Köpenick,09100304,2433,288,False,52.463317,13.491587
+Kirchstraße/ Lüdersstraße Köp KSP,Treptow-Köpenick,09401534,1113,102,False,52.446427,13.577081
+Cardinalplatz / Wuhlewanderweg Köp KSP,Treptow-Köpenick,09501939,897,615,True,52.45658,13.571122
+Griechische Allee/ Großstraße Ob KSP,Treptow-Köpenick,09200511,630,424,False,52.463984,13.520342
+An der Filmfabrik Köp KSP,Treptow-Köpenick,09501941,2710,589,True,52.450206,13.585837
+Wattstraße 5-6/ Deulstraße 25-26 Ob KSP,Treptow-Köpenick,09200510,3527,170,False,52.465244,13.510843
+Birnbaumer Straße Köp KSP,Treptow-Köpenick,09502043,1930,663,True,52.463849,13.57408
+Ottomar-Geschke-Straße/ Köllnische Vorstadt Köp KSP,Treptow-Köpenick,09200819,2846,673,True,52.440123,13.561251
+Griechische Allee/ Antoniuskirchstraße Ob KSP,Treptow-Köpenick,09200511,544,142,False,52.464593,13.516328
+An der Wuhlheide/ FEZ vor dem Palast Ob KSP,Treptow-Köpenick,09200512,937,423,False,52.460183,13.547121
+Strandschloßweg Köp KSP,Treptow-Köpenick,09401433,842,1703,True,52.438868,13.603155
+Gartenstraße 74 Köp KSP,Treptow-Köpenick,09401534,766,217,False,52.438851,13.578483
+Grüne Trift 125a/ Dregerhoffstraße Köp KSP,Treptow-Köpenick,09401329,5357,1583,True,52.429452,13.593232
+Stienitzseestraße 5 Fr KSP,Treptow-Köpenick,09501737,447,639,True,52.448099,13.63503
+Alfred-Randt-Straße gegenüber Nr. 19 Köp KSP,Treptow-Köpenick,09401433,1024,1632,True,52.440795,13.603739
+Pablo-Neruda-Straße 5/ Skatebordanlage Köp KSP,Treptow-Köpenick,09401431,424,564,True,52.442417,13.587001
+Luisenstraße 16 Köp KSP,Treptow-Köpenick,09401534,3461,28,False,52.440882,13.577565
+Pflanzgartenplatz Köp KSP,Treptow-Köpenick,09502043,1346,1301,True,52.470319,13.584738
+Josef-Nawrocki-Straße 24/ Müggelpark Fr KSP,Treptow-Köpenick,09501737,643,15,False,52.444464,13.62794
+Dahlwitzer Landstraße/ Hinter dem Kurpark Fr KSP,Treptow-Köpenick,09501736,1875,101,False,52.458712,13.6246
+Stillerzeile 100/ vor der Schule Fr KSP,Treptow-Köpenick,09501736,648,1555,True,52.453635,13.602017
+Karl-Pokern-Straße Fr KSP,Treptow-Köpenick,09501737,1733,318,False,52.448786,13.628777
+Am Goldmannpark Fr KSP,Treptow-Köpenick,09501737,1091,493,False,52.455561,13.631892
+Löcknitzstraße Fr KSP,Treptow-Köpenick,09501737,1000,685,True,52.448696,13.635287
+Erknerstraße Schönblicker Straße Ra KSP,Treptow-Köpenick,09501838,1048,20,False,52.438587,13.721417
+Kochelseestraße/ Ammerseestraße Gr KSP,Treptow-Köpenick,09301126,1952,295,False,52.416495,13.575627
+Rehfeldtstraße Sch KSP,Treptow-Köpenick,09301227,821,2553,True,52.396112,13.631109
+Müggelheimer Damm/ Volkspark Köp KSP,Treptow-Köpenick,09401433,1518,915,True,52.43954,13.59184
+Salvador-Allende-Straße/ Uferpromenade Köp KSP,Treptow-Köpenick,09401432,1494,1113,True,52.44921,13.595699
+Landjägerstraße/ Amtswäldchen Köp KSP,Treptow-Köpenick,09401534,1754,171,False,52.445,13.581968
+Dahmestraße/ Uferpark Gr KSP,Treptow-Köpenick,09301126,1915,930,True,52.421662,13.579686
+Ernst-Grube-Straße Köp KSP,Treptow-Köpenick,09200818,497,489,False,52.450875,13.561137
+Bahnhofstraße/ Am Generalshof Köp KSP,Treptow-Köpenick,09501941,1103,580,True,52.451773,13.576249
+Friedrichshagener Straße/ Bolzplatz Köp KSP,Treptow-Köpenick,09501941,685,565,True,52.453649,13.580878
+Katzengraben/ Futranplatz Köp KSP,Treptow-Köpenick,09401534,126,88,False,52.446706,13.578743
+Hämmerlingstraße 126-128 Köp KSP,Treptow-Köpenick,09501939,1239,535,True,52.455638,13.573839
+Bahnhofstraße/ Maria-Jankowski-Park Köp KSP,Treptow-Köpenick,09501939,833,656,True,52.452396,13.572795
+Friedrichshagener Straße/ Skatebordanlage Köp KSP,Treptow-Köpenick,09501941,708,559,True,52.453897,13.582337
+Friedrichshagener Straße/ Mühlenfließ Köp KSP,Treptow-Köpenick,09501941,642,550,True,52.453883,13.581051
+Friedrichshagener Straße/ Plateau Köp KSP,Treptow-Köpenick,09501941,748,653,True,52.453526,13.584839
+Kottmeierstraße 22-26 Ob KSP,Treptow-Köpenick,09200511,943,320,False,52.461629,13.526557
+Kottmeierstraße 65 Ob KSP,Treptow-Köpenick,09200511,1595,355,False,52.461562,13.53001
+Griechische Allee/ Großstraße (Ballspielplatz) Ob KSP,Treptow-Köpenick,09200511,262,461,False,52.46392,13.520681
+Griechische Allee/ Fontanestraße Ob KSP,Treptow-Köpenick,09200511,513,250,False,52.464364,13.517666
+Hermann-Dorner-Allee/ Himmelsspiegel Jo KSP,Treptow-Köpenick,09100409,2444,47,False,52.433787,13.519092
+Mentzelstraße Köp KSP,Treptow-Köpenick,09200818,451,405,False,52.448256,13.569404
+Küstriner Str. 57 /Spielpl,Lichtenberg,11200513,2896,550,True,52.540007,13.489834
+Seepark / Spielplatz,Lichtenberg,11501341,2496,791,True,52.481362,13.513913
+Edgarstr. 2 / Spielpl.,Lichtenberg,11200410,1155,1095,True,52.554304,13.518816
+Wönnichstr. 74 / Münsterlandstr./Sp.,Lichtenberg,11400929,911,567,True,52.504222,13.495852
+Balatonstr. 68 / Upstallweg / Spielpl.,Lichtenberg,11401136,944,399,False,52.498234,13.51532
+KGA Falkenhöhe Nord / Spielplatz,Lichtenberg,11100101,1303,2075,True,52.582614,13.535458
+Münsterlandstr. 46 - 50 / Spielpl.,Lichtenberg,11400929,317,551,True,52.503554,13.495333
+Warnitzer Bogen / Spielpl.,Lichtenberg,11100204,6145,17,False,52.566915,13.520671
+Blockpark zw.Lück- u. Fischerstr./Spielp,Lichtenberg,11400928,1457,414,False,52.500651,13.48999
+Zu den Krugwiesen /V.v.Gogh-Str./Sp.,Lichtenberg,11100204,3227,354,False,52.561204,13.526946
+Rüdickenstr. 22-24 / Spielpl.,Lichtenberg,11100309,2072,381,False,52.560979,13.50639
+Landschaftsp.Wartenbg/Sp.Trapeze,Lichtenberg,11100101,2712,534,True,52.578912,13.508043
+Franz-Jacob-Str. 1-3 / Spielpl.,Lichtenberg,11300618,2862,127,False,52.52541,13.463886
+Gensinger Str. / Grünzug / Spielpl.,Lichtenberg,11401033,2441,813,True,52.512863,13.535783
+Rosenfelder Str./ Marie-Curie-Allee /Sp.,Lichtenberg,11400929,829,310,False,52.508949,13.503228
+R.-Seiffert-Str. ggü. 19-23 Bolzpl.,Lichtenberg,11300619,710,359,False,52.527252,13.469919
+Emma-Ihrer-Str./Zillepromenade/Spielpl.,Lichtenberg,11501238,3137,4,False,52.498089,13.478074
+Ilsestr. 30-30B / Lisztstr. / Spielplatz,Lichtenberg,11501339,3951,822,True,52.488687,13.518777
+Rolandseck / Waldowallee / Spielpl.,Lichtenberg,11501340,2004,467,False,52.487772,13.529159
+KGA Bielefeld  / Spielpl.,Lichtenberg,11300721,417,194,False,52.517236,13.517268
+Lehndorffstr./ Stallwiese / Spielpl.,Lichtenberg,11501341,1255,633,True,52.477741,13.518384
+Hönower Weg / Mellenseestr. 9-12 /Sp.,Lichtenberg,11401135,2035,160,False,52.491594,13.509885
+Rudolf-Seiffert-Str. / Grünzug  / Spielpl.,Lichtenberg,11300619,2116,363,False,52.524728,13.471267
+Paul-Junius-Str. 50-64 Spielberg A,Lichtenberg,11300619,4698,242,False,52.52607,13.476654
+Freiaplatz / Spielpl.,Lichtenberg,11300725,2960,595,True,52.516207,13.497266
+Hönower Weg/ südl. hinter Dolgenseestr.16-17/ Spielpl.,Lichtenberg,11401135,3201,55,False,52.492183,13.508681
+Georg-Lehnig Str.1-9 / Spielplatz,Lichtenberg,11300618,1844,237,False,52.526723,13.464672
+Einbecker Str. zw. 71 u. 85 / Spielpl.,Lichtenberg,11400931,3316,644,True,52.508423,13.508589
+Erieseering 7-11 (Rückseite) / Spielpl.,Lichtenberg,11401137,3287,395,False,52.495151,13.517394
+Alfred-Kowalke-Str. 34 dahinter / Spielplatz,Lichtenberg,11400931,1408,574,True,52.506186,13.517276
+Stadtpark Lichtenberg / Sprühanl.,Lichtenberg,11300722,254,255,False,52.518262,13.475884
+Schwarzmeerstr. südl. Nr. 29 / Spielpl.,Lichtenberg,11401136,1484,527,True,52.502921,13.512181
+Rudolf-Seiffert-Str. / Grünzug / Sprühanl.,Lichtenberg,11300619,154,502,True,52.526198,13.472648
+Spielberg Elli-Voigt.Str. 15-20 / Spielpl.,Lichtenberg,11300620,2980,359,False,52.530922,13.482673
+Karl-Lade-Str. 36 Spielpl.KGA,Lichtenberg,11300618,405,405,False,52.528118,13.464855
+Herbert-Tschäpe-Str. 31-37 ggü.,Lichtenberg,11300616,3000,407,False,52.532248,13.464296
+"Marzahner Ch./anKGA""Akazienwäld./Spielpl",Lichtenberg,11401033,318,266,False,52.511193,13.522654
+Randowstr. 29  / Spielpl.,Lichtenberg,11100204,283,100,False,52.564713,13.522891
+Dörferweg / Str. 2 / Ecke Str. 7 / Spielplatz,Lichtenberg,11100101,924,2601,True,52.587822,13.535282
+Dolgenseestr. 40-41 / Spielpl.,Lichtenberg,11401135,1797,511,True,52.495652,13.502017
+Otto-Marquardt-Str. 16 / Spielpl.,Lichtenberg,11300616,609,283,False,52.533586,13.469388
+Frankfurter Allee 178-186 / Spielpl.,Lichtenberg,11300826,6020,316,False,52.511467,13.486973
+Charlottenstr. 2 Giebel / Spielpl.,Lichtenberg,11401034,1305,227,False,52.508852,13.521956
+Otto-Marquardt-Str. 6/8 / Spielpl.,Lichtenberg,11300616,643,294,False,52.533398,13.472912
+Ontarioseestr. ggü. 10-14 / Spielplatz,Lichtenberg,11401137,1825,258,False,52.494996,13.521669
+Am Tierpark70-80/O.-Schmirgalstr./Sp.,Lichtenberg,11401137,1750,85,False,52.496558,13.521992
+Upstallweg/Erich-Kurz-Str.11a/Ballsp.,Lichtenberg,11401137,9402,156,False,52.497389,13.518315
+Nöldnerplatz / Spielpl.,Lichtenberg,11400928,6078,2,False,52.502674,13.484128
+Quartierspark Mellenseestr. / Spielpl.,Lichtenberg,11401135,3174,218,False,52.494075,13.510718
+Türrschmidt Str./Kernhofer Str./Ballsp.,Lichtenberg,11400927,203,247,False,52.503152,13.476403
+Ingelheimer/Ehrenfelsstr./Stadtpl./Sp.,Lichtenberg,11501340,302,206,False,52.481363,13.529445
+Schwarzmeerstr.42-48 / Spielpl.,Lichtenberg,11401136,1401,575,True,52.500339,13.51239
+Huronseestr. 58-78 / Spielpl.,Lichtenberg,11401135,1926,737,True,52.497128,13.497335
+Wönnichstr.  / Sophienstr. / Spielpl.,Lichtenberg,11400929,1830,417,False,52.505457,13.497112
+Hauffstr. 22-25 / Spielpl.,Lichtenberg,11400927,2555,150,False,52.504563,13.481852
+Franz-Mett-Str. 2-4 / Spielpl.,Lichtenberg,11401137,2203,409,False,52.501801,13.519673
+Rummelsburger Str. 37 WHH / Spielpl.,Lichtenberg,11401136,2361,35,False,52.502182,13.505129
+Paul-Zobel-Str. 1-4 / Spielplatz,Lichtenberg,11300620,4611,205,False,52.525809,13.48338
+Upstallweg / Erich-Kurz-Str. 9-11 / Spielplatz,Lichtenberg,11401137,506,114,False,52.497998,13.519246
+Moldaustr. ggü. 8-11 /Spielpl.,Lichtenberg,11401136,1022,483,False,52.499639,13.510032
+Malchower See Park / Spielplatz 3,Lichtenberg,11100101,4321,635,True,52.571291,13.487542
+Malchower See Park / Spielplatz 2,Lichtenberg,11100101,426,582,True,52.57246,13.489332
+Oberseestr. 5-7 / Orankeseepark/Sp.,Lichtenberg,11200512,1339,32,False,52.547995,13.484432
+Wustrower Park / Spielpl.,Lichtenberg,11100307,3047,263,False,52.570451,13.504686
+Biesenbrower Str. 108-118 / Spielpl.,Lichtenberg,11100204,2060,179,False,52.563386,13.522304
+Krummer Pfuhl / Woldegker Str. /Spielpl.,Lichtenberg,11100206,427,488,False,52.574531,13.511747
+Altenhofer Str. 40 / LA 221-223 /Spielp.,Lichtenberg,11200514,943,427,False,52.535625,13.485259
+Biesenbrower Str. 30-40 / Spielpl.,Lichtenberg,11100203,2669,402,False,52.566961,13.529757
+Rathauspark/ Spielpl.,Lichtenberg,11300722,1684,112,False,52.514709,13.479988
+Wiecker Str. 1-3 / Spielpl. hinter Kita,Lichtenberg,11100308,1048,265,False,52.567384,13.495518
+Kernhofer Str. 8-10 / Spielpl.,Lichtenberg,11400927,940,127,False,52.504081,13.47703
+Wartiner Str. 40 - 50 / Spielpl.,Lichtenberg,11100203,586,491,False,52.566817,13.5314
+Malchower See Park / Spielplatz 1,Lichtenberg,11100101,1796,505,True,52.573323,13.491146
+John-Sieg-Str. 1-3 ggü. / Spielpl.,Lichtenberg,11300826,2527,163,False,52.512337,13.479913
+Fennpfuhlpark Spielpl.an der Kirche,Lichtenberg,11300617,799,299,False,52.529228,13.477111
+Stadtpark Lichtenberg / Bolzpl.,Lichtenberg,11300722,1729,234,False,52.518886,13.475747
+Paul-Junius-Str. 49-63 Spielberg B,Lichtenberg,11300619,1253,387,False,52.526418,13.474715
+"Barther Pfuhl ""Hügel""/hint.Barther Str.12/Sp.",Lichtenberg,11100308,1147,299,False,52.565123,13.49965
+Dathepromenade 3 /Spielplatz,Lichtenberg,11401137,1445,360,False,52.496651,13.516254
+Joachimsthaler Str. 12-16 / Biesenthaler Str. / Spielpl.,Lichtenberg,11200514,1092,893,True,52.537258,13.503591
+Hagenower Ring 54-60 ggü.  / Spielpl.,Lichtenberg,11100206,3812,462,False,52.57784,13.506516
+Vincent van Gogh-Str. 43-47/Sp.,Lichtenberg,11100204,632,396,False,52.562382,13.529064
+Zingster Str.2-12 /Prerower Pl.10-12/Sp.,Lichtenberg,11100307,2555,84,False,52.565555,13.504291
+"Grevesmühlener Str. 43 / Spielplatz ""Leo""s Hütte""",Lichtenberg,11100205,1495,424,False,52.570731,13.517878
+Landsberger Allee 225/227 Spielplatz,Lichtenberg,11200514,691,537,True,52.534959,13.486257
+Fennpfuhlpark / Ballspielpl.,Lichtenberg,11300617,1286,130,False,52.53085,13.472945
+Biesenbrower Str.58-64/Welsestr.37/Sp.,Lichtenberg,11100203,114,255,False,52.565897,13.52779
+Quartierspark Neubrandenbg. Str./Spielpl,Lichtenberg,11100206,5935,312,False,52.57096,13.508977
+Fennpfuhlpark / Spielpl.,Lichtenberg,11300617,1819,169,False,52.531198,13.474391
+Hegemeisterweg / Spielpl. KGA,Lichtenberg,11501341,504,982,True,52.480136,13.506347
+Otto-Marquardt-Str. südl.Nr.10,Lichtenberg,11300616,2092,369,False,52.5343,13.47317
+Roßmäßler Str. Nr.24 / Spielpl.,Lichtenberg,11501340,3971,857,True,52.496582,13.536137
+Gutspark Möllendorffstr./Bornitzstr./Sp.,Lichtenberg,11300722,386,354,False,52.522143,13.481418
+Wartiner Str. 75-77/Passower Str./Sp.,Lichtenberg,11100203,1480,422,False,52.563959,13.531002
+Am Berl / Spielpl.,Lichtenberg,11100307,921,301,False,52.572715,13.496618
+Rummelsburger Bucht / Hauptstr. 4 / Spielpl.,Lichtenberg,11501238,1989,409,False,52.500891,13.475224
+Falkenbg. Chauss./E.-E.-Kisch-Str./Sp.,Lichtenberg,11100206,389,44,False,52.567624,13.5126
+Neustrelitz.Str.8-22/Zechliner Str./Sp.,Lichtenberg,11200514,1415,762,True,52.536559,13.493086
+Freienwalder Platz / Spielpl.,Lichtenberg,11200513,271,406,False,52.541977,13.496111
+Konrad-Wolf-Str.92/Küstriner Str./Spielp,Lichtenberg,11200513,3544,338,False,52.539499,13.486748
+Köpenicker Allee/Biesenhorster Weg/Sp.,Lichtenberg,11501340,190,1017,True,52.477337,13.54521
+Barther Pfuhl / Zingster Str. 23 / Spiepl.,Lichtenberg,11100308,1385,346,False,52.56635,13.499709
+Mühlengrund /  Spielplatz,Lichtenberg,11100309,278,518,True,52.560575,13.509508
+Am Berl / Spielpl. ggü. Gemeindezentrum,Lichtenberg,11100307,3949,283,False,52.574529,13.500301
+Oberseepark Spielplatz,Lichtenberg,11200512,3508,185,False,52.546695,13.49158
+"Arendsweg / ""Weiße Taube"" Spielpl.",Lichtenberg,11200515,3354,930,True,52.537657,13.508148
+Carlsgarten F.-Kortner-/L.-Stern-Str./Sp,Lichtenberg,11501341,1913,703,True,52.475484,13.532422
+Am Kletterplatz / Am Genossenschaftsring,Lichtenberg,11100101,1147,949,True,52.575571,13.519695
+Rudolf-Seiffert- Str. 6-24 ggü. 50,Lichtenberg,11300619,712,250,False,52.526017,13.468643
+Paul-Junius-Str. ggü. 29-35 / Spielpl.,Lichtenberg,11300619,2480,510,True,52.525013,13.473682
+Leuenberger Str. ggü. 4-10 / Spielpl.,Lichtenberg,11200411,958,154,False,52.548292,13.502731
+Altenhofer Dreieck /Spielpl.,Lichtenberg,11200514,1766,494,False,52.534105,13.480239
+Anton-Saefkow-Platz 3 / Spielplatz,Lichtenberg,11300617,1996,87,False,52.530288,13.47219
+Grevesmühl. Str. 36 /ggü.Leo`sHütte/Spielpl.,Lichtenberg,11100205,149,374,False,52.570032,13.517662
+Quartierspark Randowstr. 11-13 / Spielpl,Lichtenberg,11100203,2418,212,False,52.566526,13.526714
+Erieseering ggü. 20 / Spielpl.,Lichtenberg,11401137,293,250,False,52.496655,13.518091
+Tasdorf.Str. 43 / Spielplatz,Lichtenberg,11300826,3952,248,False,52.508212,13.477573
+Darßer Str. / Trendsportanlage,Lichtenberg,11100308,4965,493,False,52.565383,13.494281
+Marie-Curie-Allee 12-14  / Spielpl.,Lichtenberg,11400929,936,365,False,52.508265,13.503448
+Wilhelm-Guddorf-Str. 28-32,Lichtenberg,11300826,1053,436,False,52.50923,13.479531
+Gensinger Str.56/hint.Sporthalle/Spielpl,Lichtenberg,11401033,1338,298,False,52.511672,13.52519
+Stadtpark Lichtenberg / Spielpl.,Lichtenberg,11300722,1894,234,False,52.518603,13.475809
+Rheinsteinpark / Spielpl.,Lichtenberg,11501340,1542,84,False,52.483441,13.531197
+Wilhelm-Guddorf-Str. 12-20 ggü.,Lichtenberg,11300826,2006,265,False,52.510554,13.478299
+Traberweg / Liepnitzstr. / Spielpl.,Lichtenberg,11501341,687,621,True,52.479745,13.517028
+Gotlindestr. 66 / Spielplatz,Lichtenberg,11300723,1872,880,True,52.518876,13.493052
+Lauinger Straße,Marzahn-Hellersdorf,10300734,2285,271,False,52.505683,13.565573
+Pappritz- / Wichurastraße SP -4/4,Steglitz-Zehlendorf,06200316,724,838,True,52.427808,13.361905
+Öff.Spielplatz Oschatzer Ring,Marzahn-Hellersdorf,10200423,1826,638,True,52.540783,13.614071
+Helga-Haase-Str.15/Gartenstadt/Spielplatz,Lichtenberg,11200410,630,571,True,52.552245,13.511649
+Bergstraße-Adelheid-Poninska-Straße (KS),Spandau,05200524,2691,447,False,52.527019,13.141671
+Boschpoler Platz,Marzahn-Hellersdorf,10300731,6828,1068,True,52.527701,13.554629
+Nibelungenpark /Spielplatz/ ggü. Hagenstr.28-32,Lichtenberg,11300725,4215,478,False,52.517169,13.500793
+Regener Str.zw.Nr.46&58 / Spielplatz Gartenstadt,Lichtenberg,11501340,2142,910,True,52.487799,13.541663
+Park am Buschkrug-Spielplatz III,Neukölln,08200623,227,185,False,52.453453,13.448518
+Park am Buschkrug-Spielplatz II,Neukölln,08200623,4944,73,False,52.4532,13.450385
+Jägerstraße,Spandau,05200630,715,384,False,52.521614,13.196523
+Verlängerte Teichstr./Zermatter Str. (Spielplatz),Reinickendorf,12100204,3307,575,True,52.566347,13.346934
+Hermann-Dorner-Allee/ Landschaftspark Kammer 34 Jo KSP,Treptow-Köpenick,09100409,316,323,False,52.436341,13.523181
+Slabystraße 4 Ob KSP,Treptow-Köpenick,09200512,1027,179,False,52.459029,13.529475
+Monumentenplatz - Spielplatz,Tempelhof-Schöneberg,07200414,492,318,False,52.487413,13.373077
+Monumentenstr. Süd - Spielplatz,Tempelhof-Schöneberg,07200414,575,442,False,52.487098,13.37116
+Monumentenstr. Nord - Spielplatz,Tempelhof-Schöneberg,07100206,3126,394,False,52.487996,13.371323
+Spielplatz Wernerstraße,Marzahn-Hellersdorf,10400835,3747,921,True,52.518117,13.602078
+Katharina-Boll-Dornberger-Straße/ Konrad-Zuse-Straße Ahof KSP,Treptow-Köpenick,09200715,4512,506,True,52.436567,13.52675
+Späthstraße/ Chris-Gueffroy-Allee Ba KSP,Treptow-Köpenick,09100306,88,1056,True,52.458576,13.47679
+Seelgrabenpark Marzahn/ Nord,Marzahn-Hellersdorf,10100104,388,1002,True,52.562818,13.575349
+Seelgrabenpark Marzahn/ Westpark,Marzahn-Hellersdorf,10100101,1198,1147,True,52.567108,13.549001
+Seelgrabenpark Marzahn/ Westpark,Marzahn-Hellersdorf,10100101,585,984,True,52.565577,13.553233
+Waldstr. zw.  Siemensstr. u. Wiclefstr.,Mitte,01200519,590,398,False,52.531522,13.331685
+Waldstr. zw. Wiclefstr. u. Waldenserstr.,Mitte,01200519,705,204,False,52.529722,13.331242
+Waldstr. / Ecke Waldenserstr.,Mitte,01200519,184,150,False,52.528866,13.331042
+Tilla-Durieux-Park,Mitte,01100102,645,55,False,52.506063,13.374933
+Alt-Treptow/ Insel der Jugend AT KSP,Treptow-Köpenick,09100101,116,161,False,52.487012,13.480404
+Altstadt-Spielpunkt 4 vor Karstadt,Spandau,05100316,4,82,False,52.536615,13.203396
+Spektegrünzug C-Teil 1-Beachvolleyball (BS),Spandau,05100208,3064,332,False,52.54399,13.167592
+Fritz-Schloß-Park,Mitte,01200623,300,378,False,52.528529,13.356916
+Spektegrünzug C-Teil 1-JugendHotSpot,Spandau,05100208,4777,77,False,52.549255,13.16669
+Alfonsstraße / Kasperstraße Ag KSP,Treptow-Köpenick,09300920,1120,525,True,52.415934,13.527081
+"Neues Ufer Sportpark, neuer Spielplatz",Mitte,01200517,2379,849,True,52.524542,13.318403
+"Neues Ufer Sportpark, Ballsportfeld",Mitte,01200517,1863,842,True,52.522817,13.317537
+Annedore-Leber-Park -  Spielplatz,Tempelhof-Schöneberg,07200413,376,92,False,52.480069,13.356833
+Spielpark Mahlsdorfer Grünzug,Marzahn-Hellersdorf,10400938,3099,810,True,52.516407,13.622755
+Hochlandstraße Ra KSP,Treptow-Köpenick,09501838,1318,786,True,52.435165,13.707283
+Töpchiner Weg (Spielplatz),Tempelhof-Schöneberg,07601443,1657,844,True,52.401593,13.410101
+Essener Park,Mitte,01200522,60,213,False,52.52489,13.340914
+Stadtgarten Biesdorf Spielplatz,Marzahn-Hellersdorf,10300733,1574,320,False,52.505685,13.556024
+Lindenufer I,Spandau,05100316,608,109,False,52.5363,13.207037
+Lindenufer II,Spandau,05100316,182,79,False,52.536599,13.207267
+Burgwallgraben-nördl Schulenburgbrücke,Spandau,05200631,349,428,False,52.524701,13.203399
+Mittelbruchzeile II (Spielplatz),Reinickendorf,12100101,394,281,False,52.566556,13.365564
+Armbrustweg 9-11 (Spielplatz),Reinickendorf,12100103,563,1008,True,52.573347,13.365411
+Borsigaue/Miraustr. (Spielplatz),Reinickendorf,12500825,6342,829,True,52.589366,13.301274
+Lindauer Allee/Kuhnpromenade Mitte (Spielplatz),Reinickendorf,12100206,877,641,True,52.574337,13.342052
+Waldowstr. / Lindauer Allee (Spielplatz),Reinickendorf,12100206,432,199,False,52.576084,13.335729
+Hoppestr. 36 (Spielplatz),Reinickendorf,12100102,1247,770,True,52.570241,13.374106
+"Spielplatz zw,Suhler Str.36 und 46",Marzahn-Hellersdorf,10200420,1462,323,False,52.536641,13.586879
+Alexander-Meißner-Straße Bo KSP,Treptow-Köpenick,09301025,778,1552,True,52.390916,13.540058
+Klara-Weyl-Str. 17-27 / nördl.,Lichtenberg,11300725,2977,130,False,52.520247,13.506755
+Am Treptower Park Karpfenteich AT KSP,Treptow-Köpenick,09100101,70,308,False,52.485986,13.468294
+Treskowallee 175-211 GUS Fitness Ob KSP,Treptow-Köpenick,09200512,111,73,False,52.46991,13.525134
+Krampenburger Weg/ Gosener Damm Mü KSP,Treptow-Köpenick,09401635,49,806,True,52.41016,13.664644
+Franz-Ehrlich-Straße Ahof KSP,Treptow-Köpenick,09200715,74,27,False,52.434148,13.539456
+Wolfgang-Steinitz-Straße/ Lagunenweg Ra KSP,Treptow-Köpenick,09501838,1333,967,True,52.428909,13.716772
+Teichmummelring vor Nr. 75 Gr KSP,Treptow-Köpenick,09301126,698,1159,True,52.424142,13.576875
+Hauptstr. 64A/ Elfenallee,Pankow,03200309,1887,1006,True,52.60515,13.435567
+Parkgraben - Spielplatz,Pankow,03200309,1422,1497,True,52.598068,13.437534
+Spielplatz Walsheimer Str,Marzahn-Hellersdorf,10300733,1744,558,True,52.510481,13.564995
+Biebersdorfer Weg 12/ Lübbenauer Weg 23 Sch KSP,Treptow-Köpenick,09301227,888,1910,True,52.391087,13.636012
+"Skalitzer Str. 108, Fit",Friedrichshain-Kreuzberg,02300315,143,390,False,52.499378,13.424447
+Spielplatz Fitnessparcour 1-7,Marzahn-Hellersdorf,10100316,181,495,False,52.533606,13.583956
+Spielplatz Riesenameisen und Pferd,Marzahn-Hellersdorf,10100316,575,736,True,52.535812,13.579828
+Spielplatz Elektropolis,Marzahn-Hellersdorf,10200627,2217,72,False,52.530321,13.588056
+Spielplatz Hängeschaukel 1-5,Marzahn-Hellersdorf,10200627,308,78,False,52.531393,13.588768
+Klinnerweg ggü. Nr. 11 (Spielplatz),Reinickendorf,12500825,905,1219,True,52.58387,13.30645
+Schönwalder Str. 19,Mitte,01300836,399,125,False,52.540971,13.371588
+Kolberger Str. 26,Mitte,01300836,205,439,False,52.544638,13.3753
+Magdalenenstr. 25/27 / Rodeliusplatz,Lichtenberg,11300724,359,450,False,52.514865,13.489171
+Wolfgang-Heinz-Str. südl. 45 - Spielpl.,Pankow,03100103,1396,549,True,52.630823,13.492014
+Mariendorfer Weg,Neukölln,08100105,569,415,False,52.464332,13.428884
+Kiezpark Schönagelstraße,Marzahn-Hellersdorf,10100209,3647,15,False,52.548523,13.570907
+Am Nordgraben/Taldorfer Weg 14 ggü (Spielplatz),Reinickendorf,12500926,483,415,False,52.587837,13.330352
+Goltzstraße Pepita-Höfe,Spandau,05100103,1401,449,False,52.563692,13.214378
+Nöldnerstr. 45,Lichtenberg,11400928,2314,194,False,52.50152,13.478553
+Kleine Badewiese  Alt-Gatow (KSuKKS),Spandau,05400942,743,42,False,52.484616,13.185188
+Pistoriusstr. 95,Pankow,03500934,1094,537,True,52.555723,13.437064
+Relingstraße Gr KSP,Treptow-Köpenick,09301126,598,1325,True,52.425883,13.574976
+Hohenlohe-KS Seegefelder Weg,Spandau,05100207,2044,2392,True,52.552355,13.129214
+Wartenberger Straße / Spielplatz,Lichtenberg,11100309,2884,236,False,52.564562,13.513518
+Wiltbergstr. 29A,Pankow,03100101,10975,228,False,52.636298,13.490301
+Haselhorster Damm-Saatwinkler Damm-KS,Spandau,05300737,1841,220,False,52.546615,13.237984
+Semmelweisstraße 34-36 Ag KSP,Treptow-Köpenick,09300920,243,1280,True,52.423029,13.53589
+Rosenfelder Ring 15,Lichtenberg,11401032,222,372,False,52.511771,13.510061
+Südpark-(KS) Baumertweg1,Spandau,05200630,1511,314,False,52.516304,13.194314
+Ahornallee/ Ottomar-Geschke-Straße Köp KSP,Treptow-Köpenick,09200818,2615,261,False,52.448879,13.564077
+Amendestr./Hausotterstr. 80/81 (Spielplatz),Reinickendorf,12100102,2043,512,True,52.568249,13.369587
+Stille Str. 14,Pankow,03400722,1143,430,False,52.576967,13.40259
+George-Caylay-Str (KS),Spandau,05400943,300,663,True,52.474585,13.128995
+Imchenallee-Spielpunkt,Spandau,05400944,3,135,False,52.45146,13.147925
+Schuhmannplatz - Spielplatz,Charlottenburg-Wilmersdorf,04200207,2061,859,True,52.500859,13.26301
+Park am Moabiter Werder - Ballspiel,Mitte,01200628,1316,601,True,52.51797,13.357403
+Spielplatz an der Grünverbindung,Marzahn-Hellersdorf,10400939,624,386,False,52.508488,13.614244
+Rothenbücher Weg Pfirsichweg (KS),Spandau,05400942,140,684,True,52.490262,13.182491
+Mettmannplatz an der Tegeler Str.,Mitte,01300836,373,355,False,52.538401,13.360507
+Engelhardstraße/ Nieberstraße Jo KSP,Treptow-Köpenick,09100408,1075,512,True,52.448855,13.510815
+Ufergrünzug Salzhof-Daumstr (KS),Spandau,05300735,1020,993,True,52.552764,13.224438
+Lutherplatz -Spielplatz-Kirche,Spandau,05100314,345,437,False,52.548092,13.204577
+Rostocker Str. 15 / Krummer Pfuhl,Lichtenberg,11100206,1022,405,False,52.574409,13.510607
+Nauener Platz,Mitte,01401049,1432,336,False,52.552652,13.367374
+Eschachstr. Pumptrack (Spielplatz),Reinickendorf,12500824,1520,33,False,52.591901,13.287544
+Almazeile (Fitnessplatz),Reinickendorf,12400616,2514,1045,True,52.570807,13.229742
+Reichsstr.- Spielplatz,Charlottenburg-Wilmersdorf,04200309,2779,707,True,52.521302,13.252114
+Spektegrünzug A-(KS)-Jenneweg 1,Spandau,05100316,214,627,True,52.540785,13.192598
+Weitling- / Wönnichstr. / Skaterlinse,Lichtenberg,11400929,622,44,False,52.510332,13.500055
+Schnitterinnenweg Fitness-Pfad,Lichtenberg,11100101,434,569,True,52.578525,13.505687
+Vincent-van-Gogh-Str. 43-47 / Fitness-Bereich,Lichtenberg,11100204,444,437,False,52.561734,13.528927
+"Volkspark Friedrichshain, Fit",Friedrichshain-Kreuzberg,02400520,89,167,False,52.530468,13.441922
+Rüdickenstr. 22 / Fitness-Bereich,Lichtenberg,11100309,171,361,False,52.561509,13.506701
+"Hallesches Ufer/ Mehringplatz, Spiel Fit",Friedrichshain-Kreuzberg,02100102,558,25,False,52.498297,13.390332
+"Gitschiner Str. 110, Fit",Friedrichshain-Kreuzberg,02100102,129,121,False,52.498402,13.393835
+"Waldeckpark, Fit",Friedrichshain-Kreuzberg,02100104,596,60,False,52.505775,13.404444
+Lauterplatz - Spielplatz,Tempelhof-Schöneberg,07300517,814,118,False,52.477214,13.335017
+Altenhofer Dreieck / Fittnessbereich,Lichtenberg,11200514,416,506,True,52.534284,13.480261
+Dolgenseestr. 21-60 / Promenade,Lichtenberg,11401135,936,132,False,52.494449,13.506734
+Dolgenseestr. 60 / Promenade / Aktivspielfläche,Lichtenberg,11401135,311,281,False,52.494967,13.506917
+Malchower See Park / Fitnessbereich,Lichtenberg,11100101,186,466,False,52.569833,13.489932
+Stewardstraße SP,Steglitz-Zehlendorf,06400842,1551,431,False,52.452586,13.263288
+Spielplatz Havelländer Ring,Marzahn-Hellersdorf,10200418,494,529,True,52.542664,13.595347
+Wustrower Park - Fitnessbereich,Lichtenberg,11100307,254,231,False,52.570603,13.504528
+Altenhofer Str. 1-19 / Mittelstr. / Fitnessbereich,Lichtenberg,11200514,142,319,False,52.536228,13.479267
+Tasdorfer Str. 43 / Fitnessbereich,Lichtenberg,11300826,182,354,False,52.508704,13.478473
+Rosenfelder Ring ggü. 54 / Aktiv-Spielfläche,Lichtenberg,11401032,138,348,False,52.51115,13.517251
+Rudolf-Seiffert-Str. / Grünzug / Aktivspielfläche,Lichtenberg,11300619,321,444,False,52.525177,13.472241
+Fennpfuhlpark / Fitnessbereich,Lichtenberg,11300617,541,152,False,52.530616,13.473084
+Salzmannstr. / östl. / Fitnessbereich,Lichtenberg,11401135,1989,638,True,52.495239,13.498746
+Hönower Weg / Mellenseestr. 35-38 / Aktivspielfläche,Lichtenberg,11401135,66,318,False,52.491805,13.512235
+Rummelsburger Bucht / Medallionplatz / Aktivspielfläche,Lichtenberg,11501238,136,308,False,52.496768,13.483137
+Rheinsteinpark / Aktiv- und Fitnessbereich,Lichtenberg,11501340,298,120,False,52.482577,13.531309
+Carlsgarten / Fitnessbereich,Lichtenberg,11501341,233,741,True,52.475821,13.532429
+Gensinger Str. 56 / hinter Sporthalle / Fitnessbereich,Lichtenberg,11401033,211,317,False,52.512862,13.525625
+Alfred-Kowalke-Str. / Kurze Str. / Aktiv- und Fitnessbereich,Lichtenberg,11400931,1505,546,True,52.506992,13.517722
+Roedernallee/Alt-Wittenau (Spielplatz),Reinickendorf,12500926,970,893,True,52.589614,13.337856
+Nuthestr. 26,Tempelhof-Schöneberg,07601544,2497,336,False,52.393839,13.394042
+"Luckauer Str. 11, 15, Spiel, Pacht",Friedrichshain-Kreuzberg,02100104,335,171,False,52.503542,13.413013
+Quartierspark Mellenseestr. / Fitnessbereiche,Lichtenberg,11401135,544,234,False,52.494345,13.510273
+Germersheimer Platz-Calesthenics,Spandau,05100210,103,1170,True,52.544538,13.187064
+Landstadt Gatow Pumptrack,Spandau,05400943,1404,870,True,52.473623,13.133251
+Landstadt Gatow Calesthenics-Anlage,Spandau,05400943,211,849,True,52.473466,13.132887
+Grüntaler Str.Promenade gegenüber Hnr. 70,Mitte,01300732,158,23,False,52.556313,13.393132
+Lauterbach-Grundschule (33. G) Spielplatz,Reinickendorf,12601134,503,520,True,52.604133,13.359035
+Galvanistr./Röntgenbrücke - Spielplatz,Charlottenburg-Wilmersdorf,04300619,1813,540,True,52.519748,13.316053
+Olivaer Platz - Spielplatz,Charlottenburg-Wilmersdorf,04501043,878,265,False,52.49928,13.315478
+"Böcklerpark, Spiel Fit",Friedrichshain-Kreuzberg,02100106,298,108,False,52.496494,13.408452
+Rummelsburger Bucht / Hauptstr. 4 / Aktivspielfläche,Lichtenberg,11501238,108,367,False,52.500275,13.475245
+Aalemann-3 Pembabogen,Spandau,05100101,1446,763,True,52.579084,13.216005
+Spielplatz Klingenthaler Straße,Marzahn-Hellersdorf,10200526,4021,244,False,52.529431,13.601234
+An der Dahme Gr KSP,Treptow-Köpenick,09301126,687,1384,True,52.426225,13.576087
+Clara-Zetkin-Park I,Marzahn-Hellersdorf,10100103,281,350,False,52.566984,13.567118
+Karl-Philipp-Moritz-Weg / Am Gehrensee - Mein Falkenberg,Lichtenberg,11100102,721,379,False,52.57335,13.563396
+Spielplatz Marzahner Chaussee,Marzahn-Hellersdorf,10100311,1800,825,True,52.518611,13.530146
+Karl-Ziegler-Straße Ahof KSP,Treptow-Köpenick,09200715,250,305,False,52.434065,13.524956
+Uranusstraße Ag KSP,Treptow-Köpenick,09300922,256,344,False,52.400867,13.524851
+Am Plänterwald/ Orionstraße Pl KSP,Treptow-Köpenick,09100203,836,226,False,52.481357,13.480191
+Germanenplatz Ag KSP,Treptow-Köpenick,09300920,164,1531,True,52.41727,13.54768
+Spielplatz Theodorpark,Marzahn-Hellersdorf,10400941,1495,1365,True,52.500347,13.620046
+Regattastraße 155 Gr KSP,Treptow-Köpenick,09301126,262,589,True,52.415458,13.582758
+Roedernallee 106 (Spielplatz),Reinickendorf,12500926,581,860,True,52.590212,13.33719
+Brosepark Spielplatz II,Pankow,03200207,420,557,True,52.585311,13.403688
+Fischerinsel 1-2,Mitte,01100312,400,271,False,52.513874,13.409724
+Volkspark Lichtenrade - Spielplatz,Tempelhof-Schöneberg,07601545,636,622,True,52.393717,13.414897
+Sewanstr. 251 / Aktiv & Fitness,Lichtenberg,11401137,185,421,False,52.494895,13.51768
+Gudrunstr. 14 Spielplatz,Lichtenberg,11300725,753,104,False,52.514627,13.507138
+Charlottenburg Nord - Halemweg - Ballspielplatz,Charlottenburg-Wilmersdorf,04100101,320,545,True,52.536641,13.285834
+Werlseestraße/ Wendeschleife Fr KSP,Treptow-Köpenick,09501737,50,887,True,52.447879,13.639364
+"Gleisdreieck, Spiel 3",Friedrichshain-Kreuzberg,02200207,1346,57,False,52.498435,13.370106
+"Gleisdreieck, Spiel 4",Friedrichshain-Kreuzberg,02200207,315,196,False,52.500463,13.37209
+Borsigdamm 4 (Spielplatz),Reinickendorf,12200413,5032,1072,True,52.578776,13.275912
+Heinrich-Hertz-Str und Elsa-Neumann-Str,Spandau,05300839,2314,906,True,52.546624,13.251593
+Ella-Barowsky-Straße 62 (Spiel),Tempelhof-Schöneberg,07200412,2411,174,False,52.478377,13.358318
+Charlottenburger Str 75,Pankow,03500934,395,381,False,52.555911,13.432511
+Rudower Fließ- Kispi Geflügelviertel,Neukölln,08401244,1195,1555,True,52.405616,13.481785
+Bürgerpark-Fitnessbereich,Pankow,03400620,1678,2,False,52.569545,13.389227
+"Volkspark Rehberge, Transvaal",Mitte,01400937,520,366,False,52.549079,13.336583
+Wilhelm-Guddorf-Str. 22-26,Lichtenberg,11300826,681,337,False,52.509745,13.478277
+Streetball-Platz Senftenberger Ring 53,Reinickendorf,12601134,50,562,True,52.604741,13.354221
+Parkstadt Blockdammweg / hint. G.-Klingenberg-Str. 3-13,Lichtenberg,11501341,1072,970,True,52.483342,13.508578
+Karl-Ziegler-Straße/ Hermann-Dorner-Allee Ahof KSP,Treptow-Köpenick,09200715,1374,419,False,52.43651,13.525212
+Meta-London-Str,Spandau,05100104,2000,757,True,52.557197,13.210194
+Steinbergpark Fitnessstation,Reinickendorf,12500928,400,640,True,52.598299,13.31373
+Huronseestr. 80-82,Lichtenberg,11401135,220,715,True,52.497251,13.497894
+"Paul-Lincke-Ufer, Fit",Friedrichshain-Kreuzberg,02300418,696,0,False,52.492711,13.432253
+Sangeallee 50 / Spielplatz,Lichtenberg,11501339,629,820,True,52.486626,13.517369
+Bullengrabengrünzug VI-Metropolitan Park (KS),Spandau,05200422,1521,771,True,52.532108,13.137468
+Am Havelgarten (KS),Spandau,05300735,483,1203,True,52.556173,13.230977
