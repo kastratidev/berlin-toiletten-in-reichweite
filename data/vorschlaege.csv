@@ -1,0 +1,21 @@
+art,rang,lat,lon,x,y,planungsraum,plr_id,bezirk,standort,kategorie,modelltyp,betreiber,neu_ab65,neu_ab80,neu_unter6,kumuliert,abstand_heute_m
+umbau,1,52.460491,13.338505,387116,5813555,Feuerbachstraße,06100209,Steglitz-Zehlendorf,Spielplatz am Lauenburger Platz,Park oder autarke,EcoToilette Autark+Modular,EcoToiletten GmbH,2430,852,554,2430,752
+umbau,2,52.52125,13.163167,375376,5820601,Maulbeerallee,05200527,Spandau,Magistratsweg 8a vor Obstallee,Bestand im ToiV,gemauert,Wall GmbH,2264,812,824,4694,1166
+umbau,3,52.544472,13.238278,380534,5823057,Gartenfelder Straße,05300737,Spandau,Haselhorster Damm 23 hinter Burscheider Weg,Bestand im ToiV,gemauert,Wall GmbH,2189,719,400,6883,2000
+umbau,4,52.473363,13.314755,385536,5815024,Rüdesheimer Platz,04400835,Charlottenburg-Wilmersdorf,Rüdesheimer Platz 6 vor Rüdesheimer Str.,Bestand im ToiV,Café Achteck,Wall GmbH,1507,541,277,8390,373
+umbau,5,52.537847,13.269889,382660,5822268,Siemensdamm,05300841,Spandau,"Jugendplatz , Jugendweg vor Quellweg",Bestand im ToiV,gemauert,Wall GmbH,1338,407,384,9728,1647
+umbau,6,52.448762,13.331362,386600,5812262,Stadtpark,06100206,Steglitz-Zehlendorf,Goebenstraße Piratenspielplatz (Stadtpark Steglitz),Park oder autarke,Finizio Libre,EcoToiletten GmbH,1338,507,246,11066,413
+umbau,7,52.420983,13.503957,398265,5808916,Alt-Rudow,08401243,Neukölln,Friedhof Rudow - Köpenicker Straße 131,Friedhof,Friedhof,Bezirk,993,318,243,12059,714
+umbau,8,52.437361,13.447389,394458,5810818,Parchimer Allee Süd,08200727,Neukölln,"U-Bhf. Britz-Süd, Parkplatz, Fritz-Reuter-Allee vor Gutschmidtstr.",Bestand im ToiV,gemauert,Wall GmbH,740,231,162,12799,1223
+umbau,9,52.480429,13.35824,388507,5815742,Cheruskerstraße,07200413,Tempelhof-Schöneberg,Cheruskerpark,Park oder autarke,Finizio Libre,EcoToiletten GmbH,647,110,201,13446,569
+umbau,10,52.503333,13.330861,386706,5818332,Breitscheidplatz,04501042,Charlottenburg-Wilmersdorf,"WC-Center Grünfeld-Ecke, Kurfürstendamm 226 vor Joachimsthaler Str.",Bestand im ToiV,WC-Center,Wall GmbH,540,177,110,13986,471
+neubau,1,52.555611,13.561983,402509,5823809,Bürgerpark,10100208,Marzahn-Hellersdorf,,,,,3929,1102,680,3929,964
+neubau,2,52.413045,13.350397,387803,5808260,Tirschenreuther Ring Ost,07601340,Tempelhof-Schöneberg,,,,,3291,1347,701,7220,869
+neubau,3,52.538622,13.561628,402447,5821920,Bärenstein,10100315,Marzahn-Hellersdorf,,,,,2927,720,502,10147,1043
+neubau,4,52.506829,13.513301,399097,5818450,Massower Straße,11400931,Lichtenberg,,,,,2755,940,414,12902,783
+neubau,5,52.442829,13.58582,403879,5811233,Allende I,09401431,Treptow-Köpenick,,,,,2690,1179,459,15592,554
+neubau,6,52.430988,13.455138,394969,5810098,Gropiusstadt Nord-West,08300934,Neukölln,,,,,2661,1139,594,18253,893
+neubau,7,52.524859,13.549071,401565,5820406,Oberfeldstraße,10300731,Marzahn-Hellersdorf,,,,,2555,867,508,20808,825
+neubau,8,52.535594,13.54421,401259,5821607,Alt-Marzahn,10100313,Marzahn-Hellersdorf,,,,,2498,718,542,23306,946
+neubau,9,52.536739,13.497556,398098,5821799,Landsberger Allee,11200514,Lichtenberg,,,,,2478,827,657,25784,946
+neubau,10,52.461792,13.336658,386993,5813703,Feuerbachstraße,06100209,Steglitz-Zehlendorf,,,,,2459,857,565,28243,835
