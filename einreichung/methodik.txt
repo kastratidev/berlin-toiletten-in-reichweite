@@ -9,3 +9,4 @@
 Werkzeuge: Python 3.11 mit numpy, scipy, shapely; pytest für Tests der Auswertung; Playwright für automatische Darstellungstests (Desktop, Mobil, Dunkelmodus).
 Generative KI: Claude (Anthropic) für Recherche der Datensätze, Programmcode, Textentwürfe, Testfälle und Prüfungen; alle Zahlen entstehen im offenen Skript, die Verantwortung für Inhalt und Richtigkeit liegt beim Autor.
 Grenzen: Luftlinie statt Fußweg, ein Punkt je Block, Altersgruppen als Näherung, Toiletten nur so vollständig wie der Datensatz.
+Aufbereitungsskripte: https://github.com/kastratidev/berlin-toiletten-in-reichweite (Ordner pipeline, Anleitung im README).

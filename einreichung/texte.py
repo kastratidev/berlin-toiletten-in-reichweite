@@ -73,7 +73,8 @@ def texte(d: dict) -> dict[str, str]:
         "Darstellungstests (Desktop, Mobil, Dunkelmodus).\n"
         "Generative KI: Claude (Anthropic) für Recherche der Datensätze, Programmcode, Textentwürfe, Testfälle und Prüfungen; "
         "alle Zahlen entstehen im offenen Skript, die Verantwortung für Inhalt und Richtigkeit liegt beim Autor.\n"
-        "Grenzen: Luftlinie statt Fußweg, ein Punkt je Block, Altersgruppen als Näherung, Toiletten nur so vollständig wie der Datensatz."
+        "Grenzen: Luftlinie statt Fußweg, ein Punkt je Block, Altersgruppen als Näherung, Toiletten nur so vollständig wie der Datensatz.\n"
+        "Aufbereitungsskripte: https://github.com/kastratidev/berlin-toiletten-in-reichweite (Ordner pipeline, Anleitung im README)."
     )
     ki = (
         "Claude (Anthropic): Recherche der passenden Datensätze, Programmcode für Auswertung und Webseite, Textentwürfe, "

@@ -153,14 +153,15 @@ def greedy_sites(cand_xy: np.ndarray, demand_xy: np.ndarray, demand_w: np.ndarra
     lists = tree.query_ball_point(cand_xy, r=radius)
     lengths = np.array([len(lst) for lst in lists])
     flat = np.fromiter((i for lst in lists for i in lst), dtype=np.int64, count=int(lengths.sum()))
-    starts = np.concatenate([[0], np.cumsum(lengths)[:-1]])
+    # Zu welchem Kandidaten gehört jeder Eintrag in flat? (robust auch für Kandidaten ohne Bedarf im Radius)
+    owner = np.repeat(np.arange(len(cand_xy)), lengths)
     covered = np.zeros(len(demand_xy), dtype=bool)
     picks = []
     for rank in range(1, k + 1):
         if not len(flat):
             break
-        w = np.where(covered[flat], 0, demand_w[flat])
-        gains = np.where(lengths > 0, np.add.reduceat(w, starts), 0)
+        w = np.where(covered[flat], 0, demand_w[flat]).astype(np.float64)
+        gains = np.rint(np.bincount(owner, weights=w, minlength=len(cand_xy))).astype(np.int64)
         best = int(np.argmax(gains))
         if gains[best] <= 0:
             break
@@ -320,6 +321,12 @@ def analyse() -> dict:
     umbau_idx = np.where(fa & (T["bf"] == "nein") & np.isin(np.array(T["kat"], dtype=object), config.UMBAU_KATEGORIEN))[0]
     neu_idx = np.arange(len(B["ew"]))
     totals["umbau_kandidaten"] = int(len(umbau_idx))
+    # Obergrenze Umbau: alle Kandidaten zusammen erreichen höchstens so viele Ältere ohne barrierefreie Toilette
+    if len(umbau_idx):
+        d_alle = nearest_distance(B["xy"][demand], txy[umbau_idx])
+        totals["umbau_alle_ab65"] = int(B["a65"][demand][d_alle <= R].sum())
+    else:
+        totals["umbau_alle_ab65"] = 0
 
     def vorschlaege(art: str, cand_xy: np.ndarray, cand_ids: np.ndarray) -> list[dict]:
         out, kum = [], 0
