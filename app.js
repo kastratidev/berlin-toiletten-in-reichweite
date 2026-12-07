@@ -356,7 +356,8 @@
     "In " + schlecht.bezirk + " hat nur " + pct(schlecht.anteil_ab65_mit_bf) + " der Menschen ab 65 eine barrierefreie öffentliche Toilette in " + R +
     " m, in " + gut.bezirk + " sind es " + pct(gut.anteil_ab65_mit_bf) + ". Auf 10.000 Einwohner kommen in " + proEw[0].bezirk + " " +
     proEw[0].toiletten_je_10000.toLocaleString("de-DE") + " öffentliche Toiletten, in " + proEw[proEw.length - 1].bezirk + " " +
-    proEw[proEw.length - 1].toiletten_je_10000.toLocaleString("de-DE") + ". Die Innenstadt ist gut versorgt, der Stadtrand nicht.";
+    proEw[proEw.length - 1].toiletten_je_10000.toLocaleString("de-DE") + ". Nach " + bz[0].bezirk + " haben " + bz[1].bezirk + " (" + pct(bz[1].anteil_ab65_mit_bf) + ") und " + bz[2].bezirk +
+    " (" + pct(bz[2].anteil_ab65_mit_bf) + ") die niedrigsten Anteile.";
   document.getElementById("bezirke-quelle").textContent = "Anteil der Menschen ab 65, die eine barrierefreie öffentliche Toilette in höchstens " + R +
     " m Luftlinie haben. Sortiert vom niedrigsten Anteil.";
   function balken(breite) {
@@ -411,8 +412,9 @@
     S.umbau_kandidaten + " kommen laut Datensatz in Frage). Variante 2: neue barrierefreie Toiletten in den Wohngebieten. Beide Male wählt ein einfaches, nachvollziehbares Verfahren " +
     "nacheinander den Standort, der die meisten Menschen ab 65 ohne barrierefreie Toilette in " + R + " m neu erreicht. " +
     U.length + " Umbauten erreichen " + n(uL.kumuliert) + " Menschen, " + N.length + " neue Standorte " + n(nL.kumuliert) + ". " +
-    "Selbst beides zusammen erreicht höchstens " + n(summe) + " von " + n(S.ab65_ohne_bf) + " (" + pct(summe / S.ab65_ohne_bf) + "): " +
-    "Die Lücke liegt vor allem in Wohngebieten am Stadtrand, wo es kaum Anlagen gibt, die sich umbauen ließen.";
+    "Selbst beides zusammen erreicht höchstens " + n(summe) + " von " + n(S.ab65_ohne_bf) + " (" + pct(summe / S.ab65_ohne_bf) + "). " +
+    "Würden alle " + S.umbau_kandidaten + " Anlagen umgebaut, hätten " + n(S.umbau_alle_ab65) + " Ältere (" + pct(S.umbau_alle_ab65 / S.ab65_ohne_bf) +
+    ") danach eine barrierefreie Toilette in " + R + " m: Die meisten Betroffenen wohnen dort, wo es heute gar keine öffentliche Anlage gibt, die sich umbauen ließe.";
   document.getElementById("kurve-quelle").textContent = "Menschen ab 65, die durch die gewählten Standorte neu eine barrierefreie Toilette in " + R +
     " m hätten. Durchgezogene Linie mit Kreisen: neue Standorte. Gestrichelte Linie mit Quadraten: Umbau bestehender Anlagen. Gieriges Auswahlverfahren, Schritt für Schritt.";
   function kurve(breite) {
@@ -575,12 +577,12 @@
     "Spielplätze und Grünanlagen: gemessen wird der Abstand der Fläche, nicht ihres Mittelpunkts, zur nächsten Toilette. Grünanlagen ab " + D.parameter.park_min_ha +
       " ha gelten als Orte für längere Aufenthalte; sie zählen als versorgt, wenn eine Toilette in der Anlage oder höchstens " + D.parameter.park_rand_m + " m vom Rand liegt.",
     "Vorschläge: gieriges Maximum-Coverage-Verfahren. Bedarf sind die Menschen ab 65 ohne barrierefreie Toilette in " + R + " m. Kandidaten für den Umbau sind die " +
-      S.umbau_kandidaten + " nicht barrierefreien Anlagen in öffentlicher Verantwortung (Bestandsanlagen, Park- und autarke Toiletten, Sanitärcontainer, öffentliche Gebäude, Friedhöfe); " +
+      S.umbau_kandidaten + " nicht barrierefreien Anlagen in öffentlicher Verantwortung (Kategorien Bestand im ToiV, Park oder autarke, Sanitärcontainer, öffentliches Gebäude, Friedhof, Forsten und im Straßenland); " +
       "Kandidaten für neue Toiletten sind die Punkte aller bewohnten Blöcke. Die Berechnung ist ein Python-Skript (numpy, scipy, shapely) und liegt mit Tests im Quellcode."
   ].forEach(function (t) { el("p", { text: t }, me); });
   var gr = document.getElementById("grenzen");
   [
-    "Luftlinie ist kürzer als der echte Fußweg. Wer an einer breiten Straße, an Bahngleisen oder am Wasser wohnt, läuft oft weiter. Die Zahlen sind deshalb eher zu niedrig als zu hoch.",
+    "Luftlinie ist kürzer als der echte Fußweg. Wer an einer breiten Straße, an Bahngleisen oder am Wasser wohnt, läuft oft weiter. Für sich genommen macht das die Lücke eher kleiner, als sie ist; fehlende Toiletten im Datensatz (siehe unten) wirken in die andere Richtung.",
     "Ein Block wird durch einen Punkt vertreten. Bei großen Blöcken kann ein Teil der Bewohner näher oder weiter weg wohnen.",
     "Wie viele Menschen in einem Block auf eine barrierefreie Toilette angewiesen sind, steht in keinem offenen Datensatz. Menschen ab 65 dienen als Näherung, weil Einschränkungen beim Gehen mit dem Alter häufiger werden. Für Wickeltische dienen Kinder unter 6 als Näherung; kleinere Altersgruppen gibt es je Block nicht.",
     "Der Datensatz enthält vor allem Anlagen der Wall GmbH, Kooperationstoiletten und Toiletten in öffentlichen Gebäuden. Toiletten in Kaufhäusern, Gaststätten, Bahnhöfen außerhalb des Datensatzes oder in Einrichtungen mit Eintritt fehlen; dort können die Lücken kleiner sein.",
